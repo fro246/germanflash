@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111694073,
+ "updatedAt": 1796111709014,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12529,6 +12529,17 @@
    "level": "A1.2",
    "article": "das",
    "plural": "Gleise"
+  },
+  {
+   "id": "mx4ejcd2644io",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Stop (like a bus)",
+   "de": "Haltestelle",
+   "level": "A1.2",
+   "article": "die",
+   "plural": "Haltestellen"
   }
  ]
 }

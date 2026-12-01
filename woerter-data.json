@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796112234460,
+ "updatedAt": 1796112317166,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -6717,13 +6717,15 @@
   {
    "id": "mvkvgrc8bi7dt",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Network",
    "de": "Netz",
    "level": "A1.2",
    "article": "das",
-   "plural": "Netze"
+   "plural": "Netze",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mvkvhkt2zubid",
@@ -7388,14 +7390,14 @@
   },
   {
    "id": "mvkvwpfv577x5",
-   "hits": 3,
+   "hits": 4,
    "misses": 2,
    "type": "other",
    "en": "actually",
    "de": "eigentlich",
    "level": "A1.2",
-   "box": 1,
-   "streak": 1
+   "box": 2,
+   "streak": 2
   },
   {
    "id": "mvkvwtt2nk7ce",
@@ -8469,7 +8471,7 @@
   {
    "id": "mw138gqtwinbv",
    "hits": 2,
-   "misses": 5,
+   "misses": 6,
    "type": "noun",
    "en": "Result",
    "de": "Ergebnis",
@@ -10478,7 +10480,7 @@
   {
    "id": "mwnfrt32sk493",
    "hits": 0,
-   "misses": 1,
+   "misses": 2,
    "type": "noun",
    "en": "Attraction",
    "de": "Attraktion",

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796112716626,
+ "updatedAt": 1796112761939,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -3039,14 +3039,16 @@
   },
   {
    "id": "muxtb0gksq8p0",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "noun",
    "en": "Tomato",
    "de": "Tomate",
    "level": "A1.1",
    "article": "die",
-   "plural": "Tomaten"
+   "plural": "Tomaten",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "muxtb6xp08zqh",
@@ -5404,7 +5406,7 @@
   },
   {
    "id": "muxvtt7j0mgox",
-   "hits": 1,
+   "hits": 2,
    "misses": 2,
    "type": "noun",
    "en": "Date",
@@ -5412,8 +5414,8 @@
    "level": "A1.1",
    "article": "das",
    "plural": "",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxvurqccgm92",
@@ -9879,14 +9881,16 @@
   },
   {
    "id": "mwf0b681xpy8q",
-   "hits": 0,
-   "misses": 0,
+   "hits": 1,
+   "misses": 1,
    "type": "noun",
    "en": "Flower",
    "de": "Blume",
    "level": "A1.2",
    "article": "die",
-   "plural": "Blumen"
+   "plural": "Blumen",
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwf0be6uqhewx",
@@ -11786,16 +11790,16 @@
   },
   {
    "id": "mwxphwo8szpy3",
-   "hits": 0,
-   "misses": 1,
+   "hits": 1,
+   "misses": 2,
    "type": "noun",
    "en": "Invention",
    "de": "Erfindung",
    "level": "A1.2",
    "article": "die",
    "plural": "Erfindungen",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwxpi6wrmpufd",
@@ -12024,7 +12028,7 @@
   },
   {
    "id": "mwxpsb9k1h3ku",
-   "hits": 0,
+   "hits": 1,
    "misses": 3,
    "type": "noun",
    "en": "Attraction",
@@ -12032,8 +12036,8 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Sehenswürdigkeiten",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwxpsrps4ptuz",

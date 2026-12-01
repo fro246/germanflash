@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111284373,
+ "updatedAt": 1796111302942,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12238,6 +12238,17 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Anmeldungen"
+  },
+  {
+   "id": "mx4ean1abt5dr",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "ID",
+   "de": "Ausweis",
+   "level": "A1.2",
+   "article": "der",
+   "plural": "Ausweise"
   }
  ]
 }

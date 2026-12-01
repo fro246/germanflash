@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111640108,
+ "updatedAt": 1796111652304,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12485,6 +12485,17 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Reisen"
+  },
+  {
+   "id": "mx4ei4lsbzvny",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Flight",
+   "de": "Flug",
+   "level": "A1.2",
+   "article": "der",
+   "plural": "Flüge"
   }
  ]
 }

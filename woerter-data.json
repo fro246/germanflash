@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111709014,
+ "updatedAt": 1796111724904,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12540,6 +12540,17 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Haltestellen"
+  },
+  {
+   "id": "mx4ejomghwq0j",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Departure",
+   "de": "Abfahrt",
+   "level": "A1.2",
+   "article": "die",
+   "plural": "Abfahrten"
   }
  ]
 }

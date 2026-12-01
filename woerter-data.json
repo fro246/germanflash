@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796112026168,
+ "updatedAt": 1796112035820,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12855,6 +12855,17 @@
    "level": "A1.2",
    "article": "die",
    "plural": ""
+  },
+  {
+   "id": "mx4eqcj0w2ye5",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Art",
+   "de": "Kunst",
+   "level": "A1.2",
+   "article": "die",
+   "plural": "Künste"
   }
  ]
 }

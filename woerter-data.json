@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111904213,
+ "updatedAt": 1796111911723,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12745,6 +12745,17 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Wolken"
+  },
+  {
+   "id": "mx4enorvj5cgn",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Rain",
+   "de": "Regen",
+   "level": "A1.2",
+   "article": "der",
+   "plural": ""
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111789532,
+ "updatedAt": 1796111802037,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12614,6 +12614,15 @@
    "type": "other",
    "en": "all",
    "de": "alle",
+   "level": "A1.2"
+  },
+  {
+   "id": "mx4elc51hhi4x",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "outside (the city)",
+   "de": "außerhalb",
    "level": "A1.2"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111652304,
+ "updatedAt": 1796111669831,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12496,6 +12496,17 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Flüge"
+  },
+  {
+   "id": "mx4eii4nj869a",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Airport",
+   "de": "Flughafen",
+   "level": "A1.2",
+   "article": "der",
+   "plural": "Flughäfen"
   }
  ]
 }

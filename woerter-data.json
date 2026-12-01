@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796112615360,
+ "updatedAt": 1796112661982,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -4044,14 +4044,16 @@
   },
   {
    "id": "muxtywmx3blih",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "noun",
    "en": "Pizza",
    "de": "Pizza",
    "level": "A1.1",
    "article": "die",
-   "plural": "Pizzas"
+   "plural": "Pizzas",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "muxtz8489hwa6",
@@ -4231,7 +4233,7 @@
   },
   {
    "id": "muxu38reze4j1",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "verb",
    "en": "to try",
@@ -4244,7 +4246,9 @@
     "wir": "probieren",
     "ihr": "probiert",
     "sie": "probieren"
-   }
+   },
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "muxu3lthn8d38",
@@ -6206,7 +6210,7 @@
   {
    "id": "muxwj4cfdfgu8",
    "hits": 1,
-   "misses": 0,
+   "misses": 1,
    "type": "verb",
    "en": "to happen",
    "de": "passieren",
@@ -6219,8 +6223,8 @@
     "ihr": "passiert",
     "sie": "passieren"
    },
-   "box": 2,
-   "streak": 4
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxwjfp8l8i5g",
@@ -10730,14 +10734,14 @@
   },
   {
    "id": "mwnfxqlpny3mz",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "other",
    "en": "famous",
    "de": "berühmt",
    "level": "A1.2",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwnfxt21004rc",
@@ -12019,13 +12023,15 @@
   {
    "id": "mwxpsb9k1h3ku",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Attraction",
    "de": "Sehenswürdigkeit",
    "level": "A1.2",
    "article": "die",
-   "plural": "Sehenswürdigkeiten"
+   "plural": "Sehenswürdigkeiten",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwxpsrps4ptuz",

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111331399,
+ "updatedAt": 1796111341807,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12271,6 +12271,17 @@
    "level": "A1.2",
    "article": "das",
    "plural": "Doppelzimmer"
+  },
+  {
+   "id": "mx4ebh0vseoeo",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Single room",
+   "de": "Einzelzimmer",
+   "level": "A1.2",
+   "article": "das",
+   "plural": "Einzelzimmer"
   }
  ]
 }

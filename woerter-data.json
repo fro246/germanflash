@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111951049,
+ "updatedAt": 1796111974092,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12789,6 +12789,17 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Wetterberichte"
+  },
+  {
+   "id": "mx4ep0wbkft9u",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Cardinal direction",
+   "de": "Himmelsrichtung",
+   "level": "A1.2",
+   "article": "die",
+   "plural": "Himmelsrichtungen"
   }
  ]
 }

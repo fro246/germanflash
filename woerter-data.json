@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1795876444532,
+ "updatedAt": 1796111162910,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12128,6 +12128,17 @@
    },
    "box": 2,
    "streak": 4
+  },
+  {
+   "id": "mx4e7mzitjfg7",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Rain jacket",
+   "de": "Regenjacke",
+   "level": "A1.2",
+   "article": "die",
+   "plural": "Regenjacken"
   }
  ]
 }

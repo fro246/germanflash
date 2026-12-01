@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111823137,
+ "updatedAt": 1796111834284,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12650,6 +12650,15 @@
    "type": "other",
    "en": "sunny",
    "de": "sonnig",
+   "level": "A1.2"
+  },
+  {
+   "id": "mx4em10swcw2n",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "cloudy",
+   "de": "bewölkt",
    "level": "A1.2"
   }
  ]

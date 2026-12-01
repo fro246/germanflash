@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111314917,
+ "updatedAt": 1796111331399,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12260,6 +12260,17 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Pässe"
+  },
+  {
+   "id": "mx4eb8zrw16lv",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Double room",
+   "de": "Doppelzimmer",
+   "level": "A1.2",
+   "article": "das",
+   "plural": "Doppelzimmer"
   }
  ]
 }

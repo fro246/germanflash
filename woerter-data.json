@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111872248,
+ "updatedAt": 1796111877027,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12704,6 +12704,15 @@
    "type": "other",
    "en": "clean",
    "de": "sauber",
+   "level": "A1.2"
+  },
+  {
+   "id": "mx4emy03wl4vr",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "glad",
+   "de": "froh",
    "level": "A1.2"
   }
  ]

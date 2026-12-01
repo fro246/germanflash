@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111162910,
+ "updatedAt": 1796111176936,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12139,6 +12139,17 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Regenjacken"
+  },
+  {
+   "id": "mx4e7xt4c18b2",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Umbrella",
+   "de": "Regenschirm",
+   "level": "A1.2",
+   "article": "der",
+   "plural": "Regenschirme"
   }
  ]
 }

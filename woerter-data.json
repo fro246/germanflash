@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111302942,
+ "updatedAt": 1796111314917,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12249,6 +12249,17 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Ausweise"
+  },
+  {
+   "id": "mx4eaw9xomh62",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Passport",
+   "de": "Pass",
+   "level": "A1.2",
+   "article": "der",
+   "plural": "Pässe"
   }
  ]
 }

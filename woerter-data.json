@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111271503,
+ "updatedAt": 1796111284373,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12227,6 +12227,17 @@
    "level": "A1.2",
    "article": "das",
    "plural": "Zelte"
+  },
+  {
+   "id": "mx4ea8phnj317",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Registration",
+   "de": "Anmeldung",
+   "level": "A1.2",
+   "article": "die",
+   "plural": "Anmeldungen"
   }
  ]
 }

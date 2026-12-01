@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111854102,
+ "updatedAt": 1796111860968,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12677,6 +12677,15 @@
    "type": "other",
    "en": "first",
    "de": "erst",
+   "level": "A1.2"
+  },
+  {
+   "id": "mx4emlm0blmke",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "in conclusion",
+   "de": "zum Schluss",
    "level": "A1.2"
   }
  ]

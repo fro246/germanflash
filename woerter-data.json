@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111193335,
+ "updatedAt": 1796111202553,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12161,6 +12161,17 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Reiseführer"
+  },
+  {
+   "id": "mx4e8hkprxzsh",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Soap",
+   "de": "Seife",
+   "level": "A1.2",
+   "article": "die",
+   "plural": "Seifen"
   }
  ]
 }

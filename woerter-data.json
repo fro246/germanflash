@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796112035820,
+ "updatedAt": 1796112046783,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12866,6 +12866,17 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Künste"
+  },
+  {
+   "id": "mx4eqkzjodez0",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Landscape",
+   "de": "Landschaft",
+   "level": "A1.2",
+   "article": "die",
+   "plural": "Landschaften"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111238572,
+ "updatedAt": 1796111264123,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12205,6 +12205,17 @@
    "level": "A1.2",
    "article": "das",
    "plural": ""
+  },
+  {
+   "id": "mx4e9t2zj9nze",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Sleeping bag",
+   "de": "Schlafsack",
+   "level": "A1.2",
+   "article": "der",
+   "plural": "Schlafsäcke"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111669831,
+ "updatedAt": 1796111694073,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12507,6 +12507,28 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Flughäfen"
+  },
+  {
+   "id": "mx4eitq3x0mlg",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Platform (train)",
+   "de": "Bahnsteig",
+   "level": "A1.2",
+   "article": "der",
+   "plural": "Bahnsteige"
+  },
+  {
+   "id": "mx4ej0u11k35g",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Track",
+   "de": "Gleis",
+   "level": "A1.2",
+   "article": "das",
+   "plural": "Gleise"
   }
  ]
 }

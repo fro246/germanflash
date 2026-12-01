@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111724904,
+ "updatedAt": 1796111740936,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12551,6 +12551,17 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Abfahrten"
+  },
+  {
+   "id": "mx4ek0zsum1vz",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Arrival",
+   "de": "Ankunft",
+   "level": "A1.2",
+   "article": "die",
+   "plural": "Anküfte"
   }
  ]
 }

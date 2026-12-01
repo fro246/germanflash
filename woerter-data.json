@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796112193824,
+ "updatedAt": 1796112205867,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12982,6 +12982,23 @@
     "wir": "gehören",
     "ihr": "gehört",
     "sie": "gehören"
+   }
+  },
+  {
+   "id": "mx4etzqj1l1l4",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to wake",
+   "de": "wecken",
+   "level": "A1.2",
+   "forms": {
+    "ich": "wecke",
+    "du": "weckst",
+    "er": "weckt",
+    "wir": "wecken",
+    "ihr": "weckt",
+    "sie": "wecken"
    }
   }
  ]

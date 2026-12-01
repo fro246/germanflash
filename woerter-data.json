@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111897365,
+ "updatedAt": 1796111904213,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12734,6 +12734,17 @@
    "level": "A1.2",
    "article": "die",
    "plural": ""
+  },
+  {
+   "id": "mx4eniz9g2hyg",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Cloud",
+   "de": "Wolke",
+   "level": "A1.2",
+   "article": "die",
+   "plural": "Wolken"
   }
  ]
 }

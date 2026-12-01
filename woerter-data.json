@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111536787,
+ "updatedAt": 1796111575498,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12405,6 +12405,23 @@
     "wir": "fahren ab",
     "ihr": "fahrt ab",
     "sie": "fahren ab"
+   }
+  },
+  {
+   "id": "mx4eghcau213j",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to return",
+   "de": "züruck fahren",
+   "level": "A1.2",
+   "forms": {
+    "ich": "fahre züruck",
+    "du": "fährst züruck",
+    "er": "fährt züruck",
+    "wir": "fahren züruck",
+    "ihr": "fahrt züruck",
+    "sie": "fahren züruck"
    }
   }
  ]

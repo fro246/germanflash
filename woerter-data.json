@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796112205867,
+ "updatedAt": 1796112212335,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12999,6 +12999,23 @@
     "wir": "wecken",
     "ihr": "weckt",
     "sie": "wecken"
+   }
+  },
+  {
+   "id": "mx4eu4q7xyr0c",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to wish",
+   "de": "wünschen",
+   "level": "A1.2",
+   "forms": {
+    "ich": "wünsche",
+    "du": "wünschst",
+    "er": "wünscht",
+    "wir": "wünschen",
+    "ihr": "wünscht",
+    "sie": "wünschen"
    }
   }
  ]

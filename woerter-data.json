@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796112070673,
+ "updatedAt": 1796112085334,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12899,6 +12899,17 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Träume"
+  },
+  {
+   "id": "mx4ereqegz30h",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Acquaintance",
+   "de": "Bekannte",
+   "level": "A1.2",
+   "article": "der",
+   "plural": "Bekannten"
   }
  ]
 }

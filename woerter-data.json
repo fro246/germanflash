@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111341807,
+ "updatedAt": 1796111355314,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12282,6 +12282,17 @@
    "level": "A1.2",
    "article": "das",
    "plural": "Einzelzimmer"
+  },
+  {
+   "id": "mx4ebrg26v5oy",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Reception",
+   "de": "Rezeption",
+   "level": "A1.2",
+   "article": "die",
+   "plural": "Rezeptionen"
   }
  ]
 }

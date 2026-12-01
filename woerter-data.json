@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111763512,
+ "updatedAt": 1796111771289,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12584,6 +12584,17 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Plätze"
+  },
+  {
+   "id": "mx4ekoexnjz0a",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Corner",
+   "de": "Ecke",
+   "level": "A1.2",
+   "article": "die",
+   "plural": "Ecken"
   }
  ]
 }

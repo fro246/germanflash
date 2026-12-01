@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111755850,
+ "updatedAt": 1796111763512,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12573,6 +12573,17 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Ausgänge"
+  },
+  {
+   "id": "mx4ekiewsfy4r",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Place",
+   "de": "Platz",
+   "level": "A1.2",
+   "article": "der",
+   "plural": "Plätze"
   }
  ]
 }

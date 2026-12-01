@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796112059933,
+ "updatedAt": 1796112070673,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12888,6 +12888,17 @@
    "level": "A1.2",
    "article": "das",
    "plural": "Dörfer"
+  },
+  {
+   "id": "mx4er3f5hqhuc",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Dream",
+   "de": "Traum",
+   "level": "A1.2",
+   "article": "der",
+   "plural": "Träume"
   }
  ]
 }

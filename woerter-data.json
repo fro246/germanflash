@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111484880,
+ "updatedAt": 1796111536787,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12371,6 +12371,40 @@
     "wir": "steigen um",
     "ihr": "steigt um",
     "sie": "steigen um"
+   }
+  },
+  {
+   "id": "mx4ef0jo98wun",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to exit",
+   "de": "aussteigen",
+   "level": "A1.2",
+   "forms": {
+    "ich": "steige aus",
+    "du": "steigst aus",
+    "er": "steigt aus",
+    "wir": "steigen aus",
+    "ihr": "steigt aus",
+    "sie": "steigen aus"
+   }
+  },
+  {
+   "id": "mx4efngz71pb5",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to depart",
+   "de": "abfahren",
+   "level": "A1.2",
+   "forms": {
+    "ich": "fahre ab",
+    "du": "fährst ab",
+    "er": "fährt ab",
+    "wir": "fahren ab",
+    "ihr": "fahrt ab",
+    "sie": "fahren ab"
    }
   }
  ]

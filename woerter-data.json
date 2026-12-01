@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796112046783,
+ "updatedAt": 1796112059933,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12877,6 +12877,17 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Landschaften"
+  },
+  {
+   "id": "mx4eqv4tkjhtf",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Village",
+   "de": "Dorf",
+   "level": "A1.2",
+   "article": "das",
+   "plural": "Dörfer"
   }
  ]
 }

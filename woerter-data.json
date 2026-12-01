@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796112147913,
+ "updatedAt": 1796112193824,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12965,6 +12965,23 @@
     "wir": "schneien",
     "ihr": "schneit",
     "sie": "schneien"
+   }
+  },
+  {
+   "id": "mx4etqg08zokp",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to belong",
+   "de": "gehören",
+   "level": "A1.2",
+   "forms": {
+    "ich": "gehöre",
+    "du": "gehörst",
+    "er": "gehört",
+    "wir": "gehören",
+    "ihr": "gehört",
+    "sie": "gehören"
    }
   }
  ]

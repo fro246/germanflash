@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111373048,
+ "updatedAt": 1796111387533,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12304,6 +12304,23 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Jungendherbergen"
+  },
+  {
+   "id": "mx4ecgb0ltaas",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to reserve",
+   "de": "reservieren",
+   "level": "A1.2",
+   "forms": {
+    "ich": "reserviere",
+    "du": "reservierst",
+    "er": "reserviert",
+    "wir": "reservieren",
+    "ihr": "reserviert",
+    "sie": "reservieren"
+   }
   }
  ]
 }

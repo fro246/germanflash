@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111459934,
+ "updatedAt": 1796111484880,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12354,6 +12354,23 @@
     "wir": "steigen ein",
     "ihr": "steigt ein",
     "sie": "steigen ein"
+   }
+  },
+  {
+   "id": "mx4eejf4oo42j",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to transfer",
+   "de": "umsteigen",
+   "level": "A1.2",
+   "forms": {
+    "ich": "steige um",
+    "du": "steigst um",
+    "er": "steigt um",
+    "wir": "steigen um",
+    "ihr": "steigt um",
+    "sie": "steigen um"
    }
   }
  ]

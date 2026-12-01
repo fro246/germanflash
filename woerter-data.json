@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796112112391,
+ "updatedAt": 1796112130875,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12932,6 +12932,23 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Vorschläge"
+  },
+  {
+   "id": "mx4esdvfedjwx",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to rain",
+   "de": "regnen",
+   "level": "A1.2",
+   "forms": {
+    "ich": "regne",
+    "du": "regnest",
+    "er": "regnet",
+    "wir": "regnen",
+    "ihr": "regnet",
+    "sie": "regnen"
+   }
   }
  ]
 }

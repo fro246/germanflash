@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111996140,
+ "updatedAt": 1796112002049,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12830,6 +12830,17 @@
    "type": "noun",
    "en": "South",
    "de": "Süden",
+   "level": "A1.2",
+   "article": "der",
+   "plural": ""
+  },
+  {
+   "id": "mx4epmgxkaaum",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "West",
+   "de": "Westen",
    "level": "A1.2",
    "article": "der",
    "plural": ""

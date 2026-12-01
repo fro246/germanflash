@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111355314,
+ "updatedAt": 1796111373048,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12293,6 +12293,17 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Rezeptionen"
+  },
+  {
+   "id": "mx4ec54obv7c0",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Youth hostel",
+   "de": "Jungendherberge",
+   "level": "A1.2",
+   "article": "die",
+   "plural": "Jungendherbergen"
   }
  ]
 }

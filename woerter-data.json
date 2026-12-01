@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111214458,
+ "updatedAt": 1796111227249,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12183,6 +12183,17 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Sonnenbrillen"
+  },
+  {
+   "id": "mx4e90mp8l1rw",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Sunscreen",
+   "de": "Sonnencreme",
+   "level": "A1.2",
+   "article": "die",
+   "plural": "Sonnencremes"
   }
  ]
 }

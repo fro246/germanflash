@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796112415527,
+ "updatedAt": 1796112464684,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -497,15 +497,15 @@
   {
    "id": "muo0j9d6g4lrr",
    "hits": 2,
-   "misses": 1,
+   "misses": 2,
    "type": "noun",
    "en": "First name",
    "de": "Vorname",
    "level": "A1.1",
    "article": "der",
    "plural": "Vornamen",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muo0jjl6genya",
@@ -604,7 +604,7 @@
   {
    "id": "muo0ntavsrdok",
    "hits": 1,
-   "misses": 2,
+   "misses": 3,
    "type": "noun",
    "en": "Country",
    "de": "Land",
@@ -5959,16 +5959,16 @@
   },
   {
    "id": "muxw8gqnnkf4b",
-   "hits": 2,
-   "misses": 1,
+   "hits": 3,
+   "misses": 2,
    "type": "noun",
    "en": "Entry",
    "de": "Eintritt",
    "level": "A1.1",
    "article": "der",
    "plural": "Eintritte",
-   "box": 2,
-   "streak": 2
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxw8r1tomx0m",
@@ -8210,7 +8210,7 @@
   },
   {
    "id": "mw12zwu1yebil",
-   "hits": 2,
+   "hits": 3,
    "misses": 2,
    "type": "noun",
    "en": "Drops",
@@ -8218,8 +8218,8 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Tropfen",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mw1305no5jav2",
@@ -9738,12 +9738,14 @@
   },
   {
    "id": "mwf095vzp907b",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "soon",
    "de": "bald",
-   "level": "A1.2"
+   "level": "A1.2",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwf097m8j03or",

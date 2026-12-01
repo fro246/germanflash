@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111839599,
+ "updatedAt": 1796111854102,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12668,6 +12668,15 @@
    "type": "other",
    "en": "windy",
    "de": "windig",
+   "level": "A1.2"
+  },
+  {
+   "id": "mx4emgbandub5",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "first",
+   "de": "erst",
    "level": "A1.2"
   }
  ]

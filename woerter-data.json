@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111264123,
+ "updatedAt": 1796111271503,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12216,6 +12216,17 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Schlafsäcke"
+  },
+  {
+   "id": "mx4e9yrzdwng0",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Tent",
+   "de": "Zelt",
+   "level": "A1.2",
+   "article": "das",
+   "plural": "Zelte"
   }
  ]
 }

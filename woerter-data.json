@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111622857,
+ "updatedAt": 1796111640108,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12474,6 +12474,17 @@
     "ihr": "liegt",
     "sie": "liegen"
    }
+  },
+  {
+   "id": "mx4ehv70cgag6",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Trip",
+   "de": "Reise",
+   "level": "A1.2",
+   "article": "die",
+   "plural": "Reisen"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111809203,
+ "updatedAt": 1796111819347,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12632,6 +12632,15 @@
    "type": "other",
    "en": "sometimes",
    "de": "etwas",
+   "level": "A1.2"
+  },
+  {
+   "id": "mx4elphvcjzlx",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "opposite",
+   "de": "gegenüber",
    "level": "A1.2"
   }
  ]

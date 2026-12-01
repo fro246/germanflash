@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796112091681,
+ "updatedAt": 1796112112391,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12921,6 +12921,17 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Tanten"
+  },
+  {
+   "id": "mx4erzlzic6l2",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Suggestion",
+   "de": "Vorschlag",
+   "level": "A1.2",
+   "article": "der",
+   "plural": "Vorschläge"
   }
  ]
 }

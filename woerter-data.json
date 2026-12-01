@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796111227249,
+ "updatedAt": 1796111238572,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12194,6 +12194,17 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Sonnencremes"
+  },
+  {
+   "id": "mx4e99d8vdaq5",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Dishes",
+   "de": "Geschirr",
+   "level": "A1.2",
+   "article": "das",
+   "plural": ""
   }
  ]
 }

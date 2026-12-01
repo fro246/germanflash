@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796112002049,
+ "updatedAt": 1796112026168,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -12843,6 +12843,17 @@
    "de": "Westen",
    "level": "A1.2",
    "article": "der",
+   "plural": ""
+  },
+  {
+   "id": "mx4eq52w1u6ls",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Culture",
+   "de": "Kultur",
+   "level": "A1.2",
+   "article": "die",
    "plural": ""
   }
  ]

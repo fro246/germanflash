@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796112761939,
+ "updatedAt": 1796112813739,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -616,7 +616,7 @@
   },
   {
    "id": "muo0o1z30fb1o",
-   "hits": 2,
+   "hits": 3,
    "misses": 0,
    "type": "verb",
    "en": "to come",
@@ -630,8 +630,8 @@
     "ihr": "kommt",
     "sie": "kommen"
    },
-   "box": 3,
-   "streak": 5
+   "box": 4,
+   "streak": 6
   },
   {
    "id": "muo0pe2oy7h6l",
@@ -2672,13 +2672,15 @@
   {
    "id": "muvfoz4i5ilc1",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Concert Ticket",
    "de": "Konzertkarte",
    "level": "A1.1",
    "article": "die",
-   "plural": "Konzertkarten"
+   "plural": "Konzertkarten",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muvfp5ynxfibo",
@@ -6713,14 +6715,16 @@
   },
   {
    "id": "mvkvgfvhohqq9",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "noun",
    "en": "Battery",
    "de": "Akku",
    "level": "A1.2",
    "article": "der",
-   "plural": "Akkus"
+   "plural": "Akkus",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mvkvgrc8bi7dt",
@@ -9761,14 +9765,14 @@
   },
   {
    "id": "mwf097m8j03or",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "other",
    "en": "never",
    "de": "nie",
    "level": "A1.2",
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "mwf09cwst7jt5",
@@ -10270,13 +10274,15 @@
   {
    "id": "mwnfkdxtp1wqi",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Study",
    "de": "Studium",
    "level": "A1.2",
    "article": "das",
-   "plural": "Studien"
+   "plural": "Studien",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwnfkjsdcg8ya",
@@ -10847,7 +10853,7 @@
   },
   {
    "id": "mwnfzc6wwnt1m",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "verb",
    "en": "to run",
@@ -10860,7 +10866,9 @@
     "wir": "laufen",
     "ihr": "lauft",
     "sie": "laufen"
-   }
+   },
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwxomr1638rud",
@@ -11417,7 +11425,7 @@
   {
    "id": "mwxp3qiskwaug",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "verb",
    "en": "to try on",
    "de": "anprobieren",
@@ -11429,7 +11437,9 @@
     "wir": "probieren an",
     "ihr": "probiert an",
     "sie": "probieren an"
-   }
+   },
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwxp4c7oupmgf",
@@ -12473,7 +12483,7 @@
   },
   {
    "id": "mx4egx1mt9nmi",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "verb",
    "en": "to use",
@@ -12486,7 +12496,9 @@
     "wir": "benutzen",
     "ihr": "benutzt",
     "sie": "benutzen"
-   }
+   },
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mx4ehhvtf42tk",

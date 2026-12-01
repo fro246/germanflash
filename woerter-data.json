@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796112464684,
+ "updatedAt": 1796112513907,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -168,7 +168,7 @@
   },
   {
    "id": "muna0njxd2aij",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "noun",
    "en": "Movie theater",
@@ -176,8 +176,8 @@
    "level": "A1.1",
    "article": "das",
    "plural": "Kinos",
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "muna0v46e7do3",
@@ -497,7 +497,7 @@
   {
    "id": "muo0j9d6g4lrr",
    "hits": 2,
-   "misses": 2,
+   "misses": 3,
    "type": "noun",
    "en": "First name",
    "de": "Vorname",
@@ -603,7 +603,7 @@
   },
   {
    "id": "muo0ntavsrdok",
-   "hits": 1,
+   "hits": 2,
    "misses": 3,
    "type": "noun",
    "en": "Country",
@@ -611,8 +611,8 @@
    "level": "A1.1",
    "article": "das",
    "plural": "Länder",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muo0o1z30fb1o",
@@ -5690,7 +5690,7 @@
   },
   {
    "id": "muxw0q10uagh8",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "verb",
    "en": "to pay for",
@@ -5704,8 +5704,8 @@
     "ihr": "bezahlt",
     "sie": "bezahlen"
    },
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "muxw0tpf0bet3",
@@ -13011,7 +13011,7 @@
   },
   {
    "id": "mx4eu4q7xyr0c",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "verb",
    "en": "to wish",
@@ -13024,7 +13024,9 @@
     "wir": "wünschen",
     "ihr": "wünscht",
     "sie": "wünschen"
-   }
+   },
+   "box": 2,
+   "streak": 4
   }
  ]
 }

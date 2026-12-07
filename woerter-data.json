@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796112851612,
+ "updatedAt": 1796112878570,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -5814,14 +5814,16 @@
   },
   {
    "id": "muxw34zul1jwf",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "noun",
    "en": "Cup",
    "de": "Tasse",
    "level": "A1.1",
    "article": "die",
-   "plural": "Tassen"
+   "plural": "Tassen",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "muxw3cf43mvol",
@@ -10274,7 +10276,7 @@
   {
    "id": "mwnfkdxtp1wqi",
    "hits": 0,
-   "misses": 2,
+   "misses": 3,
    "type": "noun",
    "en": "Study",
    "de": "Studium",
@@ -11109,14 +11111,16 @@
   },
   {
    "id": "mwxossqmg4wjq",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "noun",
    "en": "Bag",
    "de": "Tasche",
    "level": "A1.2",
    "article": "die",
-   "plural": "Taschen"
+   "plural": "Taschen",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwxotg6342fiw",

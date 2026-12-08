@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796739934760,
+ "updatedAt": 1796739986345,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -5638,7 +5638,7 @@
   },
   {
    "id": "muxvzserboh91",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "noun",
    "en": "Check / bill",
@@ -5646,8 +5646,8 @@
    "level": "A1.1",
    "article": "die",
    "plural": "Rechnungen",
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "muxw03c78dsbu",
@@ -10191,16 +10191,16 @@
   },
   {
    "id": "mwnfhyvpvple0",
-   "hits": 1,
-   "misses": 0,
+   "hits": 2,
+   "misses": 1,
    "type": "noun",
    "en": "Artist",
    "de": "Künstler",
    "level": "A1.2",
    "article": "der",
    "plural": "Künstler",
-   "box": 2,
-   "streak": 4
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwnfi5wtubm4i",
@@ -12261,13 +12261,15 @@
   {
    "id": "mx4e9t2zj9nze",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Sleeping bag",
    "de": "Schlafsack",
    "level": "A1.2",
    "article": "der",
-   "plural": "Schlafsäcke"
+   "plural": "Schlafsäcke",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mx4e9yrzdwng0",
@@ -12568,14 +12570,16 @@
   },
   {
    "id": "mx4eitq3x0mlg",
-   "hits": 0,
-   "misses": 0,
+   "hits": 1,
+   "misses": 1,
    "type": "noun",
    "en": "Platform (train)",
    "de": "Bahnsteig",
    "level": "A1.2",
    "article": "der",
-   "plural": "Bahnsteige"
+   "plural": "Bahnsteige",
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mx4ej0u11k35g",
@@ -12775,12 +12779,14 @@
   },
   {
    "id": "mx4en1aiogn6j",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "wonderful",
    "de": "wunderbar",
-   "level": "A1.2"
+   "level": "A1.2",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mx4endp0psjmc",

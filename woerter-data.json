@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796722729738,
+ "updatedAt": 1796722783975,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -558,7 +558,7 @@
   },
   {
    "id": "muo0lbwq697u7",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "verb",
    "en": "to live",
@@ -572,8 +572,8 @@
     "ihr": "wohnt",
     "sie": "wohnen"
    },
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "muo0lubw31tju",
@@ -6028,7 +6028,7 @@
   {
    "id": "muxw9w7a8cr5u",
    "hits": 2,
-   "misses": 3,
+   "misses": 4,
    "type": "verb",
    "en": "to start",
    "de": "beginnen",
@@ -6141,7 +6141,7 @@
   },
   {
    "id": "muxwehiruqom8",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "verb",
    "en": "to join in",
@@ -6155,8 +6155,8 @@
     "ihr": "macht mit",
     "sie": "machen mit"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxwibrgmfp4h",
@@ -10457,7 +10457,7 @@
   },
   {
    "id": "mwnfq4figdc9r",
-   "hits": 0,
+   "hits": 1,
    "misses": 3,
    "type": "verb",
    "en": "to connect",
@@ -10471,8 +10471,8 @@
     "ihr": "verbindet",
     "sie": "verbinden"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwnfqmj8gnoyn",
@@ -12445,7 +12445,7 @@
   {
    "id": "mx4efngz71pb5",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "verb",
    "en": "to depart",
    "de": "abfahren",
@@ -12457,7 +12457,9 @@
     "wir": "fahren ab",
     "ihr": "fahrt ab",
     "sie": "fahren ab"
-   }
+   },
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mx4eghcau213j",

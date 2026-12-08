@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796720430899,
+ "updatedAt": 1796720831848,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -9487,7 +9487,7 @@
   },
   {
    "id": "mwf05ccao1rig",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "verb",
    "en": "to rent out",
@@ -9501,8 +9501,8 @@
     "ihr": "vermietet",
     "sie": "vermieten"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwf05im66fopw",
@@ -10456,7 +10456,7 @@
   {
    "id": "mwnfq4figdc9r",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "verb",
    "en": "to connect",
    "de": "verbinden",
@@ -10468,7 +10468,9 @@
     "wir": "verbinden",
     "ihr": "verbindet",
     "sie": "verbinden"
-   }
+   },
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwnfqmj8gnoyn",

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796720831848,
+ "updatedAt": 1796720842921,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -6615,7 +6615,7 @@
   {
    "id": "mvkvecopnzguc",
    "hits": 3,
-   "misses": 2,
+   "misses": 3,
    "type": "verb",
    "en": "to save",
    "de": "speichern",

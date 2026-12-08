@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796720842921,
+ "updatedAt": 1796722729738,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -6028,7 +6028,7 @@
   {
    "id": "muxw9w7a8cr5u",
    "hits": 2,
-   "misses": 2,
+   "misses": 3,
    "type": "verb",
    "en": "to start",
    "de": "beginnen",
@@ -6041,8 +6041,8 @@
     "ihr": "beginnt",
     "sie": "beginnen"
    },
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxwa05zv4pxo",
@@ -6142,7 +6142,7 @@
   {
    "id": "muxwehiruqom8",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "verb",
    "en": "to join in",
    "de": "mitmachen",
@@ -6154,7 +6154,9 @@
     "wir": "machen mit",
     "ihr": "macht mit",
     "sie": "machen mit"
-   }
+   },
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxwibrgmfp4h",
@@ -6614,7 +6616,7 @@
   },
   {
    "id": "mvkvecopnzguc",
-   "hits": 3,
+   "hits": 4,
    "misses": 3,
    "type": "verb",
    "en": "to save",
@@ -6628,8 +6630,8 @@
     "ihr": "speichert",
     "sie": "speichern"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mvkvehe60vzrt",
@@ -7523,7 +7525,7 @@
   },
   {
    "id": "mvzrvqp4ted53",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "verb",
    "en": "to forget",
@@ -7537,8 +7539,8 @@
     "ihr": "vergesst",
     "sie": "vergessen"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mvzrvwzn7nj9n",
@@ -10456,7 +10458,7 @@
   {
    "id": "mwnfq4figdc9r",
    "hits": 0,
-   "misses": 1,
+   "misses": 3,
    "type": "verb",
    "en": "to connect",
    "de": "verbinden",

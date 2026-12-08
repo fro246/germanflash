@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796722837842,
+ "updatedAt": 1796739934760,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -708,14 +708,14 @@
   },
   {
    "id": "muo0qybewg2x2",
-   "hits": 2,
+   "hits": 3,
    "misses": 1,
    "type": "other",
    "en": "Goodbye",
    "de": "Auf Wiedersehen",
    "level": "A1.1",
-   "box": 2,
-   "streak": 2
+   "box": 3,
+   "streak": 3
   },
   {
    "id": "muo0sbhkob2zf",
@@ -10398,13 +10398,13 @@
   {
    "id": "mwnfn7mgcazti",
    "hits": 1,
-   "misses": 2,
+   "misses": 3,
    "type": "other",
    "en": "occupied",
    "de": "besetzt",
    "level": "A1.2",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwnfodtzgy8ve",

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796719243265,
+ "updatedAt": 1796720418620,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -6481,7 +6481,7 @@
   },
   {
    "id": "mvkvbanh0i5jo",
-   "hits": 2,
+   "hits": 3,
    "misses": 0,
    "type": "verb",
    "en": "to explain",
@@ -6495,8 +6495,8 @@
     "ihr": "erklärt",
     "sie": "erklären"
    },
-   "box": 3,
-   "streak": 5
+   "box": 4,
+   "streak": 6
   },
   {
    "id": "mvkvbjfrymxgj",
@@ -6615,7 +6615,7 @@
   {
    "id": "mvkvecopnzguc",
    "hits": 3,
-   "misses": 1,
+   "misses": 2,
    "type": "verb",
    "en": "to save",
    "de": "speichern",
@@ -6628,8 +6628,8 @@
     "ihr": "speichert",
     "sie": "speichern"
    },
-   "box": 2,
-   "streak": 2
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mvkvehe60vzrt",
@@ -9486,7 +9486,7 @@
   {
    "id": "mwf05ccao1rig",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "verb",
    "en": "to rent out",
    "de": "vermieten",
@@ -9498,7 +9498,9 @@
     "wir": "vermieten",
     "ihr": "vermietet",
     "sie": "vermieten"
-   }
+   },
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwf05im66fopw",

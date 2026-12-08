@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796720418620,
+ "updatedAt": 1796720430899,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -7524,7 +7524,7 @@
   {
    "id": "mvzrvqp4ted53",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "verb",
    "en": "to forget",
    "de": "vergessen",
@@ -7536,7 +7536,9 @@
     "wir": "vergessen",
     "ihr": "vergesst",
     "sie": "vergessen"
-   }
+   },
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mvzrvwzn7nj9n",

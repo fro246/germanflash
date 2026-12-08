@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796722783975,
+ "updatedAt": 1796722837842,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -3640,7 +3640,7 @@
   {
    "id": "muxtpbarlswm9",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "verb",
    "en": "to buy",
    "de": "kaufen",
@@ -3652,7 +3652,9 @@
     "wir": "kaufen",
     "ihr": "kauft",
     "sie": "kaufen"
-   }
+   },
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxtpyr4urkf8",
@@ -6027,7 +6029,7 @@
   },
   {
    "id": "muxw9w7a8cr5u",
-   "hits": 2,
+   "hits": 3,
    "misses": 4,
    "type": "verb",
    "en": "to start",
@@ -6041,8 +6043,8 @@
     "ihr": "beginnt",
     "sie": "beginnen"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxwa05zv4pxo",
@@ -7018,7 +7020,7 @@
   {
    "id": "mvkvp193harcp",
    "hits": 2,
-   "misses": 1,
+   "misses": 2,
    "type": "verb",
    "en": "to talk",
    "de": "reden",
@@ -7031,8 +7033,8 @@
     "ihr": "redet",
     "sie": "reden"
    },
-   "box": 2,
-   "streak": 2
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mvkvpb3evrq16",
@@ -12444,7 +12446,7 @@
   },
   {
    "id": "mx4efngz71pb5",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "verb",
    "en": "to depart",
@@ -12458,8 +12460,8 @@
     "ihr": "fahrt ab",
     "sie": "fahren ab"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mx4eghcau213j",

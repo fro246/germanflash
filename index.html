@@ -36,7 +36,7 @@
     border-bottom: 3px solid transparent; margin-bottom: -2px; white-space: nowrap; }
   nav button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); }
   button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 3px solid var(--der); outline-offset: 2px; }
-  section[hidden], .overlay[hidden], .nouns[hidden], .verbs[hidden], .bar[hidden] { display: none; }
+  [hidden] { display: none !important; }
 
   .bar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; align-items: center; }
   .bar .lbl { font-size: 13px; color: var(--muted); min-width: 62px; }
@@ -82,6 +82,9 @@
   .list .de { font-weight: 600; } .list .en { color: var(--muted); font-size: 14px; font-weight: 400; }
   .list .extra { color: var(--muted); font-size: 13px; }
   .lv { font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 0 7px; margin-left: 8px; font-weight: 500; }
+  #filtersBox { margin: 0 0 6px; }
+  #filtersSummary { color: var(--muted); font-weight: 500; font-size: 14px; margin-bottom: 10px; }
+  .field-note { color: var(--muted); font-size: 13px; margin: 4px 0 0; }
   .form-title { font-family: var(--display); font-weight: 700; font-size: 22px; margin: 0 0 14px; }
   h3 { font-family: var(--display); font-size: 18px; margin: 22px 0 8px; }
   details { margin: 6px 0 14px; } summary { cursor: pointer; font-weight: 600; }
@@ -118,15 +121,26 @@
       <button class="chip" data-d="de2en" aria-pressed="false">German → English</button>
       <button class="chip" data-d="mixed" aria-pressed="false">Mixed</button>
     </div>
+    <details id="filtersBox" open>
+    <summary id="filtersSummary">What to practice</summary>
     <div class="bar" id="levelBar" hidden></div>
+    <div class="bar" id="topicBar" hidden></div>
     <div class="bar" id="filters">
       <span class="lbl">Words</span>
       <button class="chip" data-f="all" aria-pressed="true">All</button>
       <button class="chip" data-f="noun" aria-pressed="false">Nouns</button>
       <button class="chip" data-f="verb" aria-pressed="false">Verbs</button>
       <button class="chip" data-f="other" aria-pressed="false">Other</button>
-      <button class="chip" id="missedChip" aria-pressed="false">Missed only</button>
     </div>
+    <div class="bar" id="focusBar">
+      <span class="lbl">Focus</span>
+      <button class="chip" data-focus="all" aria-pressed="true">Everything</button>
+      <button class="chip" data-focus="new" aria-pressed="false">New</button>
+      <button class="chip" data-focus="learning" aria-pressed="false">Learning</button>
+      <button class="chip" data-focus="missed" aria-pressed="false">Missed</button>
+      <button class="chip" data-focus="recent" aria-pressed="false">Newest 25</button>
+    </div>
+    </details>
     <div class="score" id="score"></div>
     <div id="practiceArea"></div>
   </section>
@@ -145,6 +159,9 @@
           </select>
         </div>
         <div class="field"><label for="fLevel">Level (where you learned it)</label><select id="fLevel"></select></div>
+        <div class="field"><label for="fTopic">Topic or lesson (optional)</label>
+          <input type="text" id="fTopic" list="topicList" placeholder="e.g. Food, Family, Lektion 3" autocomplete="off">
+          <datalist id="topicList"></datalist></div>
         <div class="field"><label for="fEn">English meaning</label><input type="text" id="fEn" placeholder="house" autocomplete="off"></div>
         <div class="field"><label for="fDe" id="fDeLabel">German word</label><input type="text" id="fDe" placeholder="Haus" autocomplete="off"></div>
 
@@ -170,6 +187,9 @@
             <div class="field"><label for="v_ihr">ihr</label><input type="text" id="v_ihr" autocomplete="off"></div>
             <div class="field"><label for="v_sie">sie / Sie</label><input type="text" id="v_sie" autocomplete="off"></div>
           </div>
+          <div class="field"><label for="v_perf">Perfekt (er / sie / es)</label>
+            <input type="text" id="v_perf" placeholder="hat gemacht" autocomplete="off">
+            <p class="field-note">For example “hat gemacht” or “ist gegangen”. Two options: “hat gezogen/ist gezogen”. Optional.</p></div>
         </div>
       </div>
       <div class="keys" id="addKeys" aria-label="Special characters">
@@ -187,18 +207,32 @@
   <section id="tab-list" hidden>
     <div class="row">
       <input type="text" id="search" placeholder="Search words…" style="flex:1; min-width:160px" aria-label="Search words" autocomplete="off">
-      <select id="listFilter" style="width:auto" aria-label="Filter by type">
+    </div>
+    <div class="row" style="margin-top:10px">
+      <select id="listFilter" style="width:auto; font-size:15px; padding:6px 10px" aria-label="Filter by type">
         <option value="all">All types</option><option value="noun">Nouns</option>
         <option value="verb">Verbs</option><option value="other">Other</option>
       </select>
-      <select id="listLevel" style="width:auto" aria-label="Filter by level"></select>
+      <select id="listLevel" style="width:auto; font-size:15px; padding:6px 10px" aria-label="Filter by level"></select>
+      <select id="listTopic" style="width:auto; font-size:15px; padding:6px 10px" aria-label="Filter by topic"></select>
+      <select id="listSort" style="width:auto; font-size:15px; padding:6px 10px" aria-label="Sort order">
+        <option value="level">Sort: by level</option><option value="new">Sort: newest first</option><option value="az">Sort: A–Z</option>
+      </select>
     </div>
     <div class="row" style="margin-top:10px">
       <span class="note" style="margin:0">Set the level of all words shown:</span>
       <select id="bulkLevel" style="width:auto; font-size:15px; padding:6px 10px" aria-label="Level to apply"></select>
       <button class="btn ghost small" id="bulkApply">Apply</button>
     </div>
+    <div class="row" style="margin-top:10px">
+      <span class="note" style="margin:0">Set the topic of all words shown:</span>
+      <input type="text" id="bulkTopic" list="topicList" placeholder="e.g. Food" autocomplete="off" aria-label="Topic to apply" style="width:150px; font-size:15px; padding:6px 10px">
+      <button class="btn ghost small" id="bulkTopicApply">Apply</button>
+    </div>
+    <div class="row" style="margin-top:10px"><button class="btn ghost small" id="fillPerfekt" hidden>Fill in Perfekt forms</button></div>
+    <div class="note" id="listCount" style="margin:14px 0 0"></div>
     <ul class="list" id="wordList"></ul>
+    <div class="row" id="moreRow" style="margin-top:12px" hidden><button class="btn ghost" id="moreBtn">Show more</button></div>
   </section>
 
   <!-- SAVE & SYNC -->
@@ -284,11 +318,279 @@
   var BOX_WEIGHT = [10, 5, 3, 1.5, 0.6], UNSEEN_WEIGHT = 4;
   var words = [], updatedAt = 0;
   var current = null, checked = false, lastId = null, cardCount = 0, retry = [];
-  var filter = "all", missedOnly = false, direction = "en2de", levelSel = [], lastLevel = "A1.1";
+  var filter = "all", focus = "all", direction = "en2de", levelSel = [], lastLevel = "A1.1";
+  var topicSel = [], lastTopic = "", filtersOpen = true, RECENT_N = 25;
   var stats = { right: 0, total: 0 };
   var editingId = null, lastInput = null;
   var cfg = { owner: "", repo: "", branch: "main", path: "woerter-data.json", token: "", lastSync: 0 };
   var sha = null, dirty = false, pushing = false, pushTimer = null, pushDue = 0;
+
+  /* ---------- Perfekt guesser ---------- */
+  var PERF_TABLE = {};
+  `abfahren|ist abgefahren
+abholen|hat abgeholt
+anfangen|hat angefangen
+ankommen|ist angekommen
+anmachen|hat angemacht
+annehmen|hat angenommen
+anprobieren|hat anprobiert
+anrufen|hat angerufen
+anziehen|hat angezogen
+arbeiten|hat gearbeitet
+aufhören|hat aufgehört
+aufmachen|hat aufgemacht
+aufschreiben|hat aufgeschrieben
+aufstehen|ist aufgestanden
+ausgehen|ist ausgegangen
+ausmachen|hat ausgemacht
+aussehen|hat ausgesehen
+aussteigen|ist ausgestiegen
+ausziehen|hat ausgezogen/ist ausgezogen
+baden|hat gebadet
+bedeuten|hat bedeutet
+beginnen|hat begonnen
+bekommen|hat bekommen
+benutzen|hat benutzt
+besichtigen|hat besichtigt
+bestellen|hat bestellt
+besuchen|hat besucht
+betreuen|hat betreut
+bewegen|hat bewegt
+bezahlen|hat bezahlt
+bleiben|ist geblieben
+brauchen|hat gebraucht
+bringen|hat gebracht
+buchstabieren|hat buchstabiert
+dauern|hat gedauert
+denken|hat gedacht
+drucken|hat gedruckt
+duschen|hat geduscht
+dürfen|hat gedurft
+eingeben|hat eingegeben
+einkaufen|hat eingekauft
+einladen|hat eingeladen
+einpacken|hat eingepackt
+einschlafen|ist eingeschlafen
+einsteigen|ist eingestiegen
+empfehlen|hat empfohlen
+enden|hat geendet
+entdecken|hat entdeckt
+erklären|hat erklärt
+erkältet sein|ist erkältet gewesen
+essen|hat gegessen
+fahren|ist gefahren
+feiern|hat gefeiert
+fernsehen|hat ferngesehen
+finden|hat gefunden
+fliegen|ist geflogen
+fotografieren|hat fotografiert
+fragen|hat gefragt
+frühstücken|hat gefrühstückt
+geben|hat gegeben
+gefallen|hat gefallen
+gehen|ist gegangen
+gehören|hat gehört
+genießen|hat genossen
+glauben|hat geglaubt
+grillen|hat gegrillt
+heißen|hat geheißen
+hochfahren|hat hochgefahren/ist hochgefahren
+holen|hat geholt
+husten|hat gehustet
+hören|hat gehört
+interessieren|hat interessiert
+joggen|ist gejoggt/hat gejoggt
+kaufen|hat gekauft
+klettern|ist geklettert/hat geklettert
+kochen|hat gekocht
+kommen|ist gekommen
+korrigieren|hat korrigiert
+kosten|hat gekostet
+kriegen|hat gekriegt
+können|hat gekonnt
+laufen|ist gelaufen
+lesen|hat gelesen
+liegen|hat gelegen
+machen|hat gemacht
+malen|hat gemalt
+meinen|hat gemeint
+melden|hat gemeldet
+mieten|hat gemietet
+mitbringen|hat mitgebracht
+mitkommen|ist mitgekommen
+mitmachen|hat mitgemacht
+mitnehmen|hat mitgenommen
+möchten|
+mögen|hat gemocht
+müssen|hat gemusst
+nachfragen|hat nachgefragt
+nehmen|hat genommen
+nerven|hat genervt
+notieren|hat notiert
+packen|hat gepackt
+passen|hat gepasst
+passieren|ist passiert
+probieren|hat probiert
+rauchen|hat geraucht
+raten|hat geraten
+reden|hat geredet
+regnen|hat geregnet
+reisen|ist gereist
+reservieren|hat reserviert
+riechen|hat gerochen
+sagen|hat gesagt
+sammeln|hat gesammelt
+sauber machen|hat sauber gemacht
+schaffen|hat geschafft
+schenken|hat geschenkt
+schicken|hat geschickt
+schlafen|hat geschlafen
+schließen|hat geschlossen
+schmecken|hat geschmeckt
+schmerzen|hat geschmerzt
+schneiden|hat geschnitten
+schneien|hat geschneit
+schrieben|hat geschrieben
+schwimmen|ist geschwommen/hat geschwommen
+segeln|ist gesegelt/hat gesegelt
+sehen|hat gesehen
+sein|ist gewesen
+shoppen|hat geshoppt
+singen|hat gesungen
+sitzen|hat gesessen
+sollen|hat gesollt
+speichern|hat gespeichert
+spielen|hat gespielt
+sprechen|hat gesprochen
+stattfinden|hat stattgefunden
+stehen|hat gestanden
+stellen|hat gestellt
+studieren|hat studiert
+suchen|hat gesucht
+tanzen|hat getanzt
+telefonieren|hat telefoniert
+tragen|hat getragen
+trainieren|hat trainiert
+treffen|hat getroffen
+trinken|hat getrunken
+umsteigen|ist umgestiegen
+umtauschen|hat umgetauscht
+umziehen|ist umgezogen
+unterschreiben|hat unterschrieben
+untersuchen|hat untersucht
+verbinden|hat verbunden
+verdienen|hat verdient
+vergessen|hat vergessen
+vermieten|hat vermietet
+vermissen|hat vermisst
+verpassen|hat verpasst
+versuchen|hat versucht
+verwenden|hat verwendet
+vorbei sein|ist vorbei gewesen
+vorlesen|hat vorgelesen
+wandern|ist gewandert
+warten|hat gewartet
+waschen|hat gewaschen
+wechseln|hat gewechselt
+wecken|hat geweckt
+weitermachen|hat weitergemacht
+werden|ist geworden
+wiederholen|hat wiederholt
+wiegen|hat gewogen
+willkommen|
+wissen|hat gewusst
+wohnen|hat gewohnt
+wollen|hat gewollt
+wünschen|hat gewünscht
+zahlen|hat gezahlt
+zeichnen|hat gezeichnet
+zeigen|hat gezeigt
+ziehen|hat gezogen/ist gezogen
+zuordnen|hat zugeordnet
+zurückschicken|hat zurückgeschickt
+züruck fahren|ist zurückgefahren
+zurück fahren|ist zurückgefahren
+öffnen|hat geöffnet
+übernachten|hat übernachtet
+überweisen|hat überwiesen
+haben|hat gehabt
+tun|hat getan
+lassen|hat gelassen
+fangen|hat gefangen
+halten|hat gehalten
+helfen|hat geholfen
+schreiben|hat geschrieben
+rufen|hat gerufen
+steigen|ist gestiegen
+fallen|ist gefallen
+sterben|ist gestorben
+gewinnen|hat gewonnen
+verlieren|hat verloren
+kennen|hat gekannt
+nennen|hat genannt
+rennen|ist gerannt
+bitten|hat gebeten
+bieten|hat geboten
+heben|hat gehoben
+lügen|hat gelogen
+schieben|hat geschoben
+springen|ist gesprungen
+stehlen|hat gestohlen
+streiten|hat gestritten
+werfen|hat geworfen
+zwingen|hat gezwungen
+backen|hat gebacken
+brechen|hat gebrochen
+greifen|hat gegriffen
+leihen|hat geliehen
+messen|hat gemessen
+scheinen|hat geschienen
+sinken|ist gesunken
+vergleichen|hat verglichen
+verstehen|hat verstanden
+entstehen|ist entstanden
+bestehen|hat bestanden
+erfahren|hat erfahren
+aufwachen|ist aufgewacht
+anbieten|hat angeboten
+abgeben|hat abgegeben
+aufräumen|hat aufgeräumt`.split("\n").forEach(function (l) {
+    var i = l.indexOf("|"); if (i > 0) PERF_TABLE[l.slice(0, i).trim()] = l.slice(i + 1).trim();
+  });
+  var SEP_PREFIXES = ["zurück", "zusammen", "weiter", "hoch", "fern", "weg", "mit", "nach", "vor", "auf", "aus", "ein", "an", "ab", "zu", "um"];
+  var INSEP_PREFIXES = ["miss", "emp", "ent", "ver", "zer", "be", "er", "ge"];
+  var NO_SPLIT = ["antworten", "abonnieren", "analysieren", "umarmen", "anzeigen"];
+  function composePerf(g, prefix, separable) {
+    var alts = g.split("/");
+    if (!alts.every(function (a) { return a.split(" ").length === 2; })) return "";
+    return alts.map(function (a) {
+      var i = a.indexOf(" "), part = a.slice(i + 1);
+      return a.slice(0, i) + " " + prefix + (separable ? part : part.replace(/^ge/, ""));
+    }).join("/");
+  }
+  // Best guess for the Perfekt (er/sie/es) of a verb. Always worth a quick check.
+  function guessPerfekt(inf) {
+    inf = String(inf || "").trim().toLowerCase();
+    if (!inf) return "";
+    if (Object.prototype.hasOwnProperty.call(PERF_TABLE, inf)) return PERF_TABLE[inf];
+    if (/\s/.test(inf) || NO_SPLIT.indexOf(inf) > -1 || !/n$/.test(inf)) return "";
+    var i, p, rest, g;
+    for (i = 0; i < SEP_PREFIXES.length; i++) {
+      p = SEP_PREFIXES[i];
+      if (inf.indexOf(p) === 0 && inf.length - p.length >= 5) {
+        rest = inf.slice(p.length); g = guessPerfekt(rest);
+        if (g) { g = composePerf(g, p, true); if (g) return g; }
+      }
+    }
+    for (i = 0; i < INSEP_PREFIXES.length; i++) {
+      p = INSEP_PREFIXES[i]; rest = inf.slice(p.length);
+      if (inf.indexOf(p) === 0 && PERF_TABLE[rest]) { g = composePerf(PERF_TABLE[rest], p, false); if (g) return g; }
+    }
+    var stem = /en$/.test(inf) ? inf.slice(0, -2) : inf.slice(0, -1);
+    var endT = stem + (/[td]$|(ch|[bdfgkpt])[nm]$/.test(stem) ? "et" : "t");
+    if (/ieren$/.test(inf) || INSEP_PREFIXES.some(function (q) { return inf.indexOf(q) === 0; })) return "hat " + endT;
+    return "hat ge" + endT;
+  }
 
   /* ---------- Helpers ---------- */
   function $(id) { return document.getElementById(id); }
@@ -342,7 +644,9 @@
     try { var c = JSON.parse(localStorage.getItem(KEY_CFG)); if (c) cfg = Object.assign(cfg, c); } catch (e) {}
     try {
       var s = JSON.parse(localStorage.getItem(KEY_SET));
-      if (s) { if (s.direction) direction = s.direction; if (Array.isArray(s.levels)) levelSel = s.levels; if (s.lastLevel != null) lastLevel = s.lastLevel; }
+      if (s) { if (s.direction) direction = s.direction; if (Array.isArray(s.levels)) levelSel = s.levels; if (s.lastLevel != null) lastLevel = s.lastLevel;
+        if (Array.isArray(s.topics)) topicSel = s.topics; if (typeof s.lastTopic === "string") lastTopic = s.lastTopic;
+        if (typeof s.filtersOpen === "boolean") filtersOpen = s.filtersOpen; }
     } catch (e) {}
   }
   function persist() {
@@ -350,7 +654,7 @@
     catch (e) { return false; }
   }
   function saveSettings() {
-    try { localStorage.setItem(KEY_SET, JSON.stringify({ direction: direction, levels: levelSel, lastLevel: lastLevel })); } catch (e) {}
+    try { localStorage.setItem(KEY_SET, JSON.stringify({ direction: direction, levels: levelSel, lastLevel: lastLevel, topics: topicSel, lastTopic: lastTopic, filtersOpen: filtersOpen })); } catch (e) {}
   }
   function saveCfg() { try { localStorage.setItem(KEY_CFG, JSON.stringify(cfg)); } catch (e) {} }
   // kind: "edit" (push soon) or "progress" (push later)
@@ -366,7 +670,7 @@
     tabs.forEach(function (t) { $("tab-" + t).hidden = t !== name; });
     document.querySelectorAll("nav button").forEach(function (b) { b.setAttribute("aria-selected", b.dataset.tab === name ? "true" : "false"); });
     if (name === "practice") nextCard(true);
-    if (name === "list") renderList();
+    if (name === "list") resetList();
     if (name === "add" && editingId === null) resetForm();
     if (name === "backup") fillSyncForm();
   }
@@ -379,12 +683,22 @@
   // A word counts as "missed" until you get it right 3 times in a row
   function isMissed(w) { return (w.misses || 0) > 0 && streakOf(w) < 3; }
   function levelOk(w) { return !levelSel.length || levelSel.indexOf(w.level || "") > -1; }
+  function tk(w) { return String(w.topic || "").trim().toLowerCase(); }
+  function topicOk(w) { return !topicSel.length || topicSel.indexOf(tk(w)) > -1; }
+  function baseFilter(w) { return levelOk(w) && topicOk(w) && (filter === "all" || w.type === filter); }
+  function isNew(w) { return (w.hits || 0) + (w.misses || 0) === 0; }
+  function isLearning(w) { return !isNew(w) && (w.box == null || w.box < 3); }
+  // Words have no date field, but their id starts with the time they were created
+  function addedOf(w) { if (w.added) return w.added; var t = parseInt(String(w.id || "").slice(0, 8), 36); return t > 1e12 ? t : 0; }
   function pool() {
-    return words.filter(function (w) {
-      return levelOk(w) && (filter === "all" || w.type === filter) && (!missedOnly || isMissed(w));
-    });
+    var base = words.filter(baseFilter);
+    if (focus === "new") return base.filter(isNew);
+    if (focus === "learning") return base.filter(isLearning);
+    if (focus === "missed") return base.filter(isMissed);
+    if (focus === "recent") return base.slice().sort(function (a, b) { return addedOf(b) - addedOf(a); }).slice(0, RECENT_N);
+    return base;
   }
-  function weightOf(w) { if (missedOnly) return 1; return w.box == null ? UNSEEN_WEIGHT : BOX_WEIGHT[w.box]; }
+  function weightOf(w) { if (focus === "missed") return 1; return w.box == null ? UNSEEN_WEIGHT : BOX_WEIGHT[w.box]; }
   function pickWord() {
     var p = pool();
     if (!p.length) return null;
@@ -405,16 +719,19 @@
   }
   var FORM_KEYS = ["ich", "du", "er", "wir", "ihr", "sie"];
   var FORM_LABELS = { ich: "ich", du: "du", er: "er / sie / es", wir: "wir", ihr: "ihr", sie: "sie / Sie" };
-  // Pick 3 random forms to ask for (different from last time for this verb)
+  // Ask for either du or er/sie/es (where irregular verbs change), leaning towards the one not asked last time
   function pickForms(w) {
-    var prev = (w._lastPick || []).join(), pick, tries = 0;
-    do {
-      var a = FORM_KEYS.slice();
-      for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; }
-      pick = a.slice(0, 3).sort(function (x, y) { return FORM_KEYS.indexOf(x) - FORM_KEYS.indexOf(y); });
-      tries++;
-    } while (pick.join() === prev && tries < 6);
-    w._lastPick = pick; return pick;
+    var prev = (w._lastPick || [])[0], k = Math.random() < 0.5 ? "du" : "er";
+    if (k === prev && Math.random() < 0.7) k = k === "du" ? "er" : "du";
+    w._lastPick = [k]; return [k];
+  }
+  // Saved Perfekt if there is one, otherwise a best guess so every verb has one
+  function perfektOf(w) { return w.perfekt || guessPerfekt(w.de) || ""; }
+  // Perfekt answer: accepts "hat gemacht" or just "gemacht"; "a/b" gives several options
+  function perfektField(p) {
+    var alts = String(p).split("/").map(function (a) { return a.trim(); }).filter(Boolean), ok = [];
+    alts.forEach(function (a) { ok.push(a); var bare = a.split(" ").slice(1).join(" "); if (bare) ok.push(bare); });
+    return { label: "Perfekt (er / sie / es)", answer: ok.join("/"), show: alts.join(" or "), perfekt: alts };
   }
   function fieldsFor(w, dir) {
     if (dir === "de2en") return [{ label: "English", answer: w.en, english: true }];
@@ -425,7 +742,8 @@
     }
     if (w.type === "verb") {
       var v = w.forms || {}, out = [{ label: "Infinitive", answer: w.de }];
-      (w._pick || FORM_KEYS).forEach(function (k) { out.push({ label: FORM_LABELS[k], answer: v[k] }); });
+      (w._pick || ["du"]).forEach(function (k) { out.push({ label: FORM_LABELS[k], answer: v[k] }); });
+      var pf = perfektOf(w); if (pf) out.push(perfektField(pf));
       return out;
     }
     return [{ label: "German", answer: w.de }];
@@ -435,7 +753,9 @@
     updateScore();
     if (!words.length) { area.innerHTML = '<div class="empty">No words yet. Add your first one in the “Add word” tab.</div>'; current = null; return; }
     if (!pool().length) {
-      area.innerHTML = '<div class="empty">' + (missedOnly ? "No missed words right now. Nice work!" : "You have no words of this type yet.") + "</div>";
+      var emptyMsg = { "new": "No new words here. Everything has been practiced at least once.", learning: "Nothing in the learning stage for this selection.",
+        missed: "No missed words right now. Nice work!" }[focus] || "No words match these filters.";
+      area.innerHTML = '<div class="empty">' + emptyMsg + "</div>";
       current = null; return;
     }
     if (!(keepIfSame && current && !checked && pool().indexOf(current) > -1)) {
@@ -456,12 +776,12 @@
     } else {
       prompt = esc(w.en);
       hint = w.type === "noun" ? (w.plural ? "Type the article, the noun and its plural." : "Type the article and the noun (this one has no plural).") :
-             w.type === "verb" ? "Type the infinitive and these 3 present-tense forms." : "Type the German word.";
+             w.type === "verb" ? (perfektOf(w) ? "Type the infinitive, the form shown and the Perfekt." : "Type the infinitive and the form shown.") : "Type the German word.";
     }
     // In English → German the article color would give away the answer, so it is only shown after checking
     var html = '<div class="card ' + (w.type === "noun" && dir === "de2en" ? esc(w.article) : "") + '">' +
       '<span class="tag">' + tagName + (w.level ? '<span class="lv">' + esc(w.level) + '</span>' : '') + '</span><div class="prompt">' + prompt + '</div><p class="hint">' + hint + "</p>" +
-      '<div class="fields' + (dir === "en2de" && w.type === "verb" ? " grid2" : "") + '">';
+      '<div class="fields">';
     fields.forEach(function (f, i) {
       html += '<div class="field"><label for="p' + i + '">' + esc(f.label) + '</label>' +
         '<input type="text" id="p' + i + '" autocomplete="off" autocapitalize="off" spellcheck="false"><div class="answer" id="a' + i + '"></div></div>';
@@ -480,15 +800,16 @@
     $("showBtn").addEventListener("click", function () { checkAnswers(fields, true); });
   }
   function checkAnswers(fields, giveUp) {
-    var w = current, allOk = true, capTip = false;
+    var w = current, allOk = true, capTip = false, perfTip = "";
     fields.forEach(function (f, i) {
       var inp = $("p" + i), val = inp.value;
       var ok = !giveUp || val.trim() ? (f.english ? enMatches(val, f.answer) : matches(val, f.answer)) : false;
       if (ok && w.type === "noun" && f.label === "Noun" && val.trim()) {
         var c = val.trim()[0]; if (c === c.toLowerCase() && c !== c.toUpperCase()) capTip = true;
       }
+      if (ok && f.perfekt && !f.perfekt.some(function (a) { return norm(a) === norm(val); })) perfTip = f.perfekt.join(" or ");
       inp.classList.toggle("ok", ok); inp.classList.toggle("bad", !ok); inp.readOnly = true;
-      var shown = String(f.answer).split(f.english ? /[\/;]/ : "/").map(function (s) { return s.trim(); }).join(" or ");
+      var shown = f.show || String(f.answer).split(f.english ? /[\/;]/ : "/").map(function (s) { return s.trim(); }).join(" or ");
       $("a" + i).textContent = ok ? "" : "→ " + shown;
       if (!ok) allOk = false;
     });
@@ -505,6 +826,7 @@
     var msg = $("msg"); msg.hidden = false; msg.className = "msg " + (allOk ? "ok" : "bad");
     msg.textContent = allOk ? "Richtig!" : (giveUp ? "Here is the answer." : "Not quite. Check the corrections above.");
     if (allOk && capTip) msg.textContent += " (German nouns are always capitalized.)";
+    if (allOk && perfTip) msg.textContent += " Full form: " + perfTip + ".";
     if (allOk && (w.misses || 0) > 0) {
       if (w.streak < 3) msg.textContent += " (" + w.streak + " of 3 right in a row)";
       else if (wasMissed) msg.textContent += " That word is out of your missed list.";
@@ -512,14 +834,27 @@
     if (current._dir === "de2en") {
       var more = "";
       if (w.type === "noun") more = w.article + " " + w.de + (w.plural ? " · plural: die " + w.plural : "");
-      if (w.type === "verb") { var v = w.forms || {}; more = "ich " + v.ich + ", du " + v.du + ", er/sie/es " + v.er + ", wir " + v.wir + ", ihr " + v.ihr + ", sie/Sie " + v.sie; }
+      if (w.type === "verb") { var v = w.forms || {}; more = "ich " + v.ich + ", du " + v.du + ", er/sie/es " + v.er + ", wir " + v.wir + ", ihr " + v.ihr + ", sie/Sie " + v.sie + (perfektOf(w) ? " · Perfekt: " + perfektOf(w).split("/").join(" or ") : ""); }
       if (more) { $("more").hidden = false; $("more").textContent = more; }
     }
     $("checkBtn").textContent = "Next"; $("showBtn").hidden = true; $("checkBtn").focus();
   }
+  function topicLabel(k) { var w = words.find(function (x) { return tk(x) === k; }); return w && k ? String(w.topic).trim() : "No topic"; }
   function updateScore() {
-    var n = words.filter(function (w) { return levelOk(w) && isMissed(w); }).length;
-    $("missedChip").textContent = "Missed only" + (n ? " (" + n + ")" : "");
+    var c = { "new": 0, learning: 0, missed: 0 };
+    words.filter(baseFilter).forEach(function (w) { if (isNew(w)) c["new"]++; if (isLearning(w)) c.learning++; if (isMissed(w)) c.missed++; });
+    var names = { all: "Everything", "new": "New", learning: "Learning", missed: "Missed", recent: "Newest " + RECENT_N };
+    document.querySelectorAll("#focusBar .chip").forEach(function (b) {
+      var f = b.dataset.focus;
+      b.textContent = names[f] + (c[f] ? " (" + c[f] + ")" : "");
+      b.setAttribute("aria-pressed", f === focus ? "true" : "false");
+    });
+    var parts = [];
+    if (levelSel.length) parts.push(levelSel.map(function (l) { return l || "No level"; }).join(", "));
+    if (topicSel.length) parts.push(topicSel.map(topicLabel).join(", "));
+    if (filter !== "all") parts.push({ noun: "Nouns", verb: "Verbs", other: "Other" }[filter]);
+    if (focus !== "all") parts.push(names[focus]);
+    $("filtersSummary").textContent = "What to practice: " + (parts.length ? parts.join(" · ") : "Everything");
     $("score").textContent = stats.total ? stats.right + " of " + stats.total + " right this session" : "";
   }
   // Enter in a practice field: check, or go to the next card
@@ -530,13 +865,15 @@
   });
   $("filters").addEventListener("click", function (e) {
     var b = e.target.closest(".chip"); if (!b) return;
-    if (b.id === "missedChip") { missedOnly = !missedOnly; b.setAttribute("aria-pressed", missedOnly); }
-    else {
-      filter = b.dataset.f;
-      document.querySelectorAll("#filters .chip[data-f]").forEach(function (c) { c.setAttribute("aria-pressed", c === b ? "true" : "false"); });
-    }
+    filter = b.dataset.f;
+    document.querySelectorAll("#filters .chip[data-f]").forEach(function (c) { c.setAttribute("aria-pressed", c === b ? "true" : "false"); });
     current = null; checked = false; nextCard(false);
   });
+  $("focusBar").addEventListener("click", function (e) {
+    var b = e.target.closest(".chip"); if (!b) return;
+    focus = b.dataset.focus; current = null; checked = false; nextCard(false);
+  });
+  $("filtersBox").addEventListener("toggle", function () { filtersOpen = $("filtersBox").open; saveSettings(); });
   function markDirChips() {
     document.querySelectorAll("#dirBar .chip").forEach(function (c) { c.setAttribute("aria-pressed", c.dataset.d === direction ? "true" : "false"); });
   }
@@ -570,10 +907,10 @@
   }
   $("fType").addEventListener("change", typeChanged);
   function clearForm() {
-    ["fEn", "fDe", "fPlural", "v_ich", "v_du", "v_er", "v_wir", "v_ihr", "v_sie"].forEach(function (id) { $(id).value = ""; });
+    ["fEn", "fDe", "fPlural", "v_ich", "v_du", "v_er", "v_wir", "v_ihr", "v_sie", "v_perf"].forEach(function (id) { $(id).value = ""; });
   }
   function resetForm() {
-    editingId = null; clearForm(); typeChanged(); $("fLevel").value = lastLevel;
+    editingId = null; clearForm(); typeChanged(); $("fLevel").value = lastLevel; $("fTopic").value = lastTopic;
     $("formTitle").textContent = "Add a word"; $("saveBtn").textContent = "Save word"; $("cancelEdit").hidden = true;
   }
   function cancelEdit() { if (editingId !== null) resetForm(); }
@@ -583,31 +920,33 @@
     var inf = $("fDe").value.trim().toLowerCase();
     if (!/n$/.test(inf)) { toast("Enter the infinitive first, like machen."); return; }
     var stem = /en$/.test(inf) ? inf.slice(0, -2) : inf.slice(0, -1);
-    var dEnd = /[td]$|[bcdfgkpt][nm]$/.test(stem), sEnd = /[sßxz]$/.test(stem);
+    var dEnd = /[td]$|(ch|[bdfgkpt])[nm]$/.test(stem), sEnd = /[sßxz]$/.test(stem);
     $("v_ich").value = stem + "e";
     $("v_du").value = stem + (sEnd ? "t" : dEnd ? "est" : "st");
     $("v_er").value = stem + (dEnd ? "et" : "t");
     $("v_wir").value = inf;
     $("v_ihr").value = stem + (dEnd ? "et" : "t");
     $("v_sie").value = inf;
+    $("v_perf").value = guessPerfekt(inf);
   });
 
   function saveWord() {
     var type = $("fType").value, en = $("fEn").value.trim(), de = $("fDe").value.trim();
     if (!en || !de) { toast("Please fill in the English and German words."); return; }
-    var w = { type: type, en: en, de: de, level: $("fLevel").value };
-    lastLevel = w.level; saveSettings();
+    var w = { type: type, en: en, de: de, level: $("fLevel").value, topic: $("fTopic").value.trim() };
+    lastLevel = w.level; lastTopic = w.topic; saveSettings();
     if (type === "noun") { w.article = $("fArt").value; w.plural = $("fPlural").value.trim(); w.de = de.charAt(0).toUpperCase() + de.slice(1); }
     if (type === "verb") {
       w.forms = { ich: $("v_ich").value.trim(), du: $("v_du").value.trim(), er: $("v_er").value.trim(),
                   wir: $("v_wir").value.trim(), ihr: $("v_ihr").value.trim(), sie: $("v_sie").value.trim() };
       if (Object.keys(w.forms).some(function (k) { return !w.forms[k]; })) { toast("Fill in all six verb forms (or use auto-fill)."); return; }
+      if ($("v_perf").value.trim()) w.perfekt = $("v_perf").value.trim();
     }
     if (editingId !== null) {
       var i = words.findIndex(function (x) { return x.id === editingId; });
       words[i] = Object.assign(words[i], w);
       if (w.type !== "noun") { delete words[i].article; delete words[i].plural; }
-      if (w.type !== "verb") delete words[i].forms;
+      if (w.type !== "verb") { delete words[i].forms; delete words[i].perfekt; } else if (!w.perfekt) delete words[i].perfekt;
       commit("edit"); toast("Word updated"); resetForm(); updateCount(); showTab("list");
     } else {
       words.push(Object.assign({ id: uid(), hits: 0, misses: 0 }, w));
@@ -623,37 +962,62 @@
   function extraLine(w) {
     var s = "";
     if (w.type === "noun") s = w.plural ? "Plural: die " + w.plural : "No plural";
-    if (w.type === "verb") s = ["ich", "du", "er", "wir", "ihr", "sie"].map(function (k) { return (w.forms || {})[k]; }).join(", ");
+    if (w.type === "verb") {
+      s = ["ich", "du", "er", "wir", "ihr", "sie"].map(function (k) { return (w.forms || {})[k]; }).join(", ");
+      if (perfektOf(w)) s += " · " + perfektOf(w);
+    }
     if (w.misses) s += (s ? " · " : "") + "missed " + w.misses + "×";
     return s;
   }
+  var LIST_STEP = 150, listLimit = LIST_STEP;
   function levelIdx(w) { var i = LEVELS.indexOf(w.level || ""); return i < 0 ? 99 : i; }
   function listWords() {
-    var q = norm($("search").value), f = $("listFilter").value, fl = $("listLevel").value;
-    return words.filter(function (w) {
+    var q = norm($("search").value), f = $("listFilter").value, fl = $("listLevel").value, ft = $("listTopic").value, so = $("listSort").value;
+    var out = words.filter(function (w) {
       var lvOk = !fl || fl === "all" || (w.level || "") === (fl === "__none" ? "" : fl);
-      return lvOk && (f === "all" || w.type === f) && (!q || norm(w.de).indexOf(q) > -1 || norm(w.en).indexOf(q) > -1);
-    }).sort(function (a, b) { return levelIdx(a) - levelIdx(b) || a.de.localeCompare(b.de, "de"); });
+      var tpOk = !ft || ft === "all" || tk(w) === (ft === "__none" ? "" : ft);
+      return lvOk && tpOk && (f === "all" || w.type === f) &&
+        (!q || norm(w.de).indexOf(q) > -1 || norm(w.en).indexOf(q) > -1 || norm(w.topic).indexOf(q) > -1);
+    });
+    if (so === "new") out.sort(function (a, b) { return addedOf(b) - addedOf(a); });
+    else if (so === "az") out.sort(function (a, b) { return a.de.localeCompare(b.de, "de"); });
+    else out.sort(function (a, b) { return levelIdx(a) - levelIdx(b) || a.de.localeCompare(b.de, "de"); });
+    return out;
+  }
+  function refill(sel, first, items) {
+    var prev = sel.value || "all";
+    sel.innerHTML = '<option value="all">' + first + "</option>" + items.map(function (i) { return '<option value="' + esc(i.v) + '">' + esc(i.l) + "</option>"; }).join("");
+    sel.value = prev; if (sel.value !== prev) sel.value = "all";
   }
   function renderList() {
-    var sel = $("listLevel"), prev = sel.value || "all";
-    sel.innerHTML = '<option value="all">All levels</option>' + presentLevels().map(function (l) {
-      return '<option value="' + esc(l || "__none") + '">' + (l || "No level") + "</option>";
-    }).join("");
-    sel.value = prev; if (sel.value !== prev) sel.value = "all";
-    var shown = listWords();
-    var ul = $("wordList");
+    refill($("listLevel"), "All levels", presentLevels().map(function (l) { return { v: l || "__none", l: l || "No level" }; }));
+    refill($("listTopic"), "All topics", presentTopics().map(function (t) { return { v: t.key || "__none", l: t.label }; }));
+    var missing = words.filter(function (w) { return w.type === "verb" && !w.perfekt && guessPerfekt(w.de); });
+    $("fillPerfekt").hidden = !missing.length;
+    $("fillPerfekt").textContent = "Save Perfekt forms for " + missing.length + " verb" + (missing.length === 1 ? "" : "s");
+    var shown = listWords(), ul = $("wordList");
+    $("listCount").textContent = (shown.length === words.length ? shown.length : shown.length + " of " + words.length) + " word" + (words.length === 1 ? "" : "s");
+    $("moreRow").hidden = shown.length <= listLimit;
     if (!shown.length) { ul.innerHTML = '<li style="justify-content:center;border-left-width:1.5px" class="note">No words found.</li>'; return; }
-    ul.innerHTML = shown.map(function (w) {
+    ul.innerHTML = shown.slice(0, listLimit).map(function (w) {
       return '<li class="' + esc(articleClass(w)) + '"><div><div class="de">' + esc(w.type === "noun" ? w.article + " " + w.de : w.de) +
-        ' <span class="en">– ' + esc(w.en) + '</span>' + (w.level ? '<span class="lv">' + esc(w.level) + '</span>' : '') + '</div><div class="extra">' + esc(extraLine(w)) + '</div></div>' +
+        ' <span class="en">– ' + esc(w.en) + '</span>' + (w.level ? '<span class="lv">' + esc(w.level) + '</span>' : '') +
+        (w.topic ? '<span class="lv">' + esc(w.topic) + '</span>' : '') + '</div><div class="extra">' + esc(extraLine(w)) + '</div></div>' +
         '<div class="row"><button class="btn ghost small" data-edit="' + esc(w.id) + '">Edit</button>' +
         '<button class="btn danger small" data-del="' + esc(w.id) + '">Delete</button></div></li>';
     }).join("");
   }
-  $("search").addEventListener("input", renderList);
-  $("listFilter").addEventListener("change", renderList);
-  $("listLevel").addEventListener("change", renderList);
+  function resetList() { listLimit = LIST_STEP; renderList(); }
+  ["search"].forEach(function (id) { $(id).addEventListener("input", resetList); });
+  ["listFilter", "listLevel", "listTopic", "listSort"].forEach(function (id) { $(id).addEventListener("change", resetList); });
+  $("moreBtn").addEventListener("click", function () { listLimit += LIST_STEP; renderList(); });
+  $("fillPerfekt").addEventListener("click", function () {
+    var todo = words.filter(function (w) { return w.type === "verb" && !w.perfekt && guessPerfekt(w.de); });
+    ask("Add Perfekt forms to " + todo.length + " verb" + (todo.length === 1 ? "" : "s") + "? Most come from a list of common German verbs and the rest are guessed from the regular pattern, so skim them afterwards.", "Add them", function () {
+      todo.forEach(function (w) { w.perfekt = guessPerfekt(w.de); });
+      commit("edit"); renderList(); toast("Added " + todo.length + " Perfekt forms");
+    });
+  });
   $("wordList").addEventListener("click", function (e) {
     var ed = e.target.closest("[data-edit]"), del = e.target.closest("[data-del]");
     if (ed) startEdit(ed.dataset.edit);
@@ -669,12 +1033,12 @@
     var w = words.find(function (x) { return x.id === id; }); if (!w) return;
     showTab("add"); editingId = id;
     $("fType").value = w.type; typeChanged();
-    $("fEn").value = w.en; $("fDe").value = w.de; $("fLevel").value = w.level || "";
+    $("fEn").value = w.en; $("fDe").value = w.de; $("fLevel").value = w.level || ""; $("fTopic").value = w.topic || "";
     if (w.type === "noun") { $("fArt").value = w.article; $("fPlural").value = w.plural || ""; }
     if (w.type === "verb") {
       var f = w.forms || {};
       $("v_ich").value = f.ich || ""; $("v_du").value = f.du || ""; $("v_er").value = f.er || "";
-      $("v_wir").value = f.wir || ""; $("v_ihr").value = f.ihr || ""; $("v_sie").value = f.sie || "";
+      $("v_wir").value = f.wir || ""; $("v_ihr").value = f.ihr || ""; $("v_sie").value = f.sie || ""; $("v_perf").value = w.perfekt || "";
     }
     $("formTitle").textContent = "Edit word"; $("saveBtn").textContent = "Save changes"; $("cancelEdit").hidden = false;
   }
@@ -903,13 +1267,50 @@
     });
   });
 
+  /* ---------- Topics ---------- */
+  function presentTopics() {
+    var map = {}, none = false;
+    words.forEach(function (w) { var k = tk(w); if (k) { if (!map[k]) map[k] = String(w.topic).trim(); } else none = true; });
+    var out = Object.keys(map).sort(function (a, b) { return map[a].localeCompare(map[b], "de"); }).map(function (k) { return { key: k, label: map[k] }; });
+    if (out.length && none) out.push({ key: "", label: "No topic" });
+    return out;
+  }
+  function renderTopicChips() {
+    var bar = $("topicBar"), tp = presentTopics();
+    topicSel = topicSel.filter(function (k) { return tp.some(function (t) { return t.key === k; }); });
+    $("topicList").innerHTML = tp.filter(function (t) { return t.key; }).map(function (t) { return '<option value="' + esc(t.label) + '">'; }).join("");
+    if (!tp.length) { bar.hidden = true; return; }
+    bar.hidden = false;
+    var html = '<span class="lbl">Topic</span><button class="chip" data-t="__all" aria-pressed="' + (topicSel.length === 0) + '">All</button>';
+    tp.forEach(function (t) { html += '<button class="chip" data-t="' + esc(t.key || "__none") + '" aria-pressed="' + (topicSel.indexOf(t.key) > -1) + '">' + esc(t.label) + "</button>"; });
+    bar.innerHTML = html;
+  }
+  $("topicBar").addEventListener("click", function (e) {
+    var b = e.target.closest(".chip"); if (!b) return;
+    if (b.dataset.t === "__all") topicSel = [];
+    else {
+      var v = b.dataset.t === "__none" ? "" : b.dataset.t, i = topicSel.indexOf(v);
+      if (i > -1) topicSel.splice(i, 1); else topicSel.push(v);
+    }
+    saveSettings(); renderTopicChips(); current = null; checked = false; nextCard(false);
+  });
+  $("bulkTopicApply").addEventListener("click", function () {
+    var shown = listWords(), t = $("bulkTopic").value.trim();
+    if (!shown.length) { toast("No words shown to update."); return; }
+    var n = shown.length + " word" + (shown.length === 1 ? "" : "s");
+    ask(t ? "Set topic “" + t + "” for the " + n + " shown?" : "Clear the topic of the " + n + " shown?", "Apply", function () {
+      shown.forEach(function (w) { w.topic = t; });
+      commit("edit"); updateCount(); renderList(); toast("Topic updated");
+    });
+  });
+
   function updateCount() {
     var n = words.length; $("count").textContent = n + " word" + (n === 1 ? "" : "s");
-    renderLevelChips();
+    renderLevelChips(); renderTopicChips();
   }
 
   /* ---------- Start ---------- */
-  load(); fillLevelSelects(); updateCount(); typeChanged(); markDirChips(); nextCard(false);
+  load(); $("filtersBox").open = filtersOpen; fillLevelSelects(); updateCount(); typeChanged(); markDirChips(); nextCard(false);
   if (connected()) syncNow(false);
 })();
 </script>

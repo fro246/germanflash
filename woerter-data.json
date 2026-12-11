@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988759191,
+ "updatedAt": 1796988781767,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13699,6 +13699,18 @@
    "topic": "",
    "article": "die",
    "plural": "Reservierungen"
+  },
+  {
+   "id": "mxiwq213z6amj",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Cigarette",
+   "de": "Zigarette",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Zigaretten"
   }
  ]
 }

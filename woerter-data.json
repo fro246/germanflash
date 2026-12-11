@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988033795,
+ "updatedAt": 1796988095545,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13294,6 +13294,25 @@
    "topic": "",
    "article": "die",
    "plural": "Noten"
+  },
+  {
+   "id": "mxiwbcjdltgc0",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to complete",
+   "de": "abschließen",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "schließe ab",
+    "du": "schließt ab",
+    "er": "schließt ab",
+    "wir": "schließen ab",
+    "ihr": "schließt ab",
+    "sie": "schließen ab"
+   },
+   "perfekt": "hat abgeschlossen"
   }
  ]
 }

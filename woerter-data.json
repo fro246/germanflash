@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987358710,
+ "updatedAt": 1796987411306,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -3897,7 +3897,7 @@
   {
    "id": "muxtvgss4pc7v",
    "hits": 2,
-   "misses": 0,
+   "misses": 1,
    "type": "verb",
    "en": "to take",
    "de": "nehmen",
@@ -3910,8 +3910,8 @@
     "ihr": "nehmt",
     "sie": "nehmen"
    },
-   "box": 3,
-   "streak": 5
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxtvs9d31xf4",
@@ -5394,8 +5394,8 @@
   },
   {
    "id": "muxvt53y9v9k7",
-   "hits": 2,
-   "misses": 3,
+   "hits": 3,
+   "misses": 4,
    "type": "verb",
    "en": "to become",
    "de": "werden",
@@ -5408,8 +5408,8 @@
     "ihr": "werdet",
     "sie": "werden"
    },
-   "box": 2,
-   "streak": 2
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxvtmt4rr2hc",
@@ -9848,14 +9848,14 @@
   },
   {
    "id": "mwf09t05sujv8",
-   "hits": 0,
+   "hits": 1,
    "misses": 2,
    "type": "other",
    "en": "content",
    "de": "zufrieden",
    "level": "A1.2",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwf09y6pdrhus",
@@ -12911,13 +12911,15 @@
   {
    "id": "mx4ep0wbkft9u",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Cardinal direction",
    "de": "Himmelsrichtung",
    "level": "A1.2",
    "article": "die",
-   "plural": "Himmelsrichtungen"
+   "plural": "Himmelsrichtungen",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mx4ep5kwgupvq",

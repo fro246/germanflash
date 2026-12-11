@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796986857319,
+ "updatedAt": 1796986906415,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -6056,8 +6056,8 @@
   },
   {
    "id": "muxwa05zv4pxo",
-   "hits": 1,
-   "misses": 0,
+   "hits": 2,
+   "misses": 1,
    "type": "verb",
    "en": "to end",
    "de": "enden",
@@ -6070,8 +6070,8 @@
     "ihr": "endet",
     "sie": "enden"
    },
-   "box": 2,
-   "streak": 4
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxwa8zhybohx",
@@ -8893,13 +8893,15 @@
   {
    "id": "mwezphldbo34m",
    "hits": 0,
-   "misses": 0,
+   "misses": 2,
    "type": "noun",
    "en": "Hallway",
    "de": "Flur",
    "level": "A1.2",
    "article": "der",
-   "plural": "Flure"
+   "plural": "Flure",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwezpqhb9hj1u",
@@ -10023,14 +10025,16 @@
   },
   {
    "id": "mwnfeaqztlcd3",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "noun",
    "en": "Project",
    "de": "Projekt",
    "level": "A1.2",
    "article": "das",
-   "plural": "Projekte"
+   "plural": "Projekte",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwnfejw0y2nv2",
@@ -10667,14 +10671,16 @@
   },
   {
    "id": "mwnfv8qqi0on5",
-   "hits": 0,
-   "misses": 0,
+   "hits": 1,
+   "misses": 1,
    "type": "noun",
    "en": "Radio show",
    "de": "Radiosendung",
    "level": "A1.2",
    "article": "die",
-   "plural": "Radiosendungen"
+   "plural": "Radiosendungen",
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwnfvj6ev1eun",

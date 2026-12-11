@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988294217,
+ "updatedAt": 1796988332020,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13418,6 +13418,25 @@
     "sie": "leben zusammen"
    },
    "perfekt": "hat zusammengelebt"
+  },
+  {
+   "id": "mxiwgf046xml2",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to suggest",
+   "de": "vorschlagen",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "schlage vor",
+    "du": "schlägst vor",
+    "er": "schlägt vor",
+    "wir": "schlagen vor",
+    "ihr": "schlagt vor",
+    "sie": "schlagen vor"
+   },
+   "perfekt": "hat vorgeschlagen"
   }
  ]
 }

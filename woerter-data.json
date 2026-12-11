@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987903607,
+ "updatedAt": 1796987916359,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13210,6 +13210,18 @@
    "topic": "",
    "article": "die",
    "plural": "Hochzeiten"
+  },
+  {
+   "id": "mxiw7i9z61h3f",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Retiree",
+   "de": "Rentner",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": "Rentner"
   }
  ]
 }

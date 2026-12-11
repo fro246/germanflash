@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988569020,
+ "updatedAt": 1796988595536,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13570,6 +13570,25 @@
     "sie": "reiten"
    },
    "perfekt": "ist geritten"
+  },
+  {
+   "id": "mxiwm2c0niul1",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to receive",
+   "de": "empfangen",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "empfange",
+    "du": "empfängst",
+    "er": "empfängt",
+    "wir": "empfangen",
+    "ihr": "empfangt",
+    "sie": "empfangen"
+   },
+   "perfekt": "hat empfangen"
   }
  ]
 }

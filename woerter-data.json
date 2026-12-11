@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987970354,
+ "updatedAt": 1796987983188,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13246,6 +13246,18 @@
    "topic": "",
    "article": "die",
    "plural": "Überstunden"
+  },
+  {
+   "id": "mxiw8xucxih46",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Optician",
+   "de": "Augenoptiker",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": "Augenoptiker"
   }
  ]
 }

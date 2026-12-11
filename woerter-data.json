@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988708844,
+ "updatedAt": 1796988732393,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13663,6 +13663,18 @@
    "topic": "",
    "article": "das",
    "plural": "Pferde"
+  },
+  {
+   "id": "mxiwozxl0ed0x",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Stay",
+   "de": "Aufenthalt",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": "Aufenthalte"
   }
  ]
 }

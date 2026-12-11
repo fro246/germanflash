@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988411069,
+ "updatedAt": 1796988472088,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13475,6 +13475,25 @@
     "sie": "sagen zu"
    },
    "perfekt": "hat zugesagt"
+  },
+  {
+   "id": "mxiwjf2w9l5b6",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to register",
+   "de": "anmelden",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "melde an",
+    "du": "meldest an",
+    "er": "meldet an",
+    "wir": "melden an",
+    "ihr": "meldet an",
+    "sie": "melden an"
+   },
+   "perfekt": "hat angemeldet"
   }
  ]
 }

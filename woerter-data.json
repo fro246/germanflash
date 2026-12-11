@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987601331,
+ "updatedAt": 1796987652219,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -5539,7 +5539,7 @@
   },
   {
    "id": "muxvxcsbgpp0y",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "noun",
    "en": "Ice cream",
@@ -5547,8 +5547,8 @@
    "level": "A1.1",
    "article": "das",
    "plural": "",
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "muxvxnijs4coa",
@@ -8882,7 +8882,7 @@
   },
   {
    "id": "mwezp4csvokhh",
-   "hits": 0,
+   "hits": 1,
    "misses": 2,
    "type": "noun",
    "en": "Bathroom",
@@ -8890,8 +8890,8 @@
    "level": "A1.2",
    "article": "das",
    "plural": "Bäder",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwezpc58s5fwt",
@@ -9674,14 +9674,14 @@
   },
   {
    "id": "mwf07yxh6lr4a",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "other",
    "en": "under",
    "de": "unter",
    "level": "A1.2",
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "mwf082z48k2ji",
@@ -10080,7 +10080,7 @@
   },
   {
    "id": "mwnff1kgisl4y",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "noun",
    "en": "Profile",
@@ -10088,8 +10088,8 @@
    "level": "A1.2",
    "article": "das",
    "plural": "Profile",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwnff6yi7s1vz",
@@ -10105,15 +10105,15 @@
   {
    "id": "mwnffj74ss3fh",
    "hits": 1,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Quitting time",
    "de": "Feierabend",
    "level": "A1.2",
    "article": "der",
    "plural": "Feierabende",
-   "box": 2,
-   "streak": 4
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwnffsx4wv5so",
@@ -10438,7 +10438,7 @@
   {
    "id": "mwnfn7mgcazti",
    "hits": 1,
-   "misses": 3,
+   "misses": 5,
    "type": "other",
    "en": "occupied",
    "de": "besetzt",
@@ -11655,7 +11655,7 @@
   },
   {
    "id": "mwxp9ezsxdros",
-   "hits": 0,
+   "hits": 1,
    "misses": 2,
    "type": "noun",
    "en": "Pencil",
@@ -11663,8 +11663,8 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Bleistifte",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwxpa4yb8r80n",

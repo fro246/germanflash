@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987249309,
+ "updatedAt": 1796987307969,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -646,14 +646,14 @@
   },
   {
    "id": "muo0pv8y34wq8",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "other",
    "en": "Good morning",
    "de": "Guten Morgen",
    "level": "A1.1",
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "muo0q35fux1xu",
@@ -3571,7 +3571,7 @@
   },
   {
    "id": "muxtnw2nfm6mg",
-   "hits": 1,
+   "hits": 2,
    "misses": 3,
    "type": "noun",
    "en": "Can",
@@ -3579,8 +3579,8 @@
    "level": "A1.1",
    "article": "die",
    "plural": "Dosen",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxto53oiz5m6",
@@ -5425,15 +5425,15 @@
   {
    "id": "muxvtt7j0mgox",
    "hits": 2,
-   "misses": 2,
+   "misses": 3,
    "type": "noun",
    "en": "Date",
    "de": "Datum",
    "level": "A1.1",
    "article": "das",
    "plural": "",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxvurqccgm92",
@@ -10144,7 +10144,7 @@
   },
   {
    "id": "mwnfgqvzp2rbr",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "verb",
    "en": "to paint",
@@ -10157,7 +10157,9 @@
     "wir": "malen",
     "ihr": "malt",
     "sie": "malen"
-   }
+   },
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwnfgwhnmmqan",
@@ -10178,8 +10180,8 @@
   },
   {
    "id": "mwnfh4xemh03b",
-   "hits": 0,
-   "misses": 1,
+   "hits": 1,
+   "misses": 2,
    "type": "verb",
    "en": "to look after",
    "de": "betreuen",
@@ -10192,8 +10194,8 @@
     "ihr": "betreut",
     "sie": "betreuen"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwnfhifils1up",

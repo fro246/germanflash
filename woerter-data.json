@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988781767,
+ "updatedAt": 1796988826893,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13711,6 +13711,25 @@
    "topic": "",
    "article": "die",
    "plural": "Zigaretten"
+  },
+  {
+   "id": "mxiwr0ulxubf9",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to held again",
+   "de": "weiterhelfen",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "helfe weiter",
+    "du": "hilfst weiter",
+    "er": "hilft weiter",
+    "wir": "helfen weiter",
+    "ihr": "hilft weiter",
+    "sie": "helfen weiter"
+   },
+   "perfekt": "hat weitergeholfen"
   }
  ]
 }

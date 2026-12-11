@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987850869,
+ "updatedAt": 1796987883016,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13179,6 +13179,25 @@
    "de": "romantisch",
    "level": "A1.2",
    "topic": ""
+  },
+  {
+   "id": "mxiw6sjspd426",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to marry",
+   "de": "heiraten",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "heirate",
+    "du": "heiratest",
+    "er": "heiratet",
+    "wir": "heiraten",
+    "ihr": "heiratet",
+    "sie": "heiraten"
+   },
+   "perfekt": "hat geheiratet"
   }
  ]
 }

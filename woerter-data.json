@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988196436,
+ "updatedAt": 1796988294217,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13399,6 +13399,25 @@
     "sie": "suchen weiter"
    },
    "perfekt": "hat weitergesucht"
+  },
+  {
+   "id": "mxiwflu1tpjcs",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to live together",
+   "de": "zusammenleben",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "lebe zusammen",
+    "du": "lebst zusammen",
+    "er": "lebt zusammen",
+    "wir": "leben zusammen",
+    "ihr": "lebt zusammen",
+    "sie": "leben zusammen"
+   },
+   "perfekt": "hat zusammengelebt"
   }
  ]
 }

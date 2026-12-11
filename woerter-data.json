@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988995838,
+ "updatedAt": 1796989008922,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13900,6 +13900,18 @@
    "topic": "",
    "article": "der",
    "plural": "Sinne"
+  },
+  {
+   "id": "mxiwuxay218vk",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Fear",
+   "de": "Angst",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Ängste"
   }
  ]
 }

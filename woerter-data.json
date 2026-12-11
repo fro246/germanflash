@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988140736,
+ "updatedAt": 1796988152137,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13361,6 +13361,25 @@
     "sie": "mieten"
    },
    "perfekt": "hat gemietet"
+  },
+  {
+   "id": "mxiwck7ddedl9",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to renovate",
+   "de": "renovieren",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "renoviere",
+    "du": "renovierst",
+    "er": "renoviert",
+    "wir": "renovieren",
+    "ihr": "renoviert",
+    "sie": "renovieren"
+   },
+   "perfekt": "hat renoviert"
   }
  ]
 }

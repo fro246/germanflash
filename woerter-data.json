@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988648690,
+ "updatedAt": 1796988676111,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13627,6 +13627,18 @@
     "sie": "wählen aus"
    },
    "perfekt": "hat ausgewählt"
+  },
+  {
+   "id": "mxiwnsi7r8q6v",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Club/Organization",
+   "de": "Verein",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": "Verein"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988842726,
+ "updatedAt": 1796988849430,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13738,6 +13738,16 @@
    "type": "other",
    "en": "together",
    "de": "gemeinsam",
+   "level": "A2.1",
+   "topic": ""
+  },
+  {
+   "id": "mxiwri8m3c7gh",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "exciting",
+   "de": "spannend",
    "level": "A2.1",
    "topic": ""
   }

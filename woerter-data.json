@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988614527,
+ "updatedAt": 1796988648690,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13608,6 +13608,25 @@
     "sie": "informieren"
    },
    "perfekt": "hat informiert"
+  },
+  {
+   "id": "mxiwn7ciyncwx",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to choose",
+   "de": "auswählen",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "wähle aus",
+    "du": "wählst aus",
+    "er": "wählt aus",
+    "wir": "wählen aus",
+    "ihr": "wählt aus",
+    "sie": "wählen aus"
+   },
+   "perfekt": "hat ausgewählt"
   }
  ]
 }

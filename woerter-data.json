@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988743501,
+ "updatedAt": 1796988759191,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13687,6 +13687,18 @@
    "topic": "",
    "article": "der",
    "plural": "Eingänge"
+  },
+  {
+   "id": "mxiwpklzasb8r",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Reservation",
+   "de": "Reservierung",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Reservierungen"
   }
  ]
 }

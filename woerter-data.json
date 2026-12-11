@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988876165,
+ "updatedAt": 1796988893881,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13800,6 +13800,25 @@
    "de": "scharf",
    "level": "A2.1",
    "topic": ""
+  },
+  {
+   "id": "mxiwsgjdk1wcs",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to feel",
+   "de": "fühlen",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "fühle",
+    "du": "fühlst",
+    "er": "fühlt",
+    "wir": "fühlen",
+    "ihr": "fühlt",
+    "sie": "fühlen"
+   },
+   "perfekt": "hat gefühlt"
   }
  ]
 }

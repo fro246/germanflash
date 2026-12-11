@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987507626,
+ "updatedAt": 1796987553289,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -1512,16 +1512,16 @@
   },
   {
    "id": "muo289xt916e6",
-   "hits": 1,
-   "misses": 3,
+   "hits": 2,
+   "misses": 4,
    "type": "noun",
    "en": "Weekday",
    "de": "Wochentag",
    "level": "A1.1",
    "article": "der",
    "plural": "Wochentage",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muo28hferjwiu",
@@ -2168,7 +2168,7 @@
   },
   {
    "id": "muvf33uhowfwu",
-   "hits": 2,
+   "hits": 3,
    "misses": 2,
    "type": "noun",
    "en": "Market",
@@ -2176,8 +2176,8 @@
    "level": "A1.1",
    "article": "der",
    "plural": "Märkte",
-   "box": 1,
-   "streak": 1
+   "box": 2,
+   "streak": 2
   },
   {
    "id": "muvf3tak7xh06",
@@ -8883,13 +8883,15 @@
   {
    "id": "mwezp4csvokhh",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Bathroom",
    "de": "Bad",
    "level": "A1.2",
    "article": "das",
-   "plural": "Bäder"
+   "plural": "Bäder",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwezpc58s5fwt",
@@ -11652,13 +11654,15 @@
   {
    "id": "mwxp9ezsxdros",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Pencil",
    "de": "Bleistift",
    "level": "A1.2",
    "article": "der",
-   "plural": "Bleistifte"
+   "plural": "Bleistifte",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwxpa4yb8r80n",

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988095545,
+ "updatedAt": 1796988108070,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13313,6 +13313,25 @@
     "sie": "schließen ab"
    },
    "perfekt": "hat abgeschlossen"
+  },
+  {
+   "id": "mxiwbm7axpqvb",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to finish",
+   "de": "beenden",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "beende",
+    "du": "beendest",
+    "er": "beendet",
+    "wir": "beenden",
+    "ihr": "beendet",
+    "sie": "beenden"
+   },
+   "perfekt": "hat beendet"
   }
  ]
 }

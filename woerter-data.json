@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796989017713,
+ "updatedAt": 1796989031357,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13924,6 +13924,16 @@
    "topic": "",
    "article": "die",
    "plural": ""
+  },
+  {
+   "id": "mxiwvem5n3rio",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "almost",
+   "de": "fast",
+   "level": "A2.1",
+   "topic": ""
   }
  ]
 }

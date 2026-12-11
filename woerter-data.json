@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988921306,
+ "updatedAt": 1796988960149,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13838,6 +13838,44 @@
     "sie": "hören zu"
    },
    "perfekt": "hat zugehört"
+  },
+  {
+   "id": "mxiwtfmc65jw1",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to explain",
+   "de": "begründen",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "begründe",
+    "du": "begründest",
+    "er": "begründet",
+    "wir": "begründen",
+    "ihr": "begründet",
+    "sie": "begründen"
+   },
+   "perfekt": "hat begründet"
+  },
+  {
+   "id": "mxiwtvo5iv2oh",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to shout",
+   "de": "rufen",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "rufe",
+    "du": "rufst",
+    "er": "ruft",
+    "wir": "rufen",
+    "ihr": "ruft",
+    "sie": "rufen"
+   },
+   "perfekt": "hat gerufen"
   }
  ]
 }

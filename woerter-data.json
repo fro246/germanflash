@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988382314,
+ "updatedAt": 1796988411069,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13456,6 +13456,25 @@
     "sie": "sagen ab"
    },
    "perfekt": "hat abgesagt"
+  },
+  {
+   "id": "mxiwi3zxfdnvu",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to agree",
+   "de": "zusagen",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "sage zu",
+    "du": "sagst zu",
+    "er": "sagt zu",
+    "wir": "sagen zu",
+    "ihr": "sagt zu",
+    "sie": "sagen zu"
+   },
+   "perfekt": "hat zugesagt"
   }
  ]
 }

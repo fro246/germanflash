@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796986808453,
+ "updatedAt": 1796986857319,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -1753,16 +1753,16 @@
   },
   {
    "id": "muoicwbbna7wg",
-   "hits": 0,
-   "misses": 1,
+   "hits": 1,
+   "misses": 2,
    "type": "noun",
    "en": "Place of residence",
    "de": "Wohnort",
    "level": "A1.1",
    "article": "der",
    "plural": "Wohnorte",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muoideiaamyc9",
@@ -2864,7 +2864,7 @@
   },
   {
    "id": "muvfsva0y2gaz",
-   "hits": 2,
+   "hits": 3,
    "misses": 4,
    "type": "noun",
    "en": "Poster",
@@ -2872,8 +2872,8 @@
    "level": "A1.1",
    "article": "das",
    "plural": "Plakate",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muvft1pctg5t9",
@@ -5057,7 +5057,7 @@
   },
   {
    "id": "muxusf27kdumn",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "noun",
    "en": "Trumpet",
@@ -5065,8 +5065,8 @@
    "level": "A1.1",
    "article": "die",
    "plural": "Trompeten",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxusn96jop14",
@@ -8659,8 +8659,8 @@
   },
   {
    "id": "mw13d0w06vezy",
-   "hits": 1,
-   "misses": 1,
+   "hits": 2,
+   "misses": 2,
    "type": "verb",
    "en": "to open up",
    "de": "aufmachen",

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796986906415,
+ "updatedAt": 1796986960123,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -1790,14 +1790,14 @@
   },
   {
    "id": "muoiej5rtopii",
-   "hits": 2,
+   "hits": 3,
    "misses": 0,
    "type": "other",
    "en": "male",
    "de": "männlich",
    "level": "A1.1",
-   "box": 3,
-   "streak": 5
+   "box": 4,
+   "streak": 6
   },
   {
    "id": "muoiev7xpknow",
@@ -3263,8 +3263,8 @@
   },
   {
    "id": "muxth1qsfjjlg",
-   "hits": 1,
-   "misses": 1,
+   "hits": 2,
+   "misses": 2,
    "type": "noun",
    "en": "Salt",
    "de": "Salz",
@@ -3996,7 +3996,7 @@
   },
   {
    "id": "muxtxmawbg8hc",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "noun",
    "en": "Dinner",
@@ -4004,8 +4004,8 @@
    "level": "A1.1",
    "article": "das",
    "plural": "Abendessen",
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "muxty2uzopgee",
@@ -8892,7 +8892,7 @@
   },
   {
    "id": "mwezphldbo34m",
-   "hits": 0,
+   "hits": 1,
    "misses": 2,
    "type": "noun",
    "en": "Hallway",
@@ -8900,8 +8900,8 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Flure",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwezpqhb9hj1u",
@@ -8976,15 +8976,15 @@
   {
    "id": "mwezrjnkd3uej",
    "hits": 1,
-   "misses": 1,
+   "misses": 2,
    "type": "noun",
    "en": "Garden",
    "de": "Garten",
    "level": "A1.2",
    "article": "der",
    "plural": "Gärten",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwezrqytzm6m1",
@@ -11021,14 +11021,16 @@
   },
   {
    "id": "mwxoq04b2to2y",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "noun",
    "en": "Suit",
    "de": "Anzug",
    "level": "A1.2",
    "article": "der",
-   "plural": "Anzüge"
+   "plural": "Anzüge",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwxoqfhnf3dmc",

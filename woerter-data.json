@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988522683,
+ "updatedAt": 1796988549604,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13532,6 +13532,25 @@
     "sie": "organisieren"
    },
    "perfekt": "hat organisiert"
+  },
+  {
+   "id": "mxiwl2w4nv08l",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to lie (down)",
+   "de": "liegen",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "liege",
+    "du": "liegst",
+    "er": "liegt",
+    "wir": "liegen",
+    "ihr": "liegt",
+    "sie": "liegen"
+   },
+   "perfekt": "hat gelegen"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987553289,
+ "updatedAt": 1796987601331,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -1801,14 +1801,14 @@
   },
   {
    "id": "muoiev7xpknow",
-   "hits": 1,
+   "hits": 2,
    "misses": 1,
    "type": "other",
    "en": "female",
    "de": "weiblich",
    "level": "A1.1",
-   "box": 1,
-   "streak": 1
+   "box": 2,
+   "streak": 2
   },
   {
    "id": "muoikawvmekz9",
@@ -8883,7 +8883,7 @@
   {
    "id": "mwezp4csvokhh",
    "hits": 0,
-   "misses": 1,
+   "misses": 2,
    "type": "noun",
    "en": "Bathroom",
    "de": "Bad",
@@ -10081,13 +10081,15 @@
   {
    "id": "mwnff1kgisl4y",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Profile",
    "de": "Profil",
    "level": "A1.2",
    "article": "das",
-   "plural": "Profile"
+   "plural": "Profile",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwnff6yi7s1vz",
@@ -11654,7 +11656,7 @@
   {
    "id": "mwxp9ezsxdros",
    "hits": 0,
-   "misses": 1,
+   "misses": 2,
    "type": "noun",
    "en": "Pencil",
    "de": "Bleistift",

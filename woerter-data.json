@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988871134,
+ "updatedAt": 1796988876165,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13788,6 +13788,16 @@
    "type": "other",
    "en": "sour",
    "de": "sauer",
+   "level": "A2.1",
+   "topic": ""
+  },
+  {
+   "id": "mxiws2v93bkx6",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "spicy",
+   "de": "scharf",
    "level": "A2.1",
    "topic": ""
   }

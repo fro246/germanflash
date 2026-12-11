@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988960149,
+ "updatedAt": 1796988987702,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13876,6 +13876,18 @@
     "sie": "rufen"
    },
    "perfekt": "hat gerufen"
+  },
+  {
+   "id": "mxiwugxh8r3cd",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Object",
+   "de": "Gegenstand",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": "Gegenstände"
   }
  ]
 }

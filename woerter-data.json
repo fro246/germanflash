@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987696661,
+ "updatedAt": 1796987834361,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13149,6 +13149,16 @@
    },
    "box": 2,
    "streak": 4
+  },
+  {
+   "id": "mxiw5r09evr3q",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "to be born",
+   "de": "geboren sein",
+   "level": "A1.2",
+   "topic": ""
   }
  ]
 }

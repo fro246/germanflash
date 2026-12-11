@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988511058,
+ "updatedAt": 1796988522683,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13513,6 +13513,25 @@
     "sie": "nehmen teil"
    },
    "perfekt": "hat teilgenommen"
+  },
+  {
+   "id": "mxiwki4bqh695",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to organize",
+   "de": "organisieren",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "organisiere",
+    "du": "organisierst",
+    "er": "organisiert",
+    "wir": "organisieren",
+    "ihr": "organisiert",
+    "sie": "organisieren"
+   },
+   "perfekt": "hat organisiert"
   }
  ]
 }

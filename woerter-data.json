@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987108656,
+ "updatedAt": 1796987156445,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -2477,7 +2477,7 @@
   {
    "id": "muvfd5zot9tfo",
    "hits": 2,
-   "misses": 4,
+   "misses": 5,
    "type": "verb",
    "en": "to indicate",
    "de": "zeigen",
@@ -2574,13 +2574,15 @@
   {
    "id": "muvfjw52c3buo",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Festival",
    "de": "Festival",
    "level": "A1.1",
    "article": "das",
-   "plural": "Festivals"
+   "plural": "Festivals",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muvfkb0o36f4v",
@@ -6557,7 +6559,7 @@
   {
    "id": "mvkvcwngg9ilm",
    "hits": 2,
-   "misses": 2,
+   "misses": 3,
    "type": "verb",
    "en": "to start up (like a computer)",
    "de": "hochfahren",
@@ -6570,8 +6572,8 @@
     "ihr": "fahrt hoch",
     "sie": "fahren hoch"
    },
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mvkvdeng9f10m",
@@ -11797,7 +11799,7 @@
   {
    "id": "mwxpgtexf2zc9",
    "hits": 0,
-   "misses": 2,
+   "misses": 3,
    "type": "noun",
    "en": "Capital city",
    "de": "Hauptstadt",
@@ -12672,7 +12674,7 @@
   },
   {
    "id": "mx4ekiewsfy4r",
-   "hits": 0,
+   "hits": 1,
    "misses": 3,
    "type": "noun",
    "en": "Place",
@@ -12680,8 +12682,8 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Plätze",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mx4ekoexnjz0a",

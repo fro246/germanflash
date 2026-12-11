@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987059106,
+ "updatedAt": 1796987108656,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -2477,7 +2477,7 @@
   {
    "id": "muvfd5zot9tfo",
    "hits": 2,
-   "misses": 3,
+   "misses": 4,
    "type": "verb",
    "en": "to indicate",
    "de": "zeigen",
@@ -2490,8 +2490,8 @@
     "ihr": "zeigt",
     "sie": "zeigen"
    },
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muvfihu2tovlb",
@@ -6410,7 +6410,7 @@
   },
   {
    "id": "mvkv8ty1bdn19",
-   "hits": 3,
+   "hits": 4,
    "misses": 1,
    "type": "noun",
    "en": "Female employee",
@@ -6418,8 +6418,8 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Mitarbeiterinnen",
-   "box": 3,
-   "streak": 3
+   "box": 4,
+   "streak": 4
   },
   {
    "id": "mvkv99dvvg30m",
@@ -9436,7 +9436,7 @@
   },
   {
    "id": "mwf03jwg9hloo",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "noun",
    "en": "Contract",
@@ -9444,8 +9444,8 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Verträge",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwf03uu6rktdc",
@@ -10331,7 +10331,7 @@
   },
   {
    "id": "mwnfkpojjfrcd",
-   "hits": 0,
+   "hits": 1,
    "misses": 2,
    "type": "noun",
    "en": "Lesson",
@@ -10339,8 +10339,8 @@
    "level": "A1.2",
    "article": "der",
    "plural": "",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwnfkyux1zd0e",
@@ -11797,13 +11797,15 @@
   {
    "id": "mwxpgtexf2zc9",
    "hits": 0,
-   "misses": 0,
+   "misses": 2,
    "type": "noun",
    "en": "Capital city",
    "de": "Hauptstadt",
    "level": "A1.2",
    "article": "die",
-   "plural": "Hauptstädte"
+   "plural": "Hauptstädte",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwxpgzyh74n1b",
@@ -12671,7 +12673,7 @@
   {
    "id": "mx4ekiewsfy4r",
    "hits": 0,
-   "misses": 2,
+   "misses": 3,
    "type": "noun",
    "en": "Place",
    "de": "Platz",

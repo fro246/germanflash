@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988108070,
+ "updatedAt": 1796988129600,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13332,6 +13332,16 @@
     "sie": "beenden"
    },
    "perfekt": "hat beendet"
+  },
+  {
+   "id": "mxiwc2tct45wf",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "Country living",
+   "de": "auf dem Land leben",
+   "level": "A2.1",
+   "topic": ""
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988332020,
+ "updatedAt": 1796988382314,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13437,6 +13437,25 @@
     "sie": "schlagen vor"
    },
    "perfekt": "hat vorgeschlagen"
+  },
+  {
+   "id": "mxiwhht6irt3i",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to cancel",
+   "de": "absagen",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "sage ab",
+    "du": "sagst ab",
+    "er": "sagt ab",
+    "wir": "sagen ab",
+    "ihr": "sagt ab",
+    "sie": "sagen ab"
+   },
+   "perfekt": "hat abgesagt"
   }
  ]
 }

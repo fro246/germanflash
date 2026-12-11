@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987983188,
+ "updatedAt": 1796988003351,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13258,6 +13258,18 @@
    "topic": "",
    "article": "der",
    "plural": "Augenoptiker"
+  },
+  {
+   "id": "mxiw9defyywgz",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Bank teller (male)",
+   "de": "Bankkaufman",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": "Bankkaufmänner"
   }
  ]
 }

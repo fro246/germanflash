@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988472088,
+ "updatedAt": 1796988511058,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13494,6 +13494,25 @@
     "sie": "melden an"
    },
    "perfekt": "hat angemeldet"
+  },
+  {
+   "id": "mxiwk95eov142",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to participate",
+   "de": "teilnehmen",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "nehme teil",
+    "du": "nimmst teil",
+    "er": "nimmst teil",
+    "wir": "nehmen teil",
+    "ihr": "nehmt teil",
+    "sie": "nehmen teil"
+   },
+   "perfekt": "hat teilgenommen"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988129600,
+ "updatedAt": 1796988140736,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13342,6 +13342,25 @@
    "de": "auf dem Land leben",
    "level": "A2.1",
    "topic": ""
+  },
+  {
+   "id": "mxiwcbeoomlc3",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to rent",
+   "de": "mieten",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "miete",
+    "du": "mietest",
+    "er": "mietet",
+    "wir": "mieten",
+    "ihr": "mietet",
+    "sie": "mieten"
+   },
+   "perfekt": "hat gemietet"
   }
  ]
 }

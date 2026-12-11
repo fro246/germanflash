@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987916359,
+ "updatedAt": 1796987946992,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13222,6 +13222,18 @@
    "topic": "",
    "article": "der",
    "plural": "Rentner"
+  },
+  {
+   "id": "mxiw85wwx3sqk",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Traineeship",
+   "de": "Ausbildung",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Ausbildungen"
   }
  ]
 }

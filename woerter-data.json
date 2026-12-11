@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988003351,
+ "updatedAt": 1796988020615,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13270,6 +13270,18 @@
    "topic": "",
    "article": "der",
    "plural": "Bankkaufmänner"
+  },
+  {
+   "id": "mxiw9qpz6xd7k",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Bank teller (female)",
+   "de": "Bankkauffrau",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Bankkauffrauen"
   }
  ]
 }

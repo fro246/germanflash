@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987211605,
+ "updatedAt": 1796987249309,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -1655,14 +1655,14 @@
   },
   {
    "id": "muoi9j0ce5bj5",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "other",
    "en": "Saturday",
    "de": "Samstag",
    "level": "A1.1",
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "muoi9mwb7suf3",
@@ -2476,7 +2476,7 @@
   },
   {
    "id": "muvfd5zot9tfo",
-   "hits": 2,
+   "hits": 3,
    "misses": 6,
    "type": "verb",
    "en": "to indicate",
@@ -2490,8 +2490,8 @@
     "ihr": "zeigt",
     "sie": "zeigen"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muvfihu2tovlb",
@@ -3572,15 +3572,15 @@
   {
    "id": "muxtnw2nfm6mg",
    "hits": 1,
-   "misses": 2,
+   "misses": 3,
    "type": "noun",
    "en": "Can",
    "de": "Dose",
    "level": "A1.1",
    "article": "die",
    "plural": "Dosen",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxto53oiz5m6",
@@ -3815,12 +3815,14 @@
   },
   {
    "id": "muxtstryux5xg",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "expensive",
    "de": "teuer",
-   "level": "A1.1"
+   "level": "A1.1",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "muxtt5aytkewe",
@@ -4154,14 +4156,14 @@
   },
   {
    "id": "muxu1g5iwdaky",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "other",
    "en": "health",
    "de": "gesund",
    "level": "A1.1",
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "muxu1ls47htyf",
@@ -6323,14 +6325,14 @@
   },
   {
    "id": "muxwkbgpned9v",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "other",
    "en": "early",
    "de": "früh",
    "level": "A1.1",
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "muxwkvejocfh6",
@@ -10177,7 +10179,7 @@
   {
    "id": "mwnfh4xemh03b",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "verb",
    "en": "to look after",
    "de": "betreuen",
@@ -10189,7 +10191,9 @@
     "wir": "betreuen",
     "ihr": "betreut",
     "sie": "betreuen"
-   }
+   },
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwnfhifils1up",

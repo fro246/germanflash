@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796989040322,
+ "updatedAt": 1796989045173,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13942,6 +13942,16 @@
    "type": "other",
    "en": "fluently",
    "de": "fließend",
+   "level": "A2.1",
+   "topic": ""
+  },
+  {
+   "id": "mxiwvp9x7dm6n",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "very",
+   "de": "ganz",
    "level": "A2.1",
    "topic": ""
   }

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988152137,
+ "updatedAt": 1796988196436,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13380,6 +13380,25 @@
     "sie": "renovieren"
    },
    "perfekt": "hat renoviert"
+  },
+  {
+   "id": "mxiwdidwzh5wd",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to search again",
+   "de": "weitersuchen",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "suche weiter",
+    "du": "suchst weiter",
+    "er": "sucht weiter",
+    "wir": "suchen weiter",
+    "ihr": "sucht weiter",
+    "sie": "suchen weiter"
+   },
+   "perfekt": "hat weitergesucht"
   }
  ]
 }

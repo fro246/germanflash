@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988595536,
+ "updatedAt": 1796988614527,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13589,6 +13589,25 @@
     "sie": "empfangen"
    },
    "perfekt": "hat empfangen"
+  },
+  {
+   "id": "mxiwmgzjpk2jz",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to inform",
+   "de": "informieren",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "informiere",
+    "du": "informierst",
+    "er": "informiert",
+    "wir": "informieren",
+    "ihr": "informiert",
+    "sie": "informieren"
+   },
+   "perfekt": "hat informiert"
   }
  ]
 }

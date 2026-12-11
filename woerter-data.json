@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987411306,
+ "updatedAt": 1796987455630,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -509,7 +509,7 @@
   },
   {
    "id": "muo0jjl6genya",
-   "hits": 2,
+   "hits": 3,
    "misses": 2,
    "type": "noun",
    "en": "Last name",
@@ -517,8 +517,8 @@
    "level": "A1.1",
    "article": "der",
    "plural": "Nachnamen",
-   "box": 1,
-   "streak": 1
+   "box": 2,
+   "streak": 2
   },
   {
    "id": "muo0k9y4q4fca",
@@ -3597,7 +3597,7 @@
   },
   {
    "id": "muxtofh8lwtos",
-   "hits": 2,
+   "hits": 3,
    "misses": 0,
    "type": "noun",
    "en": "Small bag",
@@ -3605,8 +3605,8 @@
    "level": "A1.1",
    "article": "die",
    "plural": "Tüten",
-   "box": 3,
-   "streak": 5
+   "box": 4,
+   "streak": 6
   },
   {
    "id": "muxtop1dvuq8h",
@@ -3896,7 +3896,7 @@
   },
   {
    "id": "muxtvgss4pc7v",
-   "hits": 2,
+   "hits": 3,
    "misses": 1,
    "type": "verb",
    "en": "to take",
@@ -3910,8 +3910,8 @@
     "ihr": "nehmt",
     "sie": "nehmen"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxtvs9d31xf4",
@@ -8653,7 +8653,7 @@
   {
    "id": "mw13ckp1x8z4a",
    "hits": 1,
-   "misses": 1,
+   "misses": 2,
    "type": "verb",
    "en": "to read out",
    "de": "vorlesen",
@@ -8666,8 +8666,8 @@
     "ihr": "lest vor",
     "sie": "lesen vor"
    },
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mw13d0w06vezy",
@@ -12719,12 +12719,14 @@
   },
   {
    "id": "mx4el2hnhrp9b",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "all",
    "de": "alle",
-   "level": "A1.2"
+   "level": "A1.2",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mx4elc51hhi4x",
@@ -12910,7 +12912,7 @@
   },
   {
    "id": "mx4ep0wbkft9u",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "noun",
    "en": "Cardinal direction",
@@ -12918,8 +12920,8 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Himmelsrichtungen",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mx4ep5kwgupvq",

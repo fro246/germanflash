@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988893881,
+ "updatedAt": 1796988921306,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13819,6 +13819,25 @@
     "sie": "fühlen"
    },
    "perfekt": "hat gefühlt"
+  },
+  {
+   "id": "mxiwt1p6dwp71",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to listen",
+   "de": "zuhören",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "höre zu",
+    "du": "hörst zu",
+    "er": "hört zu",
+    "wir": "hören zu",
+    "ihr": "hört zu",
+    "sie": "hören zu"
+   },
+   "perfekt": "hat zugehört"
   }
  ]
 }

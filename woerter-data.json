@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988849430,
+ "updatedAt": 1796988863598,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13748,6 +13748,26 @@
    "type": "other",
    "en": "exciting",
    "de": "spannend",
+   "level": "A2.1",
+   "topic": ""
+  },
+  {
+   "id": "mxiwrrftxgaf7",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "at latest",
+   "de": "spätestens",
+   "level": "A2.1",
+   "topic": ""
+  },
+  {
+   "id": "mxiwrt66yc3uf",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "bitter",
+   "de": "bitter",
    "level": "A2.1",
    "topic": ""
   }

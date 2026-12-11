@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987834361,
+ "updatedAt": 1796987845096,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13157,6 +13157,16 @@
    "type": "other",
    "en": "to be born",
    "de": "geboren sein",
+   "level": "A1.2",
+   "topic": ""
+  },
+  {
+   "id": "mxiw5zag14v5y",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "divorced",
+   "de": "geschieden",
    "level": "A1.2",
    "topic": ""
   }

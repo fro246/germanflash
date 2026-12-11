@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987883016,
+ "updatedAt": 1796987903607,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13198,6 +13198,18 @@
     "sie": "heiraten"
    },
    "perfekt": "hat geheiratet"
+  },
+  {
+   "id": "mxiw78fr3ql67",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Wedding",
+   "de": "Hochzeit",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Hochzeiten"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987009914,
+ "updatedAt": 1796987059106,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -1192,7 +1192,7 @@
   },
   {
    "id": "muo1xdcgqjk9e",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "noun",
    "en": "Mechanic (female)",
@@ -1200,8 +1200,8 @@
    "level": "A1.1",
    "article": "die",
    "plural": "Mechanikerinnen",
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "muo1xy4q4ezva",
@@ -2416,14 +2416,14 @@
   },
   {
    "id": "muvf9o6t9fqwn",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "other",
    "en": "right",
    "de": "rechts",
    "level": "A1.1",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muvf9q861dfe6",
@@ -9437,13 +9437,15 @@
   {
    "id": "mwf03jwg9hloo",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Contract",
    "de": "Vertrag",
    "level": "A1.2",
    "article": "der",
-   "plural": "Verträge"
+   "plural": "Verträge",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwf03uu6rktdc",
@@ -10330,13 +10332,15 @@
   {
    "id": "mwnfkpojjfrcd",
    "hits": 0,
-   "misses": 0,
+   "misses": 2,
    "type": "noun",
    "en": "Lesson",
    "de": "Unterricht",
    "level": "A1.2",
    "article": "der",
-   "plural": ""
+   "plural": "",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwnfkyux1zd0e",
@@ -12667,13 +12671,15 @@
   {
    "id": "mx4ekiewsfy4r",
    "hits": 0,
-   "misses": 0,
+   "misses": 2,
    "type": "noun",
    "en": "Place",
    "de": "Platz",
    "level": "A1.2",
    "article": "der",
-   "plural": "Plätze"
+   "plural": "Plätze",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mx4ekoexnjz0a",

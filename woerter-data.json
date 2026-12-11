@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796986703481,
+ "updatedAt": 1796986757277,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -2053,7 +2053,7 @@
   },
   {
    "id": "muvf0jtjfxq5p",
-   "hits": 2,
+   "hits": 3,
    "misses": 4,
    "type": "noun",
    "en": "Person",
@@ -2061,8 +2061,8 @@
    "level": "A1.1",
    "article": "der",
    "plural": "Menschen",
-   "box": 1,
-   "streak": 1
+   "box": 2,
+   "streak": 2
   },
   {
    "id": "muvf0tmtu9g6m",
@@ -2179,7 +2179,7 @@
   },
   {
    "id": "muvf3tak7xh06",
-   "hits": 1,
+   "hits": 2,
    "misses": 4,
    "type": "noun",
    "en": "Train Station",
@@ -2187,8 +2187,8 @@
    "level": "A1.1",
    "article": "der",
    "plural": "Bahnhöfe",
-   "box": 1,
-   "streak": 1
+   "box": 2,
+   "streak": 2
   },
   {
    "id": "muvf4acc0d1h5",
@@ -2229,7 +2229,7 @@
   },
   {
    "id": "muvf4y1kdleb5",
-   "hits": 1,
+   "hits": 2,
    "misses": 3,
    "type": "noun",
    "en": "Sea",
@@ -2237,8 +2237,8 @@
    "level": "A1.1",
    "article": "das",
    "plural": "Meere",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muvf55sngngqs",
@@ -5319,7 +5319,7 @@
   {
    "id": "muxvpm64oeape",
    "hits": 0,
-   "misses": 0,
+   "misses": 2,
    "type": "verb",
    "en": "to bring along",
    "de": "mitbringen",
@@ -5331,7 +5331,9 @@
     "wir": "bringen mit",
     "ihr": "bringt mit",
     "sie": "bringen mit"
-   }
+   },
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxvqp7nvi1c0",
@@ -12138,13 +12140,15 @@
   {
    "id": "mwxpvomqv24mc",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Swimsuit",
    "de": "Badeanzug",
    "level": "A1.2",
    "article": "der",
-   "plural": "Badeanzüge"
+   "plural": "Badeanzüge",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwxpwagc1qkpi",

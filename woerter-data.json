@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796987946992,
+ "updatedAt": 1796987970354,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13234,6 +13234,18 @@
    "topic": "",
    "article": "die",
    "plural": "Ausbildungen"
+  },
+  {
+   "id": "mxiw8nxuev7he",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Overtime",
+   "de": "Überstunde",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Überstunden"
   }
  ]
 }

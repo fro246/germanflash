@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988020615,
+ "updatedAt": 1796988033795,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13282,6 +13282,18 @@
    "topic": "",
    "article": "die",
    "plural": "Bankkauffrauen"
+  },
+  {
+   "id": "mxiwa0w2cps9g",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Grade",
+   "de": "Note",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Noten"
   }
  ]
 }

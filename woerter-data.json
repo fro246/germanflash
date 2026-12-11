@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988549604,
+ "updatedAt": 1796988569020,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13551,6 +13551,25 @@
     "sie": "liegen"
    },
    "perfekt": "hat gelegen"
+  },
+  {
+   "id": "mxiwlhvgery0t",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to ride (a horse)",
+   "de": "reiten",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "reite",
+    "du": "reitest",
+    "er": "reitet",
+    "wir": "reiten",
+    "ihr": "reitet",
+    "sie": "reiten"
+   },
+   "perfekt": "ist geritten"
   }
  ]
 }

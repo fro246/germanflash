@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796988732393,
+ "updatedAt": 1796988743501,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -13675,6 +13675,18 @@
    "topic": "",
    "article": "der",
    "plural": "Aufenthalte"
+  },
+  {
+   "id": "mxiwp8i50faf3",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Entrance",
+   "de": "Eingang",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": "Eingänge"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797194120902,
+ "updatedAt": 1797194397085,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -3661,7 +3661,7 @@
   },
   {
    "id": "muxtpbarlswm9",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "verb",
    "en": "to buy",
@@ -3675,8 +3675,8 @@
     "ihr": "kauft",
     "sie": "kaufen"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxtpyr4urkf8",
@@ -7371,7 +7371,7 @@
   {
    "id": "mvkvvpgo77lwv",
    "hits": 1,
-   "misses": 2,
+   "misses": 3,
    "type": "verb",
    "en": "to use",
    "de": "verwenden",

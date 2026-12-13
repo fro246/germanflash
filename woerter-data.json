@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797195001343,
+ "updatedAt": 1797195050593,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -6487,15 +6487,15 @@
   {
    "id": "mvkvab49jeuif",
    "hits": 1,
-   "misses": 1,
+   "misses": 2,
    "type": "noun",
    "en": "Mistake",
    "de": "Fehler",
    "level": "A1.2",
    "article": "der",
    "plural": "Fehler",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mvkvakmrhfa0b",
@@ -7057,7 +7057,7 @@
   },
   {
    "id": "mvkvp193harcp",
-   "hits": 2,
+   "hits": 3,
    "misses": 2,
    "type": "verb",
    "en": "to talk",
@@ -7071,8 +7071,8 @@
     "ihr": "redet",
     "sie": "reden"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mvkvpb3evrq16",
@@ -11246,7 +11246,7 @@
   },
   {
    "id": "mwxou5y7ww4t0",
-   "hits": 1,
+   "hits": 2,
    "misses": 3,
    "type": "noun",
    "en": "Clothing store",
@@ -11254,8 +11254,8 @@
    "level": "A1.2",
    "article": "das",
    "plural": "Kleidergeschäfte",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwxouhg8iwk6x",

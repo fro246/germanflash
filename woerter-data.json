@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797192503480,
+ "updatedAt": 1797192582737,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -9598,7 +9598,7 @@
   {
    "id": "mwf06j8jxa9x2",
    "hits": 1,
-   "misses": 0,
+   "misses": 1,
    "type": "verb",
    "en": "to move",
    "de": "umziehen",
@@ -9611,8 +9611,8 @@
     "ihr": "zieht um",
     "sie": "ziehen um"
    },
-   "box": 2,
-   "streak": 4
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwf06r9konlj0",
@@ -11755,13 +11755,15 @@
   {
    "id": "mwxpbw62pern5",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Lower floor",
    "de": "Untergeschoss",
    "level": "A1.2",
    "article": "das",
-   "plural": "Untergeschosse"
+   "plural": "Untergeschosse",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwxpcwce12hy1",
@@ -12396,14 +12398,16 @@
   },
   {
    "id": "mx4ebh0vseoeo",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "noun",
    "en": "Single room",
    "de": "Einzelzimmer",
    "level": "A1.2",
    "article": "das",
-   "plural": "Einzelzimmer"
+   "plural": "Einzelzimmer",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mx4ebrg26v5oy",

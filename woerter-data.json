@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797195137898,
+ "updatedAt": 1797195184200,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -1564,12 +1564,14 @@
   },
   {
    "id": "muoi82kadjz70",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "morning",
    "de": "morgen",
-   "level": "A1.1"
+   "level": "A1.1",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "muoi8cj0pnx0v",
@@ -4161,12 +4163,14 @@
   },
   {
    "id": "muxu1bk8quxze",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "nice",
    "de": "nett",
-   "level": "A1.1"
+   "level": "A1.1",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "muxu1g5iwdaky",
@@ -4358,7 +4362,7 @@
   },
   {
    "id": "muxuc1alxss28",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "verb",
    "en": "to meet",
@@ -4372,8 +4376,8 @@
     "ihr": "trefft",
     "sie": "treffen"
    },
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "muxuck70tj6to",
@@ -4928,7 +4932,7 @@
   },
   {
    "id": "muxupjgkpu1lf",
-   "hits": 1,
+   "hits": 2,
    "misses": 2,
    "type": "verb",
    "en": "to want",
@@ -4942,8 +4946,8 @@
     "ihr": "wollt",
     "sie": "wollen"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxupqs9wumvv",
@@ -8007,7 +8011,7 @@
   {
    "id": "mw12rnorceluv",
    "hits": 2,
-   "misses": 2,
+   "misses": 3,
    "type": "verb",
    "en": "to receive",
    "de": "bekommen",
@@ -8020,8 +8024,8 @@
     "ihr": "bekommt",
     "sie": "bekommen"
    },
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mw12ryxzsdx1r",

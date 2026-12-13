@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797192582737,
+ "updatedAt": 1797192647516,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -9579,7 +9579,7 @@
   {
    "id": "mwf05vcex5s4m",
    "hits": 1,
-   "misses": 2,
+   "misses": 3,
    "type": "verb",
    "en": "to move into",
    "de": "ziehen",
@@ -9592,12 +9592,12 @@
     "ihr": "zieht",
     "sie": "ziehen"
    },
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwf06j8jxa9x2",
-   "hits": 1,
+   "hits": 2,
    "misses": 1,
    "type": "verb",
    "en": "to move",
@@ -9611,8 +9611,8 @@
     "ihr": "zieht um",
     "sie": "ziehen um"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwf06r9konlj0",

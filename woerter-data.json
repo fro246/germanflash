@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797193120477,
+ "updatedAt": 1797193169720,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -2783,15 +2783,15 @@
   {
    "id": "muvfrgaaxgupz",
    "hits": 2,
-   "misses": 5,
+   "misses": 6,
    "type": "noun",
    "en": "Season",
    "de": "Jahrzeit",
    "level": "A1.1",
    "article": "die",
    "plural": "Jahrzeiten",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muvfrmoqujpf9",
@@ -9498,7 +9498,7 @@
   {
    "id": "mwf04xpum16u0",
    "hits": 0,
-   "misses": 3,
+   "misses": 4,
    "type": "verb",
    "en": "to view",
    "de": "besichtigen",
@@ -13631,7 +13631,7 @@
   {
    "id": "mxiwmgzjpk2jz",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "verb",
    "en": "to inform",
    "de": "informieren",
@@ -13645,7 +13645,9 @@
     "ihr": "informiert",
     "sie": "informieren"
    },
-   "perfekt": "hat informiert"
+   "perfekt": "hat informiert",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mxiwn7ciyncwx",

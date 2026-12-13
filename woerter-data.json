@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797192391482,
+ "updatedAt": 1797192445136,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -1022,7 +1022,7 @@
   },
   {
    "id": "muo1odwmnkhsw",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "noun",
    "en": "Hairdresser",
@@ -1030,8 +1030,8 @@
    "level": "A1.1",
    "article": "der",
    "plural": "Friseure",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muo1owkym2h7k",
@@ -3067,15 +3067,15 @@
   {
    "id": "muxtb6xp08zqh",
    "hits": 1,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Olive",
    "de": "Olive",
    "level": "A1.1",
    "article": "die",
    "plural": "Oliven",
-   "box": 2,
-   "streak": 4
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxtbi2e2b7wt",
@@ -5899,7 +5899,7 @@
   },
   {
    "id": "muxw4edd4xw9d",
-   "hits": 2,
+   "hits": 3,
    "misses": 5,
    "type": "noun",
    "en": "Establishment / restaurant / place",
@@ -5907,8 +5907,8 @@
    "level": "A1.1",
    "article": "das",
    "plural": "Lokale",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxw4ybsmnzl7",
@@ -11424,7 +11424,7 @@
   },
   {
    "id": "mwxp1h9g9pj84",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "verb",
    "en": "to fit",
@@ -11437,7 +11437,9 @@
     "wir": "passen",
     "ihr": "passt",
     "sie": "passen"
-   }
+   },
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwxp1mvfyb9u5",

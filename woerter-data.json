@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797191589232,
+ "updatedAt": 1797191765406,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -10191,7 +10191,7 @@
   {
    "id": "mwnfh4xemh03b",
    "hits": 1,
-   "misses": 2,
+   "misses": 3,
    "type": "verb",
    "en": "to look after",
    "de": "betreuen",
@@ -10204,8 +10204,8 @@
     "ihr": "betreut",
     "sie": "betreuen"
    },
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwnfhifils1up",

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1796989049784,
+ "updatedAt": 1797191481810,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -6884,7 +6884,7 @@
   {
    "id": "mvkvl1lnd2bnc",
    "hits": 1,
-   "misses": 5,
+   "misses": 6,
    "type": "verb",
    "en": "to transfer",
    "de": "überweisen",
@@ -6897,8 +6897,8 @@
     "ihr": "überweist",
     "sie": "überweisen"
    },
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mvkvl7dlinf76",

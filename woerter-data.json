@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797194109724,
+ "updatedAt": 1797194120902,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -5517,13 +5517,15 @@
   {
    "id": "muxvwk0tdfkar",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Subject (email)",
    "de": "Betreff",
    "level": "A1.1",
    "article": "der",
-   "plural": "Betreffe"
+   "plural": "Betreffe",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxvww21obzdj",

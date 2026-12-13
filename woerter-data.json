@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797192343793,
+ "updatedAt": 1797192391482,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -1023,13 +1023,15 @@
   {
    "id": "muo1odwmnkhsw",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Hairdresser",
    "de": "Friseur",
    "level": "A1.1",
    "article": "der",
-   "plural": "Friseure"
+   "plural": "Friseure",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muo1owkym2h7k",
@@ -5898,7 +5900,7 @@
   {
    "id": "muxw4edd4xw9d",
    "hits": 2,
-   "misses": 4,
+   "misses": 5,
    "type": "noun",
    "en": "Establishment / restaurant / place",
    "de": "Lokal",
@@ -7694,12 +7696,14 @@
   },
   {
    "id": "mvzry4t3j6oyj",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "heavy",
    "de": "schwer",
-   "level": "A1.2"
+   "level": "A1.2",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mvzrygm021fg5",
@@ -11099,7 +11103,7 @@
   },
   {
    "id": "mwxor79rjw1os",
-   "hits": 2,
+   "hits": 3,
    "misses": 1,
    "type": "noun",
    "en": "Shoe",
@@ -11107,8 +11111,8 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Schuhe",
-   "box": 2,
-   "streak": 2
+   "box": 3,
+   "streak": 3
   },
   {
    "id": "mwxorfryn8jg6",

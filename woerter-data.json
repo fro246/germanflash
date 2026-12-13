@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797193814379,
+ "updatedAt": 1797193860503,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -2293,7 +2293,7 @@
   },
   {
    "id": "muvf5xoh6y7a9",
-   "hits": 1,
+   "hits": 2,
    "misses": 2,
    "type": "noun",
    "en": "Stadium",
@@ -2301,8 +2301,8 @@
    "level": "A1.1",
    "article": "die",
    "plural": "Stadionen",
-   "box": 1,
-   "streak": 1
+   "box": 2,
+   "streak": 2
   },
   {
    "id": "muvf63ojlo134",
@@ -2689,7 +2689,7 @@
   },
   {
    "id": "muvfoz4i5ilc1",
-   "hits": 1,
+   "hits": 2,
    "misses": 1,
    "type": "noun",
    "en": "Concert Ticket",
@@ -2697,8 +2697,8 @@
    "level": "A1.1",
    "article": "die",
    "plural": "Konzertkarten",
-   "box": 1,
-   "streak": 1
+   "box": 2,
+   "streak": 2
   },
   {
    "id": "muvfp5ynxfibo",
@@ -5947,13 +5947,15 @@
   {
    "id": "muxw5ohsy7vla",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Self-service",
    "de": "Selbstbedienung",
    "level": "A1.1",
    "article": "die",
-   "plural": ""
+   "plural": "",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxw5vyhs8p72",
@@ -9030,7 +9032,7 @@
   {
    "id": "mwezrx8gj0bcp",
    "hits": 1,
-   "misses": 4,
+   "misses": 5,
    "type": "noun",
    "en": "Door",
    "de": "Tür",
@@ -12352,7 +12354,7 @@
   },
   {
    "id": "mx4e9t2zj9nze",
-   "hits": 1,
+   "hits": 2,
    "misses": 2,
    "type": "noun",
    "en": "Sleeping bag",
@@ -12360,8 +12362,8 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Schlafsäcke",
-   "box": 1,
-   "streak": 1
+   "box": 2,
+   "streak": 2
   },
   {
    "id": "mx4e9yrzdwng0",

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797193199577,
+ "updatedAt": 1797193314969,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -2294,7 +2294,7 @@
   {
    "id": "muvf5xoh6y7a9",
    "hits": 0,
-   "misses": 1,
+   "misses": 2,
    "type": "noun",
    "en": "Stadium",
    "de": "Stadion",
@@ -2784,7 +2784,7 @@
   },
   {
    "id": "muvfrgaaxgupz",
-   "hits": 2,
+   "hits": 3,
    "misses": 7,
    "type": "noun",
    "en": "Season",
@@ -2792,8 +2792,8 @@
    "level": "A1.1",
    "article": "die",
    "plural": "Jahrzeiten",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muvfrmoqujpf9",
@@ -9500,7 +9500,7 @@
   {
    "id": "mwf04xpum16u0",
    "hits": 0,
-   "misses": 4,
+   "misses": 5,
    "type": "verb",
    "en": "to view",
    "de": "besichtigen",
@@ -13632,7 +13632,7 @@
   },
   {
    "id": "mxiwmgzjpk2jz",
-   "hits": 0,
+   "hits": 1,
    "misses": 2,
    "type": "verb",
    "en": "to inform",
@@ -13648,8 +13648,8 @@
     "sie": "informieren"
    },
    "perfekt": "hat informiert",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mxiwn7ciyncwx",

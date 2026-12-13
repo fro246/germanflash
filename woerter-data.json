@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797193860503,
+ "updatedAt": 1797193922942,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -721,8 +721,8 @@
   },
   {
    "id": "muo0sbhkob2zf",
-   "hits": 1,
-   "misses": 0,
+   "hits": 2,
+   "misses": 1,
    "type": "verb",
    "en": "to ask",
    "de": "fragen",
@@ -735,8 +735,8 @@
     "ihr": "fragt",
     "sie": "fragen"
    },
-   "box": 2,
-   "streak": 4
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muo0silntom7z",
@@ -5947,7 +5947,7 @@
   {
    "id": "muxw5ohsy7vla",
    "hits": 0,
-   "misses": 1,
+   "misses": 2,
    "type": "noun",
    "en": "Self-service",
    "de": "Selbstbedienung",
@@ -6004,15 +6004,15 @@
   {
    "id": "muxw8gqnnkf4b",
    "hits": 3,
-   "misses": 2,
+   "misses": 4,
    "type": "noun",
    "en": "Entry",
    "de": "Eintritt",
    "level": "A1.1",
    "article": "der",
    "plural": "Eintritte",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxw8r1tomx0m",
@@ -9032,7 +9032,7 @@
   {
    "id": "mwezrx8gj0bcp",
    "hits": 1,
-   "misses": 5,
+   "misses": 6,
    "type": "noun",
    "en": "Door",
    "de": "Tür",

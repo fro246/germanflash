@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797194850680,
+ "updatedAt": 1797194867830,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -7373,7 +7373,7 @@
   {
    "id": "mvkvvpgo77lwv",
    "hits": 1,
-   "misses": 6,
+   "misses": 7,
    "type": "verb",
    "en": "to use",
    "de": "verwenden",

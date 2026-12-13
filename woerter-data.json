@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797192976626,
+ "updatedAt": 1797193020411,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -390,11 +390,13 @@
   {
    "id": "muna58bp1wgiv",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "other",
    "en": "how",
    "de": "wie",
-   "level": "A1.1"
+   "level": "A1.1",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muna5csrzsx5o",
@@ -697,14 +699,14 @@
   },
   {
    "id": "muo0qq9eevm5n",
-   "hits": 3,
+   "hits": 4,
    "misses": 2,
    "type": "other",
    "en": "Until later",
    "de": "bis bald",
    "level": "A1.1",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muo0qybewg2x2",
@@ -2161,14 +2163,16 @@
   },
   {
    "id": "muvf2toeqezbq",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "noun",
    "en": "Park",
    "de": "Park",
    "level": "A1.1",
    "article": "der",
-   "plural": "Parks"
+   "plural": "Parks",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "muvf33uhowfwu",
@@ -2778,7 +2782,7 @@
   },
   {
    "id": "muvfrgaaxgupz",
-   "hits": 1,
+   "hits": 2,
    "misses": 5,
    "type": "noun",
    "en": "Season",
@@ -2786,8 +2790,8 @@
    "level": "A1.1",
    "article": "die",
    "plural": "Jahrzeiten",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muvfrmoqujpf9",
@@ -4819,7 +4823,7 @@
   },
   {
    "id": "muxumfqkttiss",
-   "hits": 2,
+   "hits": 3,
    "misses": 0,
    "type": "noun",
    "en": "Wife",
@@ -4827,8 +4831,8 @@
    "level": "A1.1",
    "article": "die",
    "plural": "",
-   "box": 3,
-   "streak": 5
+   "box": 4,
+   "streak": 6
   },
   {
    "id": "muxuml597klmv",
@@ -5800,15 +5804,15 @@
   {
    "id": "muxw2c1qkoe82",
    "hits": 2,
-   "misses": 1,
+   "misses": 2,
    "type": "noun",
    "en": "Knife",
    "de": "Messer",
    "level": "A1.1",
    "article": "das",
    "plural": "Messer",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxw2ny727zsi",
@@ -6747,7 +6751,7 @@
   },
   {
    "id": "mvkvgfvhohqq9",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "noun",
    "en": "Battery",
@@ -6755,8 +6759,8 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Akkus",
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "mvkvgrc8bi7dt",
@@ -9677,12 +9681,14 @@
   },
   {
    "id": "mwf07vkqbw35t",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "over",
    "de": "über",
-   "level": "A1.2"
+   "level": "A1.2",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwf07yxh6lr4a",
@@ -11853,7 +11859,7 @@
   },
   {
    "id": "mwxpgzyh74n1b",
-   "hits": 1,
+   "hits": 2,
    "misses": 3,
    "type": "noun",
    "en": "Design",
@@ -11861,8 +11867,8 @@
    "level": "A1.2",
    "article": "das",
    "plural": "Designs",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwxphchule9s8",

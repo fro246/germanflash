@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797192647516,
+ "updatedAt": 1797192696321,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -9374,13 +9374,15 @@
   {
    "id": "mwf00pgzbxg2y",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "TV",
    "de": "Fernseher",
    "level": "A1.2",
    "article": "der",
-   "plural": "Fernseher"
+   "plural": "Fernseher",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwf00z8upv3cc",
@@ -11755,7 +11757,7 @@
   {
    "id": "mwxpbw62pern5",
    "hits": 0,
-   "misses": 1,
+   "misses": 2,
    "type": "noun",
    "en": "Lower floor",
    "de": "Untergeschoss",

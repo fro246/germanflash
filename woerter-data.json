@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797192807653,
+ "updatedAt": 1797192860502,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -2779,15 +2779,15 @@
   {
    "id": "muvfrgaaxgupz",
    "hits": 1,
-   "misses": 1,
+   "misses": 2,
    "type": "noun",
    "en": "Season",
    "de": "Jahrzeit",
    "level": "A1.1",
    "article": "die",
    "plural": "Jahrzeiten",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muvfrmoqujpf9",
@@ -9374,7 +9374,7 @@
   {
    "id": "mwf00pgzbxg2y",
    "hits": 0,
-   "misses": 1,
+   "misses": 2,
    "type": "noun",
    "en": "TV",
    "de": "Fernseher",
@@ -9873,12 +9873,14 @@
   },
   {
    "id": "mwf09y6pdrhus",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "especially",
    "de": "besonders",
-   "level": "A1.2"
+   "level": "A1.2",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwf0a0jougcjo",
@@ -11759,7 +11761,7 @@
   {
    "id": "mwxpbw62pern5",
    "hits": 0,
-   "misses": 3,
+   "misses": 4,
    "type": "noun",
    "en": "Lower floor",
    "de": "Untergeschoss",

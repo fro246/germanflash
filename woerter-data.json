@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797194061705,
+ "updatedAt": 1797194109724,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -6690,7 +6690,7 @@
   },
   {
    "id": "mvkveuypgpdp5",
-   "hits": 2,
+   "hits": 3,
    "misses": 3,
    "type": "noun",
    "en": "Media",
@@ -6698,8 +6698,8 @@
    "level": "A1.2",
    "article": "die",
    "plural": "",
-   "box": 1,
-   "streak": 1
+   "box": 2,
+   "streak": 2
   },
   {
    "id": "mvkvf79pb51fg",
@@ -6977,7 +6977,7 @@
   },
   {
    "id": "mvkvn0w5u8sfv",
-   "hits": 1,
+   "hits": 2,
    "misses": 4,
    "type": "noun",
    "en": "Signature",
@@ -6985,8 +6985,8 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Unterschriften",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mvkvnfcq6zybx",
@@ -7369,7 +7369,7 @@
   {
    "id": "mvkvvpgo77lwv",
    "hits": 1,
-   "misses": 1,
+   "misses": 2,
    "type": "verb",
    "en": "to use",
    "de": "verwenden",
@@ -7382,8 +7382,8 @@
     "ihr": "verwendet",
     "sie": "verwenden"
    },
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mvkvvwn79clx7",
@@ -9878,14 +9878,14 @@
   },
   {
    "id": "mwf09t05sujv8",
-   "hits": 1,
+   "hits": 2,
    "misses": 3,
    "type": "other",
    "en": "content",
    "de": "zufrieden",
    "level": "A1.2",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwf09y6pdrhus",

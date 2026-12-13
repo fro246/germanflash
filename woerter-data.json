@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797194719058,
+ "updatedAt": 1797194800663,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -5516,7 +5516,7 @@
   },
   {
    "id": "muxvwk0tdfkar",
-   "hits": 0,
+   "hits": 1,
    "misses": 3,
    "type": "noun",
    "en": "Subject (email)",
@@ -5524,8 +5524,8 @@
    "level": "A1.1",
    "article": "der",
    "plural": "Betreffe",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxvww21obzdj",
@@ -6324,11 +6324,13 @@
   {
    "id": "muxwk2ufo7x9l",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "other",
    "en": "everywhere",
    "de": "überall",
-   "level": "A1.1"
+   "level": "A1.1",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxwk6hqy3o7q",

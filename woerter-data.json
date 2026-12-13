@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797195238933,
+ "updatedAt": 1797195890723,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -3663,7 +3663,7 @@
   },
   {
    "id": "muxtpbarlswm9",
-   "hits": 1,
+   "hits": 2,
    "misses": 1,
    "type": "verb",
    "en": "to buy",
@@ -3677,8 +3677,8 @@
     "ihr": "kauft",
     "sie": "kaufen"
    },
-   "box": 1,
-   "streak": 1
+   "box": 2,
+   "streak": 2
   },
   {
    "id": "muxtpyr4urkf8",
@@ -5520,7 +5520,7 @@
   },
   {
    "id": "muxvwk0tdfkar",
-   "hits": 1,
+   "hits": 2,
    "misses": 3,
    "type": "noun",
    "en": "Subject (email)",
@@ -5528,8 +5528,8 @@
    "level": "A1.1",
    "article": "der",
    "plural": "Betreffe",
-   "box": 1,
-   "streak": 1
+   "box": 2,
+   "streak": 2
   },
   {
    "id": "muxvww21obzdj",
@@ -8010,7 +8010,7 @@
   },
   {
    "id": "mw12rnorceluv",
-   "hits": 2,
+   "hits": 3,
    "misses": 5,
    "type": "verb",
    "en": "to receive",
@@ -8024,8 +8024,8 @@
     "ihr": "bekommt",
     "sie": "bekommen"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mw12ryxzsdx1r",
@@ -8716,8 +8716,8 @@
   },
   {
    "id": "mw13dup4gjowb",
-   "hits": 1,
-   "misses": 0,
+   "hits": 2,
+   "misses": 1,
    "type": "verb",
    "en": "to fall asleep",
    "de": "einschlafen",
@@ -8730,8 +8730,8 @@
     "ihr": "schlaft ein",
     "sie": "schlafen ein"
    },
-   "box": 2,
-   "streak": 4
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mw13e05rlvihh",
@@ -9761,12 +9761,14 @@
   },
   {
    "id": "mwf08eu029ii3",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "gray",
    "de": "grau",
-   "level": "A1.2"
+   "level": "A1.2",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwf08k7e9588l",
@@ -13113,13 +13115,15 @@
   {
    "id": "mx4erzlzic6l2",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Suggestion",
    "de": "Vorschlag",
    "level": "A1.2",
    "article": "der",
-   "plural": "Vorschläge"
+   "plural": "Vorschläge",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mx4esdvfedjwx",

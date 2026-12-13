@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797193020411,
+ "updatedAt": 1797193070864,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -9498,7 +9498,7 @@
   {
    "id": "mwf04xpum16u0",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "verb",
    "en": "to view",
    "de": "besichtigen",
@@ -9510,7 +9510,9 @@
     "wir": "besichtigen",
     "ihr": "besichtigt",
     "sie": "besichtigen"
-   }
+   },
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwf054v8ckw2k",
@@ -10147,11 +10149,13 @@
   {
    "id": "mwnfg0aj6s6qm",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "other",
    "en": "through / by",
    "de": "durch",
-   "level": "A1.2"
+   "level": "A1.2",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwnfgcubeu6yi",

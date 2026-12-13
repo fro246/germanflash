@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797192078038,
+ "updatedAt": 1797192127576,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -6884,7 +6884,7 @@
   {
    "id": "mvkvl1lnd2bnc",
    "hits": 1,
-   "misses": 7,
+   "misses": 8,
    "type": "verb",
    "en": "to transfer",
    "de": "überweisen",
@@ -10191,7 +10191,7 @@
   {
    "id": "mwnfh4xemh03b",
    "hits": 1,
-   "misses": 3,
+   "misses": 4,
    "type": "verb",
    "en": "to look after",
    "de": "betreuen",

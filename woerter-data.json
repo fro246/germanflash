@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797192716558,
+ "updatedAt": 1797192807653,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -9546,7 +9546,7 @@
   },
   {
    "id": "mwf05im66fopw",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "verb",
    "en": "to rent",
@@ -9559,7 +9559,9 @@
     "wir": "mieten",
     "ihr": "mietet",
     "sie": "mieten"
-   }
+   },
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwf05ngxd1t9l",
@@ -11757,7 +11759,7 @@
   {
    "id": "mwxpbw62pern5",
    "hits": 0,
-   "misses": 2,
+   "misses": 3,
    "type": "noun",
    "en": "Lower floor",
    "de": "Untergeschoss",

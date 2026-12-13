@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797192127576,
+ "updatedAt": 1797192212808,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -10190,7 +10190,7 @@
   },
   {
    "id": "mwnfh4xemh03b",
-   "hits": 1,
+   "hits": 2,
    "misses": 4,
    "type": "verb",
    "en": "to look after",
@@ -10204,8 +10204,8 @@
     "ihr": "betreut",
     "sie": "betreuen"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwnfhifils1up",
@@ -10501,7 +10501,7 @@
   },
   {
    "id": "mwnfq4figdc9r",
-   "hits": 1,
+   "hits": 2,
    "misses": 5,
    "type": "verb",
    "en": "to connect",
@@ -10515,8 +10515,8 @@
     "ihr": "verbindet",
     "sie": "verbinden"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwnfqmj8gnoyn",
@@ -10713,7 +10713,7 @@
   {
    "id": "mwnfvj6ev1eun",
    "hits": 0,
-   "misses": 2,
+   "misses": 3,
    "type": "noun",
    "en": "Stroll",
    "de": "Spaziergang",

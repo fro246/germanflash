@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797192212808,
+ "updatedAt": 1797192287184,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -5898,15 +5898,15 @@
   {
    "id": "muxw4edd4xw9d",
    "hits": 2,
-   "misses": 3,
+   "misses": 4,
    "type": "noun",
    "en": "Establishment / restaurant / place",
    "de": "Lokal",
    "level": "A1.1",
    "article": "das",
    "plural": "Lokale",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxw4ybsmnzl7",
@@ -6884,7 +6884,7 @@
   {
    "id": "mvkvl1lnd2bnc",
    "hits": 1,
-   "misses": 8,
+   "misses": 9,
    "type": "verb",
    "en": "to transfer",
    "de": "überweisen",
@@ -10485,7 +10485,7 @@
   {
    "id": "mwnfpae9tcak1",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "verb",
    "en": "to ask",
    "de": "nachfragen",
@@ -10497,7 +10497,9 @@
     "wir": "fragen nach",
     "ihr": "fragt nach",
     "sie": "fragen nach"
-   }
+   },
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwnfq4figdc9r",
@@ -10712,7 +10714,7 @@
   },
   {
    "id": "mwnfvj6ev1eun",
-   "hits": 0,
+   "hits": 1,
    "misses": 3,
    "type": "noun",
    "en": "Stroll",
@@ -10720,8 +10722,8 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Spaziergangen",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwnfvvqbw0qjm",

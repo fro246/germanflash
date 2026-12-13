@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797194019373,
+ "updatedAt": 1797194061705,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -1157,7 +1157,7 @@
   },
   {
    "id": "muo1v20phap23",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "noun",
    "en": "Teacher",
@@ -1165,8 +1165,8 @@
    "level": "A1.1",
    "article": "der",
    "plural": "Lehrer",
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "muo1vtvu89zem",
@@ -5946,7 +5946,7 @@
   },
   {
    "id": "muxw5ohsy7vla",
-   "hits": 0,
+   "hits": 1,
    "misses": 5,
    "type": "noun",
    "en": "Self-service",
@@ -5954,8 +5954,8 @@
    "level": "A1.1",
    "article": "die",
    "plural": "",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxw5vyhs8p72",
@@ -6003,7 +6003,7 @@
   },
   {
    "id": "muxw8gqnnkf4b",
-   "hits": 3,
+   "hits": 4,
    "misses": 6,
    "type": "noun",
    "en": "Entry",
@@ -6011,8 +6011,8 @@
    "level": "A1.1",
    "article": "der",
    "plural": "Eintritte",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxw8r1tomx0m",
@@ -6978,7 +6978,7 @@
   {
    "id": "mvkvn0w5u8sfv",
    "hits": 1,
-   "misses": 3,
+   "misses": 4,
    "type": "noun",
    "en": "Signature",
    "de": "Unterschrift",
@@ -9879,13 +9879,13 @@
   {
    "id": "mwf09t05sujv8",
    "hits": 1,
-   "misses": 2,
+   "misses": 3,
    "type": "other",
    "en": "content",
    "de": "zufrieden",
    "level": "A1.2",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwf09y6pdrhus",

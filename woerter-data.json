@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797192860502,
+ "updatedAt": 1797192889026,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -2017,14 +2017,14 @@
   },
   {
    "id": "muvezffy0eksr",
-   "hits": 2,
+   "hits": 3,
    "misses": 0,
    "type": "other",
    "en": "great",
    "de": "toll",
    "level": "A1.1",
-   "box": 3,
-   "streak": 5
+   "box": 4,
+   "streak": 6
   },
   {
    "id": "muvezhnl70xvk",
@@ -2779,7 +2779,7 @@
   {
    "id": "muvfrgaaxgupz",
    "hits": 1,
-   "misses": 2,
+   "misses": 3,
    "type": "noun",
    "en": "Season",
    "de": "Jahrzeit",
@@ -9373,7 +9373,7 @@
   },
   {
    "id": "mwf00pgzbxg2y",
-   "hits": 0,
+   "hits": 1,
    "misses": 2,
    "type": "noun",
    "en": "TV",
@@ -9381,8 +9381,8 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Fernseher",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwf00z8upv3cc",

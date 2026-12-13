@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797194397085,
+ "updatedAt": 1797194590418,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -5517,7 +5517,7 @@
   {
    "id": "muxvwk0tdfkar",
    "hits": 0,
-   "misses": 1,
+   "misses": 2,
    "type": "noun",
    "en": "Subject (email)",
    "de": "Betreff",
@@ -6406,7 +6406,7 @@
   },
   {
    "id": "mvkv7ws0wwves",
-   "hits": 4,
+   "hits": 5,
    "misses": 9,
    "type": "noun",
    "en": "Landlord",
@@ -6414,8 +6414,8 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Hausmeister",
-   "box": 1,
-   "streak": 1
+   "box": 2,
+   "streak": 2
   },
   {
    "id": "mvkv88dc30rqu",
@@ -7371,7 +7371,7 @@
   {
    "id": "mvkvvpgo77lwv",
    "hits": 1,
-   "misses": 3,
+   "misses": 4,
    "type": "verb",
    "en": "to use",
    "de": "verwenden",
@@ -12394,13 +12394,15 @@
   {
    "id": "mx4ean1abt5dr",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "ID",
    "de": "Ausweis",
    "level": "A1.2",
    "article": "der",
-   "plural": "Ausweise"
+   "plural": "Ausweise",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mx4eaw9xomh62",

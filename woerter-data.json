@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797193070864,
+ "updatedAt": 1797193120477,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -389,14 +389,14 @@
   },
   {
    "id": "muna58bp1wgiv",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "other",
    "en": "how",
    "de": "wie",
    "level": "A1.1",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muna5csrzsx5o",
@@ -1805,14 +1805,14 @@
   },
   {
    "id": "muoiev7xpknow",
-   "hits": 2,
+   "hits": 3,
    "misses": 1,
    "type": "other",
    "en": "female",
    "de": "weiblich",
    "level": "A1.1",
-   "box": 2,
-   "streak": 2
+   "box": 3,
+   "streak": 3
   },
   {
    "id": "muoikawvmekz9",
@@ -5129,14 +5129,14 @@
   },
   {
    "id": "muxuthv4lly4x",
-   "hits": 2,
+   "hits": 3,
    "misses": 0,
    "type": "other",
    "en": "cool",
    "de": "cool",
    "level": "A1.1",
-   "box": 3,
-   "streak": 5
+   "box": 4,
+   "streak": 6
   },
   {
    "id": "muxutl51mypsb",
@@ -5803,7 +5803,7 @@
   },
   {
    "id": "muxw2c1qkoe82",
-   "hits": 2,
+   "hits": 3,
    "misses": 2,
    "type": "noun",
    "en": "Knife",
@@ -5811,8 +5811,8 @@
    "level": "A1.1",
    "article": "das",
    "plural": "Messer",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxw2ny727zsi",
@@ -9498,7 +9498,7 @@
   {
    "id": "mwf04xpum16u0",
    "hits": 0,
-   "misses": 1,
+   "misses": 3,
    "type": "verb",
    "en": "to view",
    "de": "besichtigen",
@@ -10148,14 +10148,14 @@
   },
   {
    "id": "mwnfg0aj6s6qm",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "other",
    "en": "through / by",
    "de": "durch",
    "level": "A1.2",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwnfgcubeu6yi",
@@ -12812,12 +12812,14 @@
   },
   {
    "id": "mx4em10swcw2n",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "cloudy",
    "de": "bewölkt",
-   "level": "A1.2"
+   "level": "A1.2",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mx4em54fzhij4",

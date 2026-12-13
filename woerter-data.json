@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797193314969,
+ "updatedAt": 1797193367938,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -432,13 +432,13 @@
   {
    "id": "muna653q2q9tz",
    "hits": 2,
-   "misses": 2,
+   "misses": 3,
    "type": "other",
    "en": "how are you?",
    "de": "wie geht's?",
    "level": "A1.1",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muna84u5fefhj",
@@ -2293,7 +2293,7 @@
   },
   {
    "id": "muvf5xoh6y7a9",
-   "hits": 0,
+   "hits": 1,
    "misses": 2,
    "type": "noun",
    "en": "Stadium",
@@ -2301,8 +2301,8 @@
    "level": "A1.1",
    "article": "die",
    "plural": "Stadionen",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muvf63ojlo134",
@@ -8565,14 +8565,16 @@
   },
   {
    "id": "mw139iwowi4ie",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "noun",
    "en": "Free time",
    "de": "Freizeit",
    "level": "A1.2",
    "article": "die",
-   "plural": ""
+   "plural": "",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mw139rzf88p9e",
@@ -9499,7 +9501,7 @@
   },
   {
    "id": "mwf04xpum16u0",
-   "hits": 0,
+   "hits": 1,
    "misses": 5,
    "type": "verb",
    "en": "to view",
@@ -9513,8 +9515,8 @@
     "ihr": "besichtigt",
     "sie": "besichtigen"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwf054v8ckw2k",
@@ -12731,26 +12733,28 @@
   {
    "id": "mx4ekiewsfy4r",
    "hits": 1,
-   "misses": 3,
+   "misses": 5,
    "type": "noun",
    "en": "Place",
    "de": "Platz",
    "level": "A1.2",
    "article": "der",
    "plural": "Plätze",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mx4ekoexnjz0a",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "noun",
    "en": "Corner",
    "de": "Ecke",
    "level": "A1.2",
    "article": "die",
-   "plural": "Ecken"
+   "plural": "Ecken",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mx4ekwmf7dzoy",
@@ -13825,13 +13829,15 @@
   },
   {
    "id": "mxiwryzivhkew",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "sour",
    "de": "sauer",
    "level": "A2.1",
-   "topic": ""
+   "topic": "",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mxiws2v93bkx6",

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797192445136,
+ "updatedAt": 1797192503480,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -2006,12 +2006,14 @@
   },
   {
    "id": "muvezc108km6u",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "new",
    "de": "neu",
-   "level": "A1.1"
+   "level": "A1.1",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "muvezffy0eksr",
@@ -3066,7 +3068,7 @@
   },
   {
    "id": "muxtb6xp08zqh",
-   "hits": 1,
+   "hits": 2,
    "misses": 1,
    "type": "noun",
    "en": "Olive",
@@ -3074,8 +3076,8 @@
    "level": "A1.1",
    "article": "die",
    "plural": "Oliven",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxtbi2e2b7wt",
@@ -3116,7 +3118,7 @@
   },
   {
    "id": "muxtc91bj7s73",
-   "hits": 2,
+   "hits": 3,
    "misses": 0,
    "type": "noun",
    "en": "Cookies",
@@ -3124,8 +3126,8 @@
    "level": "A1.1",
    "article": "der",
    "plural": "Kekse",
-   "box": 3,
-   "streak": 5
+   "box": 4,
+   "streak": 6
   },
   {
    "id": "muxtcetmqwcux",
@@ -11249,14 +11251,16 @@
   },
   {
    "id": "mwxov5w0ojle1",
-   "hits": 0,
-   "misses": 0,
+   "hits": 1,
+   "misses": 1,
    "type": "noun",
    "en": "Shop",
    "de": "Shop",
    "level": "A1.2",
    "article": "der",
-   "plural": "Shops"
+   "plural": "Shops",
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwxovehrwkng0",

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797193922942,
+ "updatedAt": 1797193969286,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -5947,7 +5947,7 @@
   {
    "id": "muxw5ohsy7vla",
    "hits": 0,
-   "misses": 2,
+   "misses": 3,
    "type": "noun",
    "en": "Self-service",
    "de": "Selbstbedienung",
@@ -6004,7 +6004,7 @@
   {
    "id": "muxw8gqnnkf4b",
    "hits": 3,
-   "misses": 4,
+   "misses": 5,
    "type": "noun",
    "en": "Entry",
    "de": "Eintritt",
@@ -8972,14 +8972,16 @@
   },
   {
    "id": "mwezqiwm4o0ee",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "noun",
    "en": "Kid's room",
    "de": "Kinderzimmer",
    "level": "A1.2",
    "article": "das",
-   "plural": "Kinderzimmer"
+   "plural": "Kinderzimmer",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwezqpvd6e9ea",
@@ -9031,16 +9033,16 @@
   },
   {
    "id": "mwezrx8gj0bcp",
-   "hits": 1,
-   "misses": 6,
+   "hits": 2,
+   "misses": 7,
    "type": "noun",
    "en": "Door",
    "de": "Tür",
    "level": "A1.2",
    "article": "die",
    "plural": "Türen",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwezs47sbxife",

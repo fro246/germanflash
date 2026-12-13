@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797193379691,
+ "updatedAt": 1797193814379,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -431,14 +431,14 @@
   },
   {
    "id": "muna653q2q9tz",
-   "hits": 2,
+   "hits": 3,
    "misses": 3,
    "type": "other",
    "en": "how are you?",
    "de": "wie geht's?",
    "level": "A1.1",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muna84u5fefhj",
@@ -2163,7 +2163,7 @@
   },
   {
    "id": "muvf2toeqezbq",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "noun",
    "en": "Park",
@@ -2171,8 +2171,8 @@
    "level": "A1.1",
    "article": "der",
    "plural": "Parks",
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "muvf33uhowfwu",
@@ -5475,14 +5475,14 @@
   },
   {
    "id": "muxvvd5mzxhhy",
-   "hits": 1,
+   "hits": 2,
    "misses": 1,
    "type": "other",
    "en": "hopefully",
    "de": "hoffentlich",
    "level": "A1.1",
-   "box": 1,
-   "streak": 1
+   "box": 2,
+   "streak": 2
   },
   {
    "id": "muxvvyac2qm69",
@@ -9030,7 +9030,7 @@
   {
    "id": "mwezrx8gj0bcp",
    "hits": 1,
-   "misses": 2,
+   "misses": 4,
    "type": "noun",
    "en": "Door",
    "de": "Tür",
@@ -12732,16 +12732,16 @@
   },
   {
    "id": "mx4ekiewsfy4r",
-   "hits": 1,
-   "misses": 5,
+   "hits": 2,
+   "misses": 6,
    "type": "noun",
    "en": "Place",
    "de": "Platz",
    "level": "A1.2",
    "article": "der",
    "plural": "Plätze",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mx4ekoexnjz0a",

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797191935808,
+ "updatedAt": 1797192078038,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -10502,7 +10502,7 @@
   {
    "id": "mwnfq4figdc9r",
    "hits": 1,
-   "misses": 4,
+   "misses": 5,
    "type": "verb",
    "en": "to connect",
    "de": "verbinden",
@@ -10713,7 +10713,7 @@
   {
    "id": "mwnfvj6ev1eun",
    "hits": 0,
-   "misses": 1,
+   "misses": 2,
    "type": "noun",
    "en": "Stroll",
    "de": "Spaziergang",

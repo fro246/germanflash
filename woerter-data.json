@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797195890723,
+ "updatedAt": 1797619120141,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14030,6 +14030,18 @@
    "de": "weil",
    "level": "A2.1",
    "topic": ""
+  },
+  {
+   "id": "mxtc0e8d6epcj",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Graduation",
+   "de": "Abschluss",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": "Abschlüsse"
   }
  ]
 }

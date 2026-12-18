@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619786835,
+ "updatedAt": 1797619798979,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14432,6 +14432,18 @@
    "de": "Medizin",
    "level": "A2.1",
    "topic": ""
+  },
+  {
+   "id": "mxtcey0zq8lhx",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Lecture",
+   "de": "Vorlesung",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Vorlesungen"
   }
  ]
 }

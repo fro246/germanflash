@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619226702,
+ "updatedAt": 1797619240277,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14114,6 +14114,18 @@
    "topic": "",
    "article": "die",
    "plural": "Klassen"
+  },
+  {
+   "id": "mxtc2yxhp1met",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Classroom",
+   "de": "Klassenzimmer",
+   "level": "A2.1",
+   "topic": "",
+   "article": "das",
+   "plural": "Klassenzimmer"
   }
  ]
 }

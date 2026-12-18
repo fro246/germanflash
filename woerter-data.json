@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619353460,
+ "updatedAt": 1797619368793,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14210,6 +14210,18 @@
    "topic": "",
    "article": "die",
    "plural": ""
+  },
+  {
+   "id": "mxtc5q3dpo5wq",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "School uniform",
+   "de": "Schuluniform",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Schuluniformen"
   }
  ]
 }

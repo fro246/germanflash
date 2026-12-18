@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797620035760,
+ "updatedAt": 1797620041798,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14605,6 +14605,16 @@
    "type": "other",
    "en": "at least",
    "de": "wenigstens",
+   "level": "A2.1",
+   "topic": ""
+  },
+  {
+   "id": "mxtck5dycky4j",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "quite",
+   "de": "ziemlich",
    "level": "A2.1",
    "topic": ""
   }

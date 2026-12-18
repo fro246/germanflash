@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797620274135,
+ "updatedAt": 1797620288588,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14739,6 +14739,18 @@
    "topic": "",
    "article": "der",
    "plural": "Rollstühle"
+  },
+  {
+   "id": "mxtcpft8wual0",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Recreation",
+   "de": "Erholung",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": ""
   }
  ]
 }

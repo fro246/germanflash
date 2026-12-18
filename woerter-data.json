@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797620113939,
+ "updatedAt": 1797620123145,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14665,6 +14665,16 @@
    "type": "other",
    "en": "firstly",
    "de": "erst mal",
+   "level": "A2.1",
+   "topic": ""
+  },
+  {
+   "id": "mxtclw5ljt927",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "each",
+   "de": "je",
    "level": "A2.1",
    "topic": ""
   }

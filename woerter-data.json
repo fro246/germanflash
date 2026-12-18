@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619744101,
+ "updatedAt": 1797619763301,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14400,6 +14400,18 @@
    "topic": "",
    "article": "das",
    "plural": "Reisebüros"
+  },
+  {
+   "id": "mxtce6hxxpil8",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Advertising agency",
+   "de": "Werbeagentur",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Werbeagenturen"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619326607,
+ "updatedAt": 1797619343718,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14186,6 +14186,18 @@
    "topic": "",
    "article": "der",
    "plural": "Schulwege"
+  },
+  {
+   "id": "mxtc56quda25f",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Class trip",
+   "de": "Klassenfahrt",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Klassenfahrten"
   }
  ]
 }

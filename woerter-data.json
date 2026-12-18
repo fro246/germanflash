@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619256398,
+ "updatedAt": 1797619276174,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14138,6 +14138,18 @@
    "topic": "",
    "article": "die",
    "plural": ""
+  },
+  {
+   "id": "mxtc3qmm2u44w",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Lesson time",
+   "de": "Unterrichtszeit",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Unterrichtszeiten"
   }
  ]
 }

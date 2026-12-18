@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619927300,
+ "updatedAt": 1797619949020,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14518,6 +14518,25 @@
     "sie": "stimmen zu"
    },
    "perfekt": "zugestimmt"
+  },
+  {
+   "id": "mxtci5ssr0ml7",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to surprise",
+   "de": "überraschen",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "überrasche",
+    "du": "überraschst",
+    "er": "überrascht",
+    "wir": "überraschen",
+    "ihr": "überrascht",
+    "sie": "überraschen"
+   },
+   "perfekt": "hat geüberrascht"
   }
  ]
 }

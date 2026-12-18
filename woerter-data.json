@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619343718,
+ "updatedAt": 1797619353460,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14198,6 +14198,18 @@
    "topic": "",
    "article": "die",
    "plural": "Klassenfahrten"
+  },
+  {
+   "id": "mxtc5e9gaig12",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Holidays",
+   "de": "Ferien",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": ""
   }
  ]
 }

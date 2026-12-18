@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797620343364,
+ "updatedAt": 1797620366124,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14773,6 +14773,18 @@
    "de": "erwachsen",
    "level": "A2.1",
    "topic": ""
+  },
+  {
+   "id": "mxtcr3n0plfk3",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Contact",
+   "de": "Kontakt",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": "Kontakte"
   }
  ]
 }

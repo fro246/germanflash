@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619147924,
+ "updatedAt": 1797619159371,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14054,6 +14054,18 @@
    "topic": "",
    "article": "der",
    "plural": "Schulabschlüsse"
+  },
+  {
+   "id": "mxtc18i3wzfa5",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "High school",
+   "de": "Abitur",
+   "level": "A2.1",
+   "topic": "",
+   "article": "das",
+   "plural": ""
   }
  ]
 }

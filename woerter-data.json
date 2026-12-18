@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797620260324,
+ "updatedAt": 1797620274135,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14727,6 +14727,18 @@
    "topic": "",
    "article": "die",
    "plural": "Behinderungen"
+  },
+  {
+   "id": "mxtcp4nroxgfi",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Wheelchair",
+   "de": "Rollstuhl",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": "Rollstühle"
   }
  ]
 }

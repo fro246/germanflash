@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797620232152,
+ "updatedAt": 1797620260324,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14715,6 +14715,18 @@
     "sie": "verlieren"
    },
    "perfekt": "hat verloren"
+  },
+  {
+   "id": "mxtcou04d4j9g",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Disability",
+   "de": "Behinderung",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Behinderungen"
   }
  ]
 }

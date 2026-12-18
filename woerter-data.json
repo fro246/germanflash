@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619120141,
+ "updatedAt": 1797619147924,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14042,6 +14042,18 @@
    "topic": "",
    "article": "der",
    "plural": "Abschlüsse"
+  },
+  {
+   "id": "mxtc0zo4h8bcn",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Graduation certificate",
+   "de": "Schulabschluss",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": "Schulabschlüsse"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797620066548,
+ "updatedAt": 1797620085100,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14625,6 +14625,16 @@
    "type": "other",
    "en": "honestly",
    "de": "ehrlich",
+   "level": "A2.1",
+   "topic": ""
+  },
+  {
+   "id": "mxtcl2ssxpd11",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "inpendent",
+   "de": "unabhängig",
    "level": "A2.1",
    "topic": ""
   }

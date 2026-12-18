@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619705321,
+ "updatedAt": 1797619744101,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14388,6 +14388,18 @@
     "sie": "jobben"
    },
    "perfekt": "hat gejobbt"
+  },
+  {
+   "id": "mxtcdrolc4i0a",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Travel agency",
+   "de": "Reisebüro",
+   "level": "A2.1",
+   "topic": "",
+   "article": "das",
+   "plural": "Reisebüros"
   }
  ]
 }

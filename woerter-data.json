@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619616158,
+ "updatedAt": 1797619633483,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14345,6 +14345,18 @@
    "topic": "",
    "article": "der",
    "plural": "Hotelkaufmänner"
+  },
+  {
+   "id": "mxtcbebvs5ha3",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Hotel manager (female)",
+   "de": "Hotelkauffrau",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Hotelkauffrauen"
   }
  ]
 }

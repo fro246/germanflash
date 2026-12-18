@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619648940,
+ "updatedAt": 1797619705321,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14369,6 +14369,25 @@
    "topic": "",
    "article": "die",
    "plural": "Krankenpfleger"
+  },
+  {
+   "id": "mxtccxrdcttw1",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to work a job",
+   "de": "jobben",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "jobbe",
+    "du": "jobbst",
+    "er": "jobbt",
+    "wir": "jobben",
+    "ihr": "jobbt",
+    "sie": "jobben"
+   },
+   "perfekt": "hat gejobbt"
   }
  ]
 }

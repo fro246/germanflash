@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619798979,
+ "updatedAt": 1797619810078,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14444,6 +14444,18 @@
    "topic": "",
    "article": "die",
    "plural": "Vorlesungen"
+  },
+  {
+   "id": "mxtcf6lavz6zz",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Opinion",
+   "de": "Meinung",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Meinungen"
   }
  ]
 }

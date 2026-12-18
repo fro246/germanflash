@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619810078,
+ "updatedAt": 1797619833656,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14456,6 +14456,18 @@
    "topic": "",
    "article": "die",
    "plural": "Meinungen"
+  },
+  {
+   "id": "mxtcfos81ko1m",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Similarity",
+   "de": "Gemeinsamkeit",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Gemeinsamkeiten"
   }
  ]
 }

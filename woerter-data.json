@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619538155,
+ "updatedAt": 1797619559266,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14297,6 +14297,18 @@
    "topic": "",
    "article": "der",
    "plural": "Altenpfleger"
+  },
+  {
+   "id": "mxtc9t2aebnc3",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Medical assistant (female)",
+   "de": "Arzthelferin",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Arzthelferinnen"
   }
  ]
 }

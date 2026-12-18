@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619896837,
+ "updatedAt": 1797619927300,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14499,6 +14499,25 @@
     "sie": "lehnen ab"
    },
    "perfekt": "abgelehnt"
+  },
+  {
+   "id": "mxtchp1gcg6lg",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to agree",
+   "de": "zustimmen",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "stimme zu",
+    "du": "stimmst zu",
+    "er": "stimmt zu",
+    "wir": "stimmen zu",
+    "ihr": "stimmt zu",
+    "sie": "stimmen zu"
+   },
+   "perfekt": "zugestimmt"
   }
  ]
 }

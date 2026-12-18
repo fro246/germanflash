@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619559266,
+ "updatedAt": 1797619577929,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14309,6 +14309,18 @@
    "topic": "",
    "article": "die",
    "plural": "Arzthelferinnen"
+  },
+  {
+   "id": "mxtca7gpm41v5",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Gardener (female)",
+   "de": "Gärtnerin",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Gärtnerinnen"
   }
  ]
 }

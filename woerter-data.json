@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619456376,
+ "updatedAt": 1797619478135,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14275,6 +14275,16 @@
     "sie": "üben"
    },
    "perfekt": "hat geübt"
+  },
+  {
+   "id": "mxtc82gnbn9z5",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "Economy",
+   "de": "Wirtschaft",
+   "level": "A2.1",
+   "topic": ""
   }
  ]
 }

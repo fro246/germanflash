@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619212911,
+ "updatedAt": 1797619226702,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14102,6 +14102,18 @@
    "topic": "",
    "article": "der",
    "plural": "Schüler"
+  },
+  {
+   "id": "mxtc2oge45v13",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "School class",
+   "de": "Klasse",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Klassen"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797620085100,
+ "updatedAt": 1797620099019,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14635,6 +14635,26 @@
    "type": "other",
    "en": "inpendent",
    "de": "unabhängig",
+   "level": "A2.1",
+   "topic": ""
+  },
+  {
+   "id": "mxtclbe91bdh2",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "voluntary",
+   "de": "freiwillig",
+   "level": "A2.1",
+   "topic": ""
+  },
+  {
+   "id": "mxtcldjfst24f",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "social",
+   "de": "sozial",
    "level": "A2.1",
    "topic": ""
   }

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797620288588,
+ "updatedAt": 1797620302824,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14751,6 +14751,18 @@
    "topic": "",
    "article": "der",
    "plural": ""
+  },
+  {
+   "id": "mxtcpqsomix68",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Memory",
+   "de": "Erinnerung",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Erinnerungen"
   }
  ]
 }

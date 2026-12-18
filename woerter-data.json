@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619410134,
+ "updatedAt": 1797619420318,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14246,6 +14246,16 @@
    "topic": "",
    "article": "der",
    "plural": "Vokabeltests"
+  },
+  {
+   "id": "mxtc6tump96xl",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "strict",
+   "de": "streng",
+   "level": "A2.1",
+   "topic": ""
   }
  ]
 }

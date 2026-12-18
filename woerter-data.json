@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619420318,
+ "updatedAt": 1797619456376,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14256,6 +14256,25 @@
    "de": "streng",
    "level": "A2.1",
    "topic": ""
+  },
+  {
+   "id": "mxtc7lo83kv0l",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to practice",
+   "de": "üben",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "übe",
+    "du": "übst",
+    "er": "übt",
+    "wir": "üben",
+    "ihr": "übt",
+    "sie": "üben"
+   },
+   "perfekt": "hat geübt"
   }
  ]
 }

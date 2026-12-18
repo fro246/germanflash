@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619159371,
+ "updatedAt": 1797619172322,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14066,6 +14066,18 @@
    "topic": "",
    "article": "das",
    "plural": ""
+  },
+  {
+   "id": "mxtc1ihu6p7nj",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Diploma",
+   "de": "Zeugnis",
+   "level": "A2.1",
+   "topic": "",
+   "article": "das",
+   "plural": "Zeugnisse"
   }
  ]
 }

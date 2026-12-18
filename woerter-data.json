@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797620209989,
+ "updatedAt": 1797620232152,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14696,6 +14696,25 @@
     "sie": "schlafen aus"
    },
    "perfekt": "hat ausgeschlafen"
+  },
+  {
+   "id": "mxtco89ka2vmk",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to lose",
+   "de": "verlieren",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "verliere",
+    "du": "verlierst",
+    "er": "verliert",
+    "wir": "verlieren",
+    "ihr": "verliert",
+    "sie": "verlieren"
+   },
+   "perfekt": "hat verloren"
   }
  ]
 }

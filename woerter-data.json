@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619949020,
+ "updatedAt": 1797619986165,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14537,6 +14537,16 @@
     "sie": "überraschen"
    },
    "perfekt": "hat geüberrascht"
+  },
+  {
+   "id": "mxtciygl7ogwi",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "useful",
+   "de": "nützlich",
+   "level": "A2.1",
+   "topic": ""
   }
  ]
 }

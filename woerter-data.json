@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619992709,
+ "updatedAt": 1797620001876,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14555,6 +14555,16 @@
    "type": "other",
    "en": "funny",
    "de": "witzig",
+   "level": "A2.1",
+   "topic": ""
+  },
+  {
+   "id": "mxtcjal0s7bga",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "terrible",
+   "de": "furchtbar",
    "level": "A2.1",
    "topic": ""
   }

@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619172322,
+ "updatedAt": 1797619196324,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14078,6 +14078,18 @@
    "topic": "",
    "article": "das",
    "plural": "Zeugnisse"
+  },
+  {
+   "id": "mxtc210k8l1ta",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "School principal",
+   "de": "Direktor",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": "Direktoren"
   }
  ]
 }

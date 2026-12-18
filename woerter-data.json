@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619295395,
+ "updatedAt": 1797619311960,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14162,6 +14162,18 @@
    "topic": "",
    "article": "die",
    "plural": "Fremdsprachen"
+  },
+  {
+   "id": "mxtc4i8ohaeyo",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Student time table",
+   "de": "Studenplan",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": "Studenpläne"
   }
  ]
 }

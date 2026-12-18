@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619478135,
+ "updatedAt": 1797619538155,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14285,6 +14285,18 @@
    "de": "Wirtschaft",
    "level": "A2.1",
    "topic": ""
+  },
+  {
+   "id": "mxtc9crva1tys",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Nurse for old people",
+   "de": "Altenpfleger",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": "Altenpfleger"
   }
  ]
 }

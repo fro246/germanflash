@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619780661,
+ "updatedAt": 1797619786835,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14420,6 +14420,16 @@
    "type": "other",
    "en": "Law",
    "de": "Jura",
+   "level": "A2.1",
+   "topic": ""
+  },
+  {
+   "id": "mxtceonn9uuez",
+   "hits": 0,
+   "misses": 0,
+   "type": "other",
+   "en": "Medicine",
+   "de": "Medizin",
    "level": "A2.1",
    "topic": ""
   }

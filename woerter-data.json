@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619577929,
+ "updatedAt": 1797619593138,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14321,6 +14321,18 @@
    "topic": "",
    "article": "die",
    "plural": "Gärtnerinnen"
+  },
+  {
+   "id": "mxtcaj76ycgyc",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Graphic designer",
+   "de": "Grafiker",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": "Grafiker"
   }
  ]
 }

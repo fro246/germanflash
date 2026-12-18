@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619368793,
+ "updatedAt": 1797619389092,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14222,6 +14222,18 @@
    "topic": "",
    "article": "die",
    "plural": "Schuluniformen"
+  },
+  {
+   "id": "mxtc65r8m7uj8",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Preparation",
+   "de": "Vorbereitung",
+   "level": "A2.1",
+   "topic": "",
+   "article": "die",
+   "plural": "Vorbereitungen"
   }
  ]
 }

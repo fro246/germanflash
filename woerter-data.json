@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619389092,
+ "updatedAt": 1797619410134,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14234,6 +14234,18 @@
    "topic": "",
    "article": "die",
    "plural": "Vorbereitungen"
+  },
+  {
+   "id": "mxtc6lzq4yzsy",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Vocabulary test",
+   "de": "Vokabeltest",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": "Vokabeltests"
   }
  ]
 }

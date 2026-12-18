@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619833656,
+ "updatedAt": 1797619847116,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14468,6 +14468,18 @@
    "topic": "",
    "article": "die",
    "plural": "Gemeinsamkeiten"
+  },
+  {
+   "id": "mxtcfz64yvy9f",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Difference",
+   "de": "Unterschied",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": "Unterscheide"
   }
  ]
 }

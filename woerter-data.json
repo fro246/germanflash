@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619847116,
+ "updatedAt": 1797619896837,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14480,6 +14480,25 @@
    "topic": "",
    "article": "der",
    "plural": "Unterscheide"
+  },
+  {
+   "id": "mxtch1j9y2hsi",
+   "hits": 0,
+   "misses": 0,
+   "type": "verb",
+   "en": "to reject",
+   "de": "ablehnen",
+   "level": "A2.1",
+   "topic": "",
+   "forms": {
+    "ich": "lehne ab",
+    "du": "lehnst ab",
+    "er": "lehnt ab",
+    "wir": "lehnen ab",
+    "ihr": "lehnt ab",
+    "sie": "lehnen ab"
+   },
+   "perfekt": "abgelehnt"
   }
  ]
 }

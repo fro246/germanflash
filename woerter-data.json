@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1797619593138,
+ "updatedAt": 1797619616158,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -14333,6 +14333,18 @@
    "topic": "",
    "article": "der",
    "plural": "Grafiker"
+  },
+  {
+   "id": "mxtcb0ymicusm",
+   "hits": 0,
+   "misses": 0,
+   "type": "noun",
+   "en": "Hotel manager (male)",
+   "de": "Hotelkaufmann",
+   "level": "A2.1",
+   "topic": "",
+   "article": "der",
+   "plural": "Hotelkaufmänner"
   }
  ]
 }

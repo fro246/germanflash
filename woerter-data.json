@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1798606793547,
+ "updatedAt": 1798606830272,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -469,7 +469,7 @@
   {
    "id": "muna9j1hemjsh",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "verb",
    "en": "to spell",
    "de": "buchstabieren",
@@ -481,7 +481,9 @@
     "wir": "buchstabieren",
     "ihr": "buchstabiert",
     "sie": "buchstabieren"
-   }
+   },
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muo0in68zwzu1",
@@ -12188,14 +12190,16 @@
   },
   {
    "id": "mwxprn8yvbdl7",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "noun",
    "en": "Mountain",
    "de": "Berg",
    "level": "A1.2",
    "article": "der",
-   "plural": "Berge"
+   "plural": "Berge",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwxpru83daz8f",
@@ -14167,7 +14171,7 @@
   },
   {
    "id": "mxtc2oge45v13",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "noun",
    "en": "School class",
@@ -14176,8 +14180,8 @@
    "topic": "",
    "article": "die",
    "plural": "Klassen",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mxtc2yxhp1met",
@@ -14768,7 +14772,7 @@
   {
    "id": "mxtco89ka2vmk",
    "hits": 0,
-   "misses": 2,
+   "misses": 3,
    "type": "verb",
    "en": "to lose",
    "de": "verlieren",

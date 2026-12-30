@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1798607045912,
+ "updatedAt": 1798607092548,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -2537,15 +2537,15 @@
   {
    "id": "muvfivp76szvy",
    "hits": 2,
-   "misses": 1,
+   "misses": 3,
    "type": "noun",
    "en": "Plan",
    "de": "Plan",
    "level": "A1.1",
    "article": "der",
    "plural": "Pläne",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muvfj23k0l09b",
@@ -4483,7 +4483,7 @@
   {
    "id": "muxuelygiu3c8",
    "hits": 1,
-   "misses": 6,
+   "misses": 7,
    "type": "noun",
    "en": "Homepage",
    "de": "Homepage",
@@ -4508,16 +4508,16 @@
   },
   {
    "id": "muxuf1siryp7b",
-   "hits": 1,
-   "misses": 0,
+   "hits": 2,
+   "misses": 1,
    "type": "noun",
    "en": "Clock",
    "de": "Uhr",
    "level": "A1.1",
    "article": "die",
    "plural": "Uhren",
-   "box": 2,
-   "streak": 4
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxufek1zxcmm",
@@ -12879,11 +12879,13 @@
   {
    "id": "mx4elphvcjzlx",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "other",
    "en": "opposite",
    "de": "gegenüber",
-   "level": "A1.2"
+   "level": "A1.2",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mx4elsf5102ud",

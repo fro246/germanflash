@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1798606086083,
+ "updatedAt": 1798606133899,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -4794,7 +4794,7 @@
   },
   {
    "id": "muxulgfmonbfx",
-   "hits": 2,
+   "hits": 3,
    "misses": 1,
    "type": "noun",
    "en": "Grandpa",
@@ -4802,8 +4802,8 @@
    "level": "A1.1",
    "article": "der",
    "plural": "Opas",
-   "box": 2,
-   "streak": 2
+   "box": 3,
+   "streak": 3
   },
   {
    "id": "muxulqfw0mf4h",
@@ -5235,7 +5235,7 @@
   },
   {
    "id": "muxvnj46texxy",
-   "hits": 0,
+   "hits": 1,
    "misses": 2,
    "type": "noun",
    "en": "Bike ride / bike tour",
@@ -5243,8 +5243,8 @@
    "level": "A1.1",
    "article": "die",
    "plural": "Fahrradtouren",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxvnqqcke4t3",
@@ -6890,7 +6890,7 @@
   },
   {
    "id": "mvkvkqei83vci",
-   "hits": 2,
+   "hits": 3,
    "misses": 5,
    "type": "verb",
    "en": "to collect",
@@ -6904,8 +6904,8 @@
     "ihr": "holt",
     "sie": "holen"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mvkvl1lnd2bnc",
@@ -9933,12 +9933,14 @@
   },
   {
    "id": "mwf0a5aezadx9",
-   "hits": 0,
-   "misses": 0,
+   "hits": 1,
+   "misses": 1,
    "type": "other",
    "en": "negative",
    "de": "negativ",
-   "level": "A1.2"
+   "level": "A1.2",
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwf0a8n3h18ia",
@@ -9951,12 +9953,14 @@
   },
   {
    "id": "mwf0afacttnk6",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "currently",
    "de": "zurzeit",
-   "level": "A1.2"
+   "level": "A1.2",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwf0ar3hs0zd5",
@@ -11411,12 +11415,14 @@
   },
   {
    "id": "mwxoxb1sgcq52",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "broken",
    "de": "kaputt",
-   "level": "A1.2"
+   "level": "A1.2",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwxoxh1xy07t7",
@@ -13139,7 +13145,7 @@
   {
    "id": "mx4erzlzic6l2",
    "hits": 0,
-   "misses": 1,
+   "misses": 3,
    "type": "noun",
    "en": "Suggestion",
    "de": "Vorschlag",

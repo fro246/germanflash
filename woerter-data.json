@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1798605898469,
+ "updatedAt": 1798605941396,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -593,15 +593,15 @@
   {
    "id": "muo0mxcr37dfc",
    "hits": 2,
-   "misses": 3,
+   "misses": 4,
    "type": "noun",
    "en": "Phone number",
    "de": "Handynummer",
    "level": "A1.1",
    "article": "die",
    "plural": "Handynummern",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muo0ntavsrdok",
@@ -7002,7 +7002,7 @@
   },
   {
    "id": "mvkvnfcq6zybx",
-   "hits": 0,
+   "hits": 1,
    "misses": 2,
    "type": "noun",
    "en": "Member",
@@ -7010,8 +7010,8 @@
    "level": "A1.2",
    "article": "das",
    "plural": "Mitglieder",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mvkvnrp9eo57z",
@@ -12125,13 +12125,15 @@
   {
    "id": "mwxpr2kzs6ji7",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Camping trip",
    "de": "Campingurlaub",
    "level": "A1.2",
    "article": "der",
-   "plural": "Campingurlaube"
+   "plural": "Campingurlaube",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwxprawiyl8pn",
@@ -13006,13 +13008,15 @@
   {
    "id": "mx4ep5kwgupvq",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "North",
    "de": "Norden",
    "level": "A1.2",
    "article": "der",
-   "plural": ""
+   "plural": "",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mx4epc17io1rn",
@@ -13083,13 +13087,15 @@
   {
    "id": "mx4eqv4tkjhtf",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Village",
    "de": "Dorf",
    "level": "A1.2",
    "article": "das",
-   "plural": "Dörfer"
+   "plural": "Dörfer",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mx4er3f5hqhuc",

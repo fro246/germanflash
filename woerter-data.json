@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1798606897534,
+ "updatedAt": 1798606942200,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -1885,8 +1885,8 @@
   },
   {
    "id": "muvexk5ncfjcp",
-   "hits": 1,
-   "misses": 2,
+   "hits": 2,
+   "misses": 3,
    "type": "verb",
    "en": "to match",
    "de": "passen",
@@ -1899,8 +1899,8 @@
     "ihr": "passt",
     "sie": "passen"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muvexqga70m86",
@@ -5458,7 +5458,7 @@
   },
   {
    "id": "muxvtt7j0mgox",
-   "hits": 3,
+   "hits": 4,
    "misses": 4,
    "type": "noun",
    "en": "Date",
@@ -5466,8 +5466,8 @@
    "level": "A1.1",
    "article": "das",
    "plural": "",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxvurqccgm92",
@@ -10034,7 +10034,7 @@
   {
    "id": "mwf0brimwcafa",
    "hits": 1,
-   "misses": 4,
+   "misses": 5,
    "type": "noun",
    "en": "Wood (material)",
    "de": "Holz",
@@ -11750,7 +11750,7 @@
   },
   {
    "id": "mwxp8m15t0zep",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "noun",
    "en": "Pen",
@@ -11758,8 +11758,8 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Kugelschreiber",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwxp9ezsxdros",

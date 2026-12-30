@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1798606557314,
+ "updatedAt": 1798606602446,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -1990,14 +1990,14 @@
   },
   {
    "id": "muvez6o7osdzf",
-   "hits": 2,
+   "hits": 3,
    "misses": 0,
    "type": "other",
    "en": "big",
    "de": "groß",
    "level": "A1.1",
-   "box": 3,
-   "streak": 5
+   "box": 4,
+   "streak": 6
   },
   {
    "id": "muvez9ngtimtp",
@@ -5562,14 +5562,16 @@
   },
   {
    "id": "muxvx677pje1v",
-   "hits": 0,
-   "misses": 0,
+   "hits": 1,
+   "misses": 1,
    "type": "noun",
    "en": "Spritzer",
    "de": "Schorle",
    "level": "A1.1",
    "article": "die",
-   "plural": "Schorlen"
+   "plural": "Schorlen",
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxvxcsbgpp0y",
@@ -7014,16 +7016,16 @@
   },
   {
    "id": "mvkvnfcq6zybx",
-   "hits": 1,
-   "misses": 4,
+   "hits": 2,
+   "misses": 5,
    "type": "noun",
    "en": "Member",
    "de": "Mitglied",
    "level": "A1.2",
    "article": "das",
    "plural": "Mitglieder",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mvkvnrp9eo57z",
@@ -10581,7 +10583,7 @@
   },
   {
    "id": "mwnfq4figdc9r",
-   "hits": 2,
+   "hits": 3,
    "misses": 6,
    "type": "verb",
    "en": "to connect",
@@ -10595,8 +10597,8 @@
     "ihr": "verbindet",
     "sie": "verbinden"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwnfqmj8gnoyn",
@@ -13143,13 +13145,15 @@
   {
    "id": "mx4ereqegz30h",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Acquaintance",
    "de": "Bekannte",
    "level": "A1.2",
    "article": "der",
-   "plural": "Bekannten"
+   "plural": "Bekannten",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mx4erjmpws3jm",

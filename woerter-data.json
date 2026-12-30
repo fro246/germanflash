@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1798606045790,
+ "updatedAt": 1798606086083,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -5236,13 +5236,15 @@
   {
    "id": "muxvnj46texxy",
    "hits": 0,
-   "misses": 0,
+   "misses": 2,
    "type": "noun",
    "en": "Bike ride / bike tour",
    "de": "Fahrradtour",
    "level": "A1.1",
    "article": "die",
-   "plural": "Fahrradtouren"
+   "plural": "Fahrradtouren",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxvnqqcke4t3",
@@ -6767,7 +6769,7 @@
   },
   {
    "id": "mvkvgfvhohqq9",
-   "hits": 2,
+   "hits": 3,
    "misses": 0,
    "type": "noun",
    "en": "Battery",
@@ -6775,8 +6777,8 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Akkus",
-   "box": 3,
-   "streak": 5
+   "box": 4,
+   "streak": 6
   },
   {
    "id": "mvkvgrc8bi7dt",
@@ -6889,7 +6891,7 @@
   {
    "id": "mvkvkqei83vci",
    "hits": 2,
-   "misses": 4,
+   "misses": 5,
    "type": "verb",
    "en": "to collect",
    "de": "holen",
@@ -9729,12 +9731,14 @@
   },
   {
    "id": "mwf082z48k2ji",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "between",
    "de": "zwischen",
-   "level": "A1.2"
+   "level": "A1.2",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwf085tpwtuzu",
@@ -13088,7 +13092,7 @@
   },
   {
    "id": "mx4eqv4tkjhtf",
-   "hits": 0,
+   "hits": 1,
    "misses": 4,
    "type": "noun",
    "en": "Village",
@@ -13096,8 +13100,8 @@
    "level": "A1.2",
    "article": "das",
    "plural": "Dörfer",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mx4er3f5hqhuc",

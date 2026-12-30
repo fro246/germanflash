@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1798605941396,
+ "updatedAt": 1798605995808,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -593,7 +593,7 @@
   {
    "id": "muo0mxcr37dfc",
    "hits": 2,
-   "misses": 4,
+   "misses": 5,
    "type": "noun",
    "en": "Phone number",
    "de": "Handynummer",
@@ -12124,16 +12124,16 @@
   },
   {
    "id": "mwxpr2kzs6ji7",
-   "hits": 0,
-   "misses": 1,
+   "hits": 1,
+   "misses": 2,
    "type": "noun",
    "en": "Camping trip",
    "de": "Campingurlaub",
    "level": "A1.2",
    "article": "der",
    "plural": "Campingurlaube",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwxprawiyl8pn",
@@ -13007,7 +13007,7 @@
   },
   {
    "id": "mx4ep5kwgupvq",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "noun",
    "en": "North",
@@ -13015,8 +13015,8 @@
    "level": "A1.2",
    "article": "der",
    "plural": "",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mx4epc17io1rn",
@@ -13087,7 +13087,7 @@
   {
    "id": "mx4eqv4tkjhtf",
    "hits": 0,
-   "misses": 1,
+   "misses": 2,
    "type": "noun",
    "en": "Village",
    "de": "Dorf",

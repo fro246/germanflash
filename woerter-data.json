@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1798605810567,
+ "updatedAt": 1798605898469,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -1630,12 +1630,14 @@
   },
   {
    "id": "muoi93mjmblev",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "Wednesday",
    "de": "Mittwoch",
-   "level": "A1.1"
+   "level": "A1.1",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "muoi99y301jgi",
@@ -7001,7 +7003,7 @@
   {
    "id": "mvkvnfcq6zybx",
    "hits": 0,
-   "misses": 1,
+   "misses": 2,
    "type": "noun",
    "en": "Member",
    "de": "Mitglied",
@@ -10113,7 +10115,7 @@
   },
   {
    "id": "mwnfesgmca1cy",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "noun",
    "en": "Application",
@@ -10121,8 +10123,8 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Bewerbungen",
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "mwnff1kgisl4y",
@@ -10762,8 +10764,8 @@
   },
   {
    "id": "mwnfvj6ev1eun",
-   "hits": 1,
-   "misses": 3,
+   "hits": 2,
+   "misses": 4,
    "type": "noun",
    "en": "Stroll",
    "de": "Spaziergang",
@@ -14660,13 +14662,15 @@
   },
   {
    "id": "mxtcldjfst24f",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "social",
    "de": "sozial",
    "level": "A2.1",
-   "topic": ""
+   "topic": "",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mxtclp1v5pbol",

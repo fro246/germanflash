@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1798606286223,
+ "updatedAt": 1798606338745,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -2443,12 +2443,14 @@
   },
   {
    "id": "muvf9q861dfe6",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "left",
    "de": "links",
-   "level": "A1.1"
+   "level": "A1.1",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "muvf9y9cnlm15",
@@ -6498,7 +6500,7 @@
   },
   {
    "id": "mvkvab49jeuif",
-   "hits": 2,
+   "hits": 3,
    "misses": 3,
    "type": "noun",
    "en": "Mistake",
@@ -6506,8 +6508,8 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Fehler",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mvkvakmrhfa0b",
@@ -7956,15 +7958,15 @@
   {
    "id": "mvzs4717hp3re",
    "hits": 1,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Eye",
    "de": "Auge",
    "level": "A1.2",
    "article": "das",
    "plural": "Augen",
-   "box": 2,
-   "streak": 4
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mvzs4dsyyzj7v",
@@ -8527,13 +8529,15 @@
   {
    "id": "mw137viyvk6ky",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Lab tech (female)",
    "de": "Laborantin",
    "level": "A1.2",
    "article": "die",
-   "plural": "Laborantinnen"
+   "plural": "Laborantinnen",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mw1383t87b42j",
@@ -10585,15 +10589,15 @@
   {
    "id": "mwnfqmj8gnoyn",
    "hits": 1,
-   "misses": 1,
+   "misses": 2,
    "type": "noun",
    "en": "Event",
    "de": "Veranstaltung",
    "level": "A1.2",
    "article": "die",
    "plural": "Veranstaltungen",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwnfr0tkjsnpl",
@@ -11733,7 +11737,7 @@
   },
   {
    "id": "mwxp9ezsxdros",
-   "hits": 2,
+   "hits": 3,
    "misses": 3,
    "type": "noun",
    "en": "Pencil",
@@ -11741,8 +11745,8 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Bleistifte",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mwxpa4yb8r80n",

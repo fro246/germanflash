@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1798606693257,
+ "updatedAt": 1798606740214,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -2374,7 +2374,7 @@
   {
    "id": "muvf7vsk68stv",
    "hits": 1,
-   "misses": 2,
+   "misses": 3,
    "type": "noun",
    "en": "Ship",
    "de": "Schiff",
@@ -3747,7 +3747,7 @@
   },
   {
    "id": "muxtqspv4snj6",
-   "hits": 3,
+   "hits": 4,
    "misses": 2,
    "type": "verb",
    "en": "to find",
@@ -3761,8 +3761,8 @@
     "ihr": "findet",
     "sie": "finden"
    },
-   "box": 1,
-   "streak": 1
+   "box": 2,
+   "streak": 2
   },
   {
    "id": "muxtr8nk8e1ss",
@@ -4372,7 +4372,7 @@
   },
   {
    "id": "muxuc1alxss28",
-   "hits": 2,
+   "hits": 3,
    "misses": 0,
    "type": "verb",
    "en": "to meet",
@@ -4386,8 +4386,8 @@
     "ihr": "trefft",
     "sie": "treffen"
    },
-   "box": 3,
-   "streak": 5
+   "box": 4,
+   "streak": 6
   },
   {
    "id": "muxuck70tj6to",
@@ -8068,7 +8068,7 @@
   },
   {
    "id": "mw12snhi7lmum",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "verb",
    "en": "should",
@@ -8082,8 +8082,8 @@
     "ihr": "sollt",
     "sie": "sollen"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mw12t3arzih18",

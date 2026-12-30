@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1798606830272,
+ "updatedAt": 1798606897534,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -468,7 +468,7 @@
   },
   {
    "id": "muna9j1hemjsh",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "verb",
    "en": "to spell",
@@ -482,8 +482,8 @@
     "ihr": "buchstabiert",
     "sie": "buchstabieren"
    },
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muo0in68zwzu1",
@@ -1886,7 +1886,7 @@
   {
    "id": "muvexk5ncfjcp",
    "hits": 1,
-   "misses": 0,
+   "misses": 2,
    "type": "verb",
    "en": "to match",
    "de": "passen",
@@ -1899,8 +1899,8 @@
     "ihr": "passt",
     "sie": "passen"
    },
-   "box": 2,
-   "streak": 4
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muvexqga70m86",
@@ -2169,7 +2169,7 @@
   },
   {
    "id": "muvf2toeqezbq",
-   "hits": 2,
+   "hits": 3,
    "misses": 0,
    "type": "noun",
    "en": "Park",
@@ -2177,8 +2177,8 @@
    "level": "A1.1",
    "article": "der",
    "plural": "Parks",
-   "box": 3,
-   "streak": 5
+   "box": 4,
+   "streak": 6
   },
   {
    "id": "muvf33uhowfwu",
@@ -5459,15 +5459,15 @@
   {
    "id": "muxvtt7j0mgox",
    "hits": 3,
-   "misses": 3,
+   "misses": 4,
    "type": "noun",
    "en": "Date",
    "de": "Datum",
    "level": "A1.1",
    "article": "das",
    "plural": "",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxvurqccgm92",
@@ -10034,15 +10034,15 @@
   {
    "id": "mwf0brimwcafa",
    "hits": 1,
-   "misses": 2,
+   "misses": 4,
    "type": "noun",
    "en": "Wood (material)",
    "de": "Holz",
    "level": "A1.2",
    "article": "das",
    "plural": "Hölzer",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwf0by2jlc4vl",
@@ -11751,13 +11751,15 @@
   {
    "id": "mwxp8m15t0zep",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Pen",
    "de": "Kugelschreiber",
    "level": "A1.2",
    "article": "der",
-   "plural": "Kugelschreiber"
+   "plural": "Kugelschreiber",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwxp9ezsxdros",
@@ -14771,7 +14773,7 @@
   },
   {
    "id": "mxtco89ka2vmk",
-   "hits": 0,
+   "hits": 1,
    "misses": 3,
    "type": "verb",
    "en": "to lose",
@@ -14787,8 +14789,8 @@
     "sie": "verlieren"
    },
    "perfekt": "hat verloren",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mxtcou04d4j9g",

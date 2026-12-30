@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1798606133899,
+ "updatedAt": 1798606181040,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -6910,7 +6910,7 @@
   {
    "id": "mvkvl1lnd2bnc",
    "hits": 2,
-   "misses": 9,
+   "misses": 10,
    "type": "verb",
    "en": "to transfer",
    "de": "überweisen",
@@ -6923,8 +6923,8 @@
     "ihr": "überweist",
     "sie": "überweisen"
    },
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mvkvl7dlinf76",
@@ -7174,13 +7174,13 @@
   {
    "id": "mvkvrax97z53h",
    "hits": 6,
-   "misses": 6,
+   "misses": 7,
    "type": "other",
    "en": "the most",
    "de": "die meisten",
    "level": "A1.2",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mvkvrf6pv12lg",
@@ -13144,7 +13144,7 @@
   },
   {
    "id": "mx4erzlzic6l2",
-   "hits": 0,
+   "hits": 1,
    "misses": 3,
    "type": "noun",
    "en": "Suggestion",
@@ -13152,8 +13152,8 @@
    "level": "A1.2",
    "article": "der",
    "plural": "Vorschläge",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mx4esdvfedjwx",
@@ -13797,14 +13797,16 @@
   {
    "id": "mxiwq213z6amj",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Cigarette",
    "de": "Zigarette",
    "level": "A2.1",
    "topic": "",
    "article": "die",
-   "plural": "Zigaretten"
+   "plural": "Zigaretten",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mxiwr0ulxubf9",

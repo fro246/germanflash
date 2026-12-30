@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1798605995808,
+ "updatedAt": 1798606045790,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -592,7 +592,7 @@
   },
   {
    "id": "muo0mxcr37dfc",
-   "hits": 2,
+   "hits": 3,
    "misses": 5,
    "type": "noun",
    "en": "Phone number",
@@ -600,8 +600,8 @@
    "level": "A1.1",
    "article": "die",
    "plural": "Handynummern",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muo0ntavsrdok",
@@ -6889,7 +6889,7 @@
   {
    "id": "mvkvkqei83vci",
    "hits": 2,
-   "misses": 3,
+   "misses": 4,
    "type": "verb",
    "en": "to collect",
    "de": "holen",
@@ -7108,14 +7108,16 @@
   },
   {
    "id": "mvkvpr06lwoqs",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "noun",
    "en": "Life",
    "de": "Leben",
    "level": "A1.2",
    "article": "das",
-   "plural": "Leben"
+   "plural": "Leben",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mvkvq3foqdmr0",
@@ -13087,7 +13089,7 @@
   {
    "id": "mx4eqv4tkjhtf",
    "hits": 0,
-   "misses": 2,
+   "misses": 4,
    "type": "noun",
    "en": "Village",
    "de": "Dorf",

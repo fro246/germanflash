@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1798606453467,
+ "updatedAt": 1798606506745,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -3331,15 +3331,15 @@
   {
    "id": "muxthvl164cnv",
    "hits": 1,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Oil",
    "de": "Öl",
    "level": "A1.1",
    "article": "das",
    "plural": "Öle",
-   "box": 2,
-   "streak": 4
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxti686n7qwb",
@@ -4789,7 +4789,7 @@
   },
   {
    "id": "muxulb4ib23a1",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "noun",
    "en": "Grandfather",
@@ -4797,8 +4797,8 @@
    "level": "A1.1",
    "article": "der",
    "plural": "Großväter",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxulgfmonbfx",
@@ -5524,13 +5524,15 @@
   {
    "id": "muxvw82qeo82k",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "Mail / Email",
    "de": "Mail",
    "level": "A1.1",
    "article": "die",
-   "plural": "Mails"
+   "plural": "Mails",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "muxvwk0tdfkar",
@@ -6999,7 +7001,7 @@
   },
   {
    "id": "mvkvn0w5u8sfv",
-   "hits": 2,
+   "hits": 3,
    "misses": 5,
    "type": "noun",
    "en": "Signature",
@@ -7007,21 +7009,21 @@
    "level": "A1.2",
    "article": "die",
    "plural": "Unterschriften",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mvkvnfcq6zybx",
    "hits": 1,
-   "misses": 2,
+   "misses": 3,
    "type": "noun",
    "en": "Member",
    "de": "Mitglied",
    "level": "A1.2",
    "article": "das",
    "plural": "Mitglieder",
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mvkvnrp9eo57z",
@@ -9876,12 +9878,14 @@
   },
   {
    "id": "mwf09cwst7jt5",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "a few",
    "de": "ein paar",
-   "level": "A1.2"
+   "level": "A1.2",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwf09h157ijio",
@@ -11362,14 +11366,16 @@
   },
   {
    "id": "mwxowb1hftva1",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "noun",
    "en": "Fashion",
    "de": "Mode",
    "level": "A1.2",
    "article": "die",
-   "plural": "Moden"
+   "plural": "Moden",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwxowksrtqjao",
@@ -14644,15 +14650,15 @@
   },
   {
    "id": "mxtck0q8ct25u",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "other",
    "en": "at least",
    "de": "wenigstens",
    "level": "A2.1",
    "topic": "",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "mxtck5dycky4j",

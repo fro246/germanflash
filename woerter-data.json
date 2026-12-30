@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1798606740214,
+ "updatedAt": 1798606793547,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -2373,7 +2373,7 @@
   },
   {
    "id": "muvf7vsk68stv",
-   "hits": 1,
+   "hits": 2,
    "misses": 3,
    "type": "noun",
    "en": "Ship",
@@ -2381,8 +2381,8 @@
    "level": "A1.1",
    "article": "das",
    "plural": "Schiffe",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muvf87evx7qdf",
@@ -8986,14 +8986,16 @@
   },
   {
    "id": "mwezpz98tl8xk",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "noun",
    "en": "Bedroom",
    "de": "Schlafzimmer",
    "level": "A1.2",
    "article": "das",
-   "plural": "Schlafzimmer"
+   "plural": "Schlafzimmer",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mwezqan5mxp7p",
@@ -14166,14 +14168,16 @@
   {
    "id": "mxtc2oge45v13",
    "hits": 0,
-   "misses": 0,
+   "misses": 1,
    "type": "noun",
    "en": "School class",
    "de": "Klasse",
    "level": "A2.1",
    "topic": "",
    "article": "die",
-   "plural": "Klassen"
+   "plural": "Klassen",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mxtc2yxhp1met",
@@ -14764,7 +14768,7 @@
   {
    "id": "mxtco89ka2vmk",
    "hits": 0,
-   "misses": 0,
+   "misses": 2,
    "type": "verb",
    "en": "to lose",
    "de": "verlieren",
@@ -14778,7 +14782,9 @@
     "ihr": "verliert",
     "sie": "verlieren"
    },
-   "perfekt": "hat verloren"
+   "perfekt": "hat verloren",
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mxtcou04d4j9g",

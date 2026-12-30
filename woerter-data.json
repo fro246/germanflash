@@ -1,6 +1,6 @@
 {
  "app": "woerter",
- "updatedAt": 1798606506745,
+ "updatedAt": 1798606557314,
  "words": [
   {
    "id": "mun9mg7xwzrh8",
@@ -62,7 +62,7 @@
   },
   {
    "id": "mun9vruhguaay",
-   "hits": 1,
+   "hits": 2,
    "misses": 0,
    "type": "noun",
    "en": "Computer",
@@ -70,8 +70,8 @@
    "level": "A1.1",
    "article": "der",
    "plural": "Computer",
-   "box": 2,
-   "streak": 4
+   "box": 3,
+   "streak": 5
   },
   {
    "id": "mun9woaj80t8g",
@@ -1278,7 +1278,7 @@
   },
   {
    "id": "muo207787amtp",
-   "hits": 3,
+   "hits": 4,
    "misses": 0,
    "type": "noun",
    "en": "Seminar",
@@ -1287,7 +1287,7 @@
    "article": "das",
    "plural": "Seminare",
    "box": 4,
-   "streak": 6
+   "streak": 7
   },
   {
    "id": "muo20nj3d8u2k",
@@ -3330,7 +3330,7 @@
   },
   {
    "id": "muxthvl164cnv",
-   "hits": 1,
+   "hits": 2,
    "misses": 1,
    "type": "noun",
    "en": "Oil",
@@ -3338,8 +3338,8 @@
    "level": "A1.1",
    "article": "das",
    "plural": "Öle",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxti686n7qwb",
@@ -5523,7 +5523,7 @@
   },
   {
    "id": "muxvw82qeo82k",
-   "hits": 0,
+   "hits": 1,
    "misses": 1,
    "type": "noun",
    "en": "Mail / Email",
@@ -5531,8 +5531,8 @@
    "level": "A1.1",
    "article": "die",
    "plural": "Mails",
-   "box": 0,
-   "streak": 0
+   "box": 1,
+   "streak": 1
   },
   {
    "id": "muxvwk0tdfkar",
@@ -7015,7 +7015,7 @@
   {
    "id": "mvkvnfcq6zybx",
    "hits": 1,
-   "misses": 3,
+   "misses": 4,
    "type": "noun",
    "en": "Member",
    "de": "Mitglied",
@@ -8833,12 +8833,14 @@
   },
   {
    "id": "mw13f9qboset9",
-   "hits": 0,
+   "hits": 1,
    "misses": 0,
    "type": "other",
    "en": "happy",
    "de": "glücklich",
-   "level": "A1.2"
+   "level": "A1.2",
+   "box": 2,
+   "streak": 4
   },
   {
    "id": "mw13fdrzckl9k",
@@ -10580,7 +10582,7 @@
   {
    "id": "mwnfq4figdc9r",
    "hits": 2,
-   "misses": 5,
+   "misses": 6,
    "type": "verb",
    "en": "to connect",
    "de": "verbinden",
@@ -10593,8 +10595,8 @@
     "ihr": "verbindet",
     "sie": "verbinden"
    },
-   "box": 1,
-   "streak": 1
+   "box": 0,
+   "streak": 0
   },
   {
    "id": "mwnfqmj8gnoyn",
